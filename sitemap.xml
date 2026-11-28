@@ -247,6 +247,16 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://www.slowbuild.top/blog/tool-blurt.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.slowbuild.top/blog/en/tool-blurt.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://www.slowbuild.top/blog/tool-build-your-own-x.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
@@ -543,6 +553,16 @@
   </url>
   <url>
     <loc>https://www.slowbuild.top/blog/en/tool-talk-to-fengge.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.slowbuild.top/blog/tool-tomoru.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.slowbuild.top/blog/en/tool-tomoru.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
