@@ -4,7 +4,7 @@
     "description": "Master programming by recreating your favorite technologies from scratch.",
     "url": "https://github.com/codecrafters-io/build-your-own-x",
     "homepage": "https://codecrafters.io",
-    "stars": 566189,
+    "stars": 566402,
     "language": "Markdown",
     "topics": [
       "awesome-list",
@@ -14,14 +14,14 @@
       "tutorial-exercises"
     ],
     "source": "hot",
-    "updated": "2026-11-28T22:40:47Z"
+    "updated": "2026-11-29T22:53:01Z"
   },
   {
     "name": "sindresorhus/awesome",
     "description": "😎 Awesome lists about all kinds of interesting topics [NOTE: Pull requests are temporarily disabled until I have a chanc",
     "url": "https://github.com/sindresorhus/awesome",
     "homepage": "",
-    "stars": 544397,
+    "stars": 544952,
     "language": "",
     "topics": [
       "awesome",
@@ -31,14 +31,14 @@
       "unicorns"
     ],
     "source": "hot",
-    "updated": "2026-11-28T22:51:50Z"
+    "updated": "2026-11-29T22:58:14Z"
   },
   {
     "name": "public-apis/public-apis",
     "description": "A collective list of free APIs",
     "url": "https://github.com/public-apis/public-apis",
     "homepage": "https://APILayer.com/?utm_source=Github&utm_medium=Referral&utm_campaign=Public-apis-repo",
-    "stars": 501904,
+    "stars": 502091,
     "language": "Python",
     "topics": [
       "api",
@@ -48,14 +48,14 @@
       "free"
     ],
     "source": "hot",
-    "updated": "2026-11-28T22:50:34Z"
+    "updated": "2026-11-29T22:53:14Z"
   },
   {
     "name": "morluto/rea",
     "description": "Reverse engineer anything with agents, from app behavior down to native binaries.",
     "url": "https://github.com/morluto/rea",
     "homepage": "https://rea.tools",
-    "stars": 482151,
+    "stars": 483288,
     "language": "TypeScript",
     "topics": [
       "agent-skills",
@@ -65,14 +65,14 @@
       "cli"
     ],
     "source": "hot",
-    "updated": "2026-11-28T22:59:58Z"
+    "updated": "2026-11-29T22:57:53Z"
   },
   {
     "name": "freeCodeCamp/freeCodeCamp",
     "description": "freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free.",
     "url": "https://github.com/freeCodeCamp/freeCodeCamp",
     "homepage": "https://contribute.freecodecamp.org",
-    "stars": 459699,
+    "stars": 459740,
     "language": "TypeScript",
     "topics": [
       "careers",
@@ -82,14 +82,14 @@
       "d3"
     ],
     "source": "hot",
-    "updated": "2026-11-28T22:56:46Z"
+    "updated": "2026-11-29T22:41:16Z"
   },
   {
     "name": "sharkdp/bat",
     "description": "A cat(1) clone with wings.",
     "url": "https://github.com/sharkdp/bat",
     "homepage": "",
-    "stars": 61531,
+    "stars": 61612,
     "language": "Rust",
     "topics": [
       "cli",
@@ -99,14 +99,14 @@
       "rust"
     ],
     "source": "tool",
-    "updated": "2026-11-28T22:04:11Z"
+    "updated": "2026-11-29T20:44:17Z"
   },
   {
     "name": "sharkdp/fd",
     "description": "A simple, fast and user-friendly alternative to 'find'",
     "url": "https://github.com/sharkdp/fd",
     "homepage": "",
-    "stars": 45264,
+    "stars": 45289,
     "language": "Rust",
     "topics": [
       "cli",
@@ -116,14 +116,14 @@
       "regex"
     ],
     "source": "tool",
-    "updated": "2026-11-28T21:01:29Z"
+    "updated": "2026-11-29T22:52:00Z"
   },
   {
     "name": "AykutSarac/jsoncrack.com",
     "description": "✨ Innovative and open-source visualization application that transforms various data formats, such as JSON, YAML, XML and",
     "url": "https://github.com/AykutSarac/jsoncrack.com",
     "homepage": "https://jsoncrack.com/",
-    "stars": 44630,
+    "stars": 44633,
     "language": "TypeScript",
     "topics": [
       "csv",
@@ -133,14 +133,14 @@
       "nextjs"
     ],
     "source": "tool",
-    "updated": "2026-11-28T22:25:55Z"
+    "updated": "2026-11-29T14:36:15Z"
   },
   {
     "name": "GyulyVGC/sniffnet",
     "description": "Comfortably monitor your network traffic 🕵️‍♂️",
     "url": "https://github.com/GyulyVGC/sniffnet",
     "homepage": "https://sniffnet.app",
-    "stars": 43370,
+    "stars": 43392,
     "language": "Rust",
     "topics": [
       "app",
@@ -150,14 +150,14 @@
       "iced"
     ],
     "source": "tool",
-    "updated": "2026-11-28T22:32:26Z"
+    "updated": "2026-11-29T21:44:59Z"
   },
   {
     "name": "CorentinTh/it-tools",
     "description": "Collection of handy online tools for developers, with great UX. ",
     "url": "https://github.com/CorentinTh/it-tools",
     "homepage": "https://it-tools.tech",
-    "stars": 41381,
+    "stars": 41391,
     "language": "Vue",
     "topics": [
       "converter",
@@ -167,73 +167,91 @@
       "javascript"
     ],
     "source": "tool",
-    "updated": "2026-11-28T22:48:23Z"
+    "updated": "2026-11-29T22:33:03Z"
   },
   {
-    "name": "niyouqianma/workbuddy2api-hub",
-    "description": "WorkBuddy2API-Hub - OpenAI-compatible local gateway",
-    "url": "https://github.com/niyouqianma/workbuddy2api-hub",
+    "name": "pis10/TraceSurface",
+    "description": "发现藏在前端代码里的 API，验证未授权访问风险 · 动态浏览器追踪 × JavaScript 静态分析",
+    "url": "https://github.com/pis10/TraceSurface",
     "homepage": "",
     "stars": 500,
     "language": "Python",
-    "topics": [],
+    "topics": [
+      "api-discovery",
+      "api-security",
+      "bug-bounty",
+      "penetration-testing",
+      "playwright"
+    ],
     "source": "new",
-    "updated": "2026-11-28T18:53:14Z"
+    "updated": "2026-11-29T16:50:29Z"
   },
   {
-    "name": "Playmate111/ComplexSync",
-    "description": "[WACV 2027] ComplexSync: High-Fidelity and Real-Time Lip Sync in Complex Scenarios",
-    "url": "https://github.com/Playmate111/ComplexSync",
+    "name": "WeWorker/WeWorker",
+    "description": "Open-source desktop AI agent that takes real actions on websites — 33 adapters for mail, shopping, social, and more.",
+    "url": "https://github.com/WeWorker/WeWorker",
+    "homepage": "https://www.weworker.cc",
+    "stars": 500,
+    "language": "JavaScript",
+    "topics": [
+      "adapter",
+      "ai-agent",
+      "ai-automation",
+      "browser-agent",
+      "browser-automation"
+    ],
+    "source": "new",
+    "updated": "2026-11-29T22:17:14Z"
+  },
+  {
+    "name": "alexturkey/voxcpm2-turkce-ses-tasarimi",
+    "description": "Turkish voice design with VoxCPM2 on a 4 GB GPU: describe a voice, pick a variant, read text in 30 languages. Patched au",
+    "url": "https://github.com/alexturkey/voxcpm2-turkce-ses-tasarimi",
     "homepage": "",
     "stars": 500,
     "language": "Python",
-    "topics": [],
+    "topics": [
+      "cuda",
+      "ggml",
+      "low-vram",
+      "speech-synthesis",
+      "text-to-speech"
+    ],
     "source": "new",
-    "updated": "2026-11-27T23:41:50Z"
+    "updated": "2026-11-29T07:11:45Z"
   },
   {
-    "name": "Sq00ky/Supra-iDrive6-Android-Auto",
-    "description": "This repo contains code to run natively on BMWs iDrive6 and the J29 Toyota Supra.",
-    "url": "https://github.com/Sq00ky/Supra-iDrive6-Android-Auto",
+    "name": "savvyagents/larasend",
+    "description": "Self-hosted transactional email platform — send through your own AWS SES account, keep the dashboard, API keys, delivery",
+    "url": "https://github.com/savvyagents/larasend",
+    "homepage": "https://larasend.com",
+    "stars": 500,
+    "language": "PHP",
+    "topics": [
+      "amazon-ses",
+      "docker",
+      "email",
+      "inertiajs",
+      "laravel"
+    ],
+    "source": "new",
+    "updated": "2026-11-26T08:22:26Z"
+  },
+  {
+    "name": "JoinChang/ghostlock-oneplus",
+    "description": "GhostLock (CVE-2026-43499) kernel exploit for Android devices with locked bootloader",
+    "url": "https://github.com/JoinChang/ghostlock-oneplus",
     "homepage": "",
-    "stars": 500,
-    "language": "C++",
-    "topics": [],
-    "source": "new",
-    "updated": "2026-11-28T21:37:40Z"
-  },
-  {
-    "name": "ACAne0320/Tomoru",
-    "description": "Live bilingual subtitles for anything your computer plays: videos, streams, games and meetings. Windows, macOS and Linux",
-    "url": "https://github.com/ACAne0320/Tomoru",
-    "homepage": "https://tomoru.acane.dev",
-    "stars": 500,
-    "language": "Go",
+    "stars": 499,
+    "language": "C",
     "topics": [
-      "asr",
-      "bilingual-subtitles",
-      "japanese",
-      "linux",
-      "live-captions"
+      "android",
+      "coloros",
+      "ghostlock",
+      "kernelsu",
+      "oneplus"
     ],
     "source": "new",
-    "updated": "2026-11-28T18:58:44Z"
-  },
-  {
-    "name": "AGIHunt/blurt",
-    "description": "The keyboard for the agent era: dictation, copy text from screen, translation, snaps and screen recordings for Claude Co",
-    "url": "https://github.com/AGIHunt/blurt",
-    "homepage": "https://blurt.work",
-    "stars": 500,
-    "language": "Swift",
-    "topics": [
-      "agent-skills",
-      "ai-agents",
-      "claude-code",
-      "codex",
-      "dictation"
-    ],
-    "source": "new",
-    "updated": "2026-11-28T14:23:35Z"
+    "updated": "2026-11-29T07:10:42Z"
   }
 ]
