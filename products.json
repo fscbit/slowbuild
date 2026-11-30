@@ -5440,6 +5440,116 @@
     "category": "bundle"
   },
   {
+    "id": "gh-codecrafters-io-build-your-own",
+    "type": "digital",
+    "image": "https://www.slowbuild.top/images/default-tool.png",
+    "icon": "⚙️",
+    "price": 0,
+    "buyLink": "https://github.com/codecrafters-io/build-your-own-x",
+    "github": "codecrafters-io/build-your-own-x",
+    "github_stars": 566593,
+    "name": {
+      "en": "codecrafters-io/build-your-own-x",
+      "zh-CN": "codecrafters-io/build-your-own-x (GitHub ⭐566593)",
+      "zh-TW": "codecrafters-io/build-your-own-x (GitHub ⭐566593)"
+    },
+    "desc": {
+      "en": "Master programming by recreating your favorite technologies from scratch.",
+      "zh-CN": "Master programming by recreating your favorite technologies from scratch. | GitHub 566593+ Stars 开源项目",
+      "zh-TW": "Master programming by recreating your favorite technologies from scratch. | GitHub 566593+ Stars 開源項目"
+    },
+    "category": "github-tools",
+    "source": "auto"
+  },
+  {
+    "id": "gh-hytidellegend-ai-aug-edu",
+    "type": "digital",
+    "image": "https://www.slowbuild.top/images/default-tool.png",
+    "icon": "🖥️",
+    "price": 0,
+    "buyLink": "https://github.com/HytidelLegend/ai-aug-edu",
+    "github": "HytidelLegend/ai-aug-edu",
+    "github_stars": 500,
+    "name": {
+      "en": "HytidelLegend/ai-aug-edu",
+      "zh-CN": "HytidelLegend/ai-aug-edu (GitHub ⭐500)",
+      "zh-TW": "HytidelLegend/ai-aug-edu (GitHub ⭐500)"
+    },
+    "desc": {
+      "en": "HytidelLegend/ai-aug-edu - Open source tool",
+      "zh-CN": "HytidelLegend/ai-aug-edu - Open source tool | GitHub 500+ Stars 开源项目",
+      "zh-TW": "HytidelLegend/ai-aug-edu - Open source tool | GitHub 500+ Stars 開源項目"
+    },
+    "category": "github-tools",
+    "source": "auto"
+  },
+  {
+    "id": "gh-bobsupra-nuviotvos",
+    "type": "digital",
+    "image": "https://www.slowbuild.top/images/default-tool.png",
+    "icon": "⚙️",
+    "price": 0,
+    "buyLink": "https://github.com/bobsupra/NuvioTVOS",
+    "github": "bobsupra/NuvioTVOS",
+    "github_stars": 500,
+    "name": {
+      "en": "bobsupra/NuvioTVOS",
+      "zh-CN": "bobsupra/NuvioTVOS (GitHub ⭐500)",
+      "zh-TW": "bobsupra/NuvioTVOS (GitHub ⭐500)"
+    },
+    "desc": {
+      "en": "Nuvio tvOS client",
+      "zh-CN": "Nuvio tvOS client | GitHub 500+ Stars 开源项目",
+      "zh-TW": "Nuvio tvOS client | GitHub 500+ Stars 開源項目"
+    },
+    "category": "github-tools",
+    "source": "auto"
+  },
+  {
+    "id": "gh-youshen2-melox",
+    "type": "digital",
+    "image": "https://www.slowbuild.top/images/default-tool.png",
+    "icon": "🔮",
+    "price": 0,
+    "buyLink": "https://github.com/youshen2/MeloX",
+    "github": "youshen2/MeloX",
+    "github_stars": 500,
+    "name": {
+      "en": "youshen2/MeloX",
+      "zh-CN": "youshen2/MeloX (GitHub ⭐500)",
+      "zh-TW": "youshen2/MeloX (GitHub ⭐500)"
+    },
+    "desc": {
+      "en": "专为 iOS 和 MacOS 原生开发的第三方网易云客户端，使用 SwiftUI 并基于液体玻璃设计，参考 iOS 26.6 / MacOS 26.6 版 Apple Music 的 UI 并提供特色功能。  /   A native third-party NetEase Cloud Music ",
+      "zh-CN": "专为 iOS 和 MacOS 原生开发的第三方网易云客户端，使用 SwiftUI 并基于液体玻璃设计，参考 iOS 26.6 / MacOS 26.6 版 Apple Music 的 UI 并提供特色功能。  /   A native third-party NetEase Cloud Music  | GitHub 500+ Stars 开源项目",
+      "zh-TW": "专为 iOS 和 MacOS 原生开发的第三方网易云客户端，使用 SwiftUI 并基于液体玻璃设计，参考 iOS 26.6 / MacOS 26.6 版 Apple Music 的 UI 并提供特色功能。  /   A native third-party NetEase Cloud Music  | GitHub 500+ Stars 開源項目"
+    },
+    "category": "github-tools",
+    "source": "auto"
+  },
+  {
+    "id": "gh-yuedai-pbc-finesse-financial-r",
+    "type": "digital",
+    "image": "https://www.slowbuild.top/images/default-tool.png",
+    "icon": "💡",
+    "price": 0,
+    "buyLink": "https://github.com/yuedai-pbc/FINESSE-Financial-Reasoning-Agent",
+    "github": "yuedai-pbc/FINESSE-Financial-Reasoning-Agent",
+    "github_stars": 499,
+    "name": {
+      "en": "yuedai-pbc/FINESSE-Financial-Reasoning-Agent",
+      "zh-CN": "yuedai-pbc/FINESSE-Financial-Reasoning-Agent (GitHub ⭐499)",
+      "zh-TW": "yuedai-pbc/FINESSE-Financial-Reasoning-Agent (GitHub ⭐499)"
+    },
+    "desc": {
+      "en": "Reference implementation of FINESSE: self-reflective multi-agent financial reasoning with dynamic expert routing and ethical verification.",
+      "zh-CN": "Reference implementation of FINESSE: self-reflective multi-agent financial reasoning with dynamic expert routing and ethical verification. | GitHub 499+ Stars 开源项目",
+      "zh-TW": "Reference implementation of FINESSE: self-reflective multi-agent financial reasoning with dynamic expert routing and ethical verification. | GitHub 499+ Stars 開源項目"
+    },
+    "category": "github-tools",
+    "source": "auto"
+  },
+  {
     "id": "gh-sindresorhus-awesome",
     "type": "digital",
     "image": "https://www.slowbuild.top/images/default-tool.png",
@@ -5655,116 +5765,6 @@
       "en": "A cat(1) clone with wings.",
       "zh-CN": "A cat(1) clone with wings. | GitHub 61531+ Stars 开源项目",
       "zh-TW": "A cat(1) clone with wings. | GitHub 61531+ Stars 開源項目"
-    },
-    "category": "github-tools",
-    "source": "auto"
-  },
-  {
-    "id": "gh-sharkdp-fd",
-    "type": "digital",
-    "image": "https://www.slowbuild.top/images/default-tool.png",
-    "icon": "🖥️",
-    "price": 0,
-    "buyLink": "https://github.com/sharkdp/fd",
-    "github": "sharkdp/fd",
-    "github_stars": 45264,
-    "name": {
-      "en": "sharkdp/fd",
-      "zh-CN": "sharkdp/fd (GitHub ⭐45264)",
-      "zh-TW": "sharkdp/fd (GitHub ⭐45264)"
-    },
-    "desc": {
-      "en": "A simple, fast and user-friendly alternative to 'find'",
-      "zh-CN": "A simple, fast and user-friendly alternative to 'find' | GitHub 45264+ Stars 开源项目",
-      "zh-TW": "A simple, fast and user-friendly alternative to 'find' | GitHub 45264+ Stars 開源項目"
-    },
-    "category": "github-tools",
-    "source": "auto"
-  },
-  {
-    "id": "gh-aykutsarac-jsoncrackcom",
-    "type": "digital",
-    "image": "https://www.slowbuild.top/images/default-tool.png",
-    "icon": "🖥️",
-    "price": 0,
-    "buyLink": "https://github.com/AykutSarac/jsoncrack.com",
-    "github": "AykutSarac/jsoncrack.com",
-    "github_stars": 44630,
-    "name": {
-      "en": "AykutSarac/jsoncrack.com",
-      "zh-CN": "AykutSarac/jsoncrack.com (GitHub ⭐44630)",
-      "zh-TW": "AykutSarac/jsoncrack.com (GitHub ⭐44630)"
-    },
-    "desc": {
-      "en": "✨ Innovative and open-source visualization application that transforms various data formats, such as JSON, YAML, XML and CSV into interactive graphs.",
-      "zh-CN": "✨ Innovative and open-source visualization application that transforms various data formats, such as JSON, YAML, XML and CSV into interactive graphs. | GitHub 44630+ Stars 开源项目",
-      "zh-TW": "✨ Innovative and open-source visualization application that transforms various data formats, such as JSON, YAML, XML and CSV into interactive graphs. | GitHub 44630+ Stars 開源項目"
-    },
-    "category": "github-tools",
-    "source": "auto"
-  },
-  {
-    "id": "gh-gyulyvgc-sniffnet",
-    "type": "digital",
-    "image": "https://www.slowbuild.top/images/default-tool.png",
-    "icon": "⚙️",
-    "price": 0,
-    "buyLink": "https://github.com/GyulyVGC/sniffnet",
-    "github": "GyulyVGC/sniffnet",
-    "github_stars": 43370,
-    "name": {
-      "en": "GyulyVGC/sniffnet",
-      "zh-CN": "GyulyVGC/sniffnet (GitHub ⭐43370)",
-      "zh-TW": "GyulyVGC/sniffnet (GitHub ⭐43370)"
-    },
-    "desc": {
-      "en": "Comfortably monitor your network traffic 🕵️‍♂️",
-      "zh-CN": "Comfortably monitor your network traffic 🕵️‍♂️ | GitHub 43370+ Stars 开源项目",
-      "zh-TW": "Comfortably monitor your network traffic 🕵️‍♂️ | GitHub 43370+ Stars 開源項目"
-    },
-    "category": "github-tools",
-    "source": "auto"
-  },
-  {
-    "id": "gh-niyouqianma-workbuddy2api-hub",
-    "type": "digital",
-    "image": "https://www.slowbuild.top/images/default-tool.png",
-    "icon": "🔮",
-    "price": 0,
-    "buyLink": "https://github.com/niyouqianma/workbuddy2api-hub",
-    "github": "niyouqianma/workbuddy2api-hub",
-    "github_stars": 500,
-    "name": {
-      "en": "niyouqianma/workbuddy2api-hub",
-      "zh-CN": "niyouqianma/workbuddy2api-hub (GitHub ⭐500)",
-      "zh-TW": "niyouqianma/workbuddy2api-hub (GitHub ⭐500)"
-    },
-    "desc": {
-      "en": "WorkBuddy2API-Hub - OpenAI-compatible local gateway",
-      "zh-CN": "WorkBuddy2API-Hub - OpenAI-compatible local gateway | GitHub 500+ Stars 开源项目",
-      "zh-TW": "WorkBuddy2API-Hub - OpenAI-compatible local gateway | GitHub 500+ Stars 開源項目"
-    },
-    "category": "github-tools",
-    "source": "auto"
-  },
-  {
-    "id": "gh-playmate111-complexsync",
-    "type": "digital",
-    "image": "https://www.slowbuild.top/images/default-tool.png",
-    "icon": "🔧",
-    "price": 0,
-    "buyLink": "https://github.com/Playmate111/ComplexSync",
-    "github": "Playmate111/ComplexSync",
-    "github_stars": 500,
-    "name": {
-      "en": "Playmate111/ComplexSync",
-      "zh-CN": "Playmate111/ComplexSync (GitHub ⭐500)",
-      "zh-TW": "Playmate111/ComplexSync (GitHub ⭐500)"
-    },
-    "desc": {
-      "en": "[WACV 2027] ComplexSync: High-Fidelity and Real-Time Lip Sync in Complex Scenarios",
-      "zh-CN": "[WACV 2027] ComplexSync: High-Fidelity and Real-Time Lip Sync in Complex Scenarios | GitHub 500+ Stars 开源项目",
-      "zh-TW": "[WACV 2027] ComplexSync: High-Fidelity and Real-Time Lip Sync in Complex Scenarios | GitHub 500+ Stars 開源項目"
     },
     "category": "github-tools",
     "source": "auto"

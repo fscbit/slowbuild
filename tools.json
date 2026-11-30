@@ -4,7 +4,7 @@
     "description": "Master programming by recreating your favorite technologies from scratch.",
     "url": "https://github.com/codecrafters-io/build-your-own-x",
     "homepage": "https://codecrafters.io",
-    "stars": 566402,
+    "stars": 566593,
     "language": "Markdown",
     "topics": [
       "awesome-list",
@@ -14,14 +14,14 @@
       "tutorial-exercises"
     ],
     "source": "hot",
-    "updated": "2026-11-29T22:53:01Z"
+    "updated": "2026-11-30T22:57:09Z"
   },
   {
     "name": "sindresorhus/awesome",
     "description": "😎 Awesome lists about all kinds of interesting topics [NOTE: Pull requests are temporarily disabled until I have a chanc",
     "url": "https://github.com/sindresorhus/awesome",
     "homepage": "",
-    "stars": 544952,
+    "stars": 545493,
     "language": "",
     "topics": [
       "awesome",
@@ -31,14 +31,14 @@
       "unicorns"
     ],
     "source": "hot",
-    "updated": "2026-11-29T22:58:14Z"
+    "updated": "2026-11-30T22:54:34Z"
   },
   {
     "name": "public-apis/public-apis",
     "description": "A collective list of free APIs",
     "url": "https://github.com/public-apis/public-apis",
     "homepage": "https://APILayer.com/?utm_source=Github&utm_medium=Referral&utm_campaign=Public-apis-repo",
-    "stars": 502091,
+    "stars": 502272,
     "language": "Python",
     "topics": [
       "api",
@@ -48,14 +48,14 @@
       "free"
     ],
     "source": "hot",
-    "updated": "2026-11-29T22:53:14Z"
+    "updated": "2026-11-30T22:43:28Z"
   },
   {
     "name": "morluto/rea",
     "description": "Reverse engineer anything with agents, from app behavior down to native binaries.",
     "url": "https://github.com/morluto/rea",
     "homepage": "https://rea.tools",
-    "stars": 483288,
+    "stars": 484738,
     "language": "TypeScript",
     "topics": [
       "agent-skills",
@@ -65,14 +65,14 @@
       "cli"
     ],
     "source": "hot",
-    "updated": "2026-11-29T22:57:53Z"
+    "updated": "2026-11-30T22:56:05Z"
   },
   {
     "name": "freeCodeCamp/freeCodeCamp",
     "description": "freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free.",
     "url": "https://github.com/freeCodeCamp/freeCodeCamp",
     "homepage": "https://contribute.freecodecamp.org",
-    "stars": 459740,
+    "stars": 459774,
     "language": "TypeScript",
     "topics": [
       "careers",
@@ -82,92 +82,7 @@
       "d3"
     ],
     "source": "hot",
-    "updated": "2026-11-29T22:41:16Z"
-  },
-  {
-    "name": "sharkdp/bat",
-    "description": "A cat(1) clone with wings.",
-    "url": "https://github.com/sharkdp/bat",
-    "homepage": "",
-    "stars": 61612,
-    "language": "Rust",
-    "topics": [
-      "cli",
-      "command-line",
-      "git",
-      "hacktoberfest",
-      "rust"
-    ],
-    "source": "tool",
-    "updated": "2026-11-29T20:44:17Z"
-  },
-  {
-    "name": "sharkdp/fd",
-    "description": "A simple, fast and user-friendly alternative to 'find'",
-    "url": "https://github.com/sharkdp/fd",
-    "homepage": "",
-    "stars": 45289,
-    "language": "Rust",
-    "topics": [
-      "cli",
-      "command-line",
-      "filesystem",
-      "hacktoberfest",
-      "regex"
-    ],
-    "source": "tool",
-    "updated": "2026-11-29T22:52:00Z"
-  },
-  {
-    "name": "AykutSarac/jsoncrack.com",
-    "description": "✨ Innovative and open-source visualization application that transforms various data formats, such as JSON, YAML, XML and",
-    "url": "https://github.com/AykutSarac/jsoncrack.com",
-    "homepage": "https://jsoncrack.com/",
-    "stars": 44633,
-    "language": "TypeScript",
-    "topics": [
-      "csv",
-      "diagrams",
-      "graph",
-      "json",
-      "nextjs"
-    ],
-    "source": "tool",
-    "updated": "2026-11-29T14:36:15Z"
-  },
-  {
-    "name": "GyulyVGC/sniffnet",
-    "description": "Comfortably monitor your network traffic 🕵️‍♂️",
-    "url": "https://github.com/GyulyVGC/sniffnet",
-    "homepage": "https://sniffnet.app",
-    "stars": 43392,
-    "language": "Rust",
-    "topics": [
-      "app",
-      "application",
-      "cybersecurity",
-      "gui",
-      "iced"
-    ],
-    "source": "tool",
-    "updated": "2026-11-29T21:44:59Z"
-  },
-  {
-    "name": "CorentinTh/it-tools",
-    "description": "Collection of handy online tools for developers, with great UX. ",
-    "url": "https://github.com/CorentinTh/it-tools",
-    "homepage": "https://it-tools.tech",
-    "stars": 41391,
-    "language": "Vue",
-    "topics": [
-      "converter",
-      "developer-productivity",
-      "developer-tools",
-      "frontend",
-      "javascript"
-    ],
-    "source": "tool",
-    "updated": "2026-11-29T22:33:03Z"
+    "updated": "2026-11-30T22:29:54Z"
   },
   {
     "name": "pis10/TraceSurface",
@@ -187,71 +102,47 @@
     "updated": "2026-11-29T16:50:29Z"
   },
   {
-    "name": "WeWorker/WeWorker",
-    "description": "Open-source desktop AI agent that takes real actions on websites — 33 adapters for mail, shopping, social, and more.",
-    "url": "https://github.com/WeWorker/WeWorker",
-    "homepage": "https://www.weworker.cc",
-    "stars": 500,
-    "language": "JavaScript",
-    "topics": [
-      "adapter",
-      "ai-agent",
-      "ai-automation",
-      "browser-agent",
-      "browser-automation"
-    ],
-    "source": "new",
-    "updated": "2026-11-29T22:17:14Z"
-  },
-  {
-    "name": "alexturkey/voxcpm2-turkce-ses-tasarimi",
-    "description": "Turkish voice design with VoxCPM2 on a 4 GB GPU: describe a voice, pick a variant, read text in 30 languages. Patched au",
-    "url": "https://github.com/alexturkey/voxcpm2-turkce-ses-tasarimi",
+    "name": "HytidelLegend/ai-aug-edu",
+    "description": "",
+    "url": "https://github.com/HytidelLegend/ai-aug-edu",
     "homepage": "",
     "stars": 500,
     "language": "Python",
-    "topics": [
-      "cuda",
-      "ggml",
-      "low-vram",
-      "speech-synthesis",
-      "text-to-speech"
-    ],
+    "topics": [],
     "source": "new",
-    "updated": "2026-11-29T07:11:45Z"
+    "updated": "2026-11-30T14:06:22Z"
   },
   {
-    "name": "savvyagents/larasend",
-    "description": "Self-hosted transactional email platform — send through your own AWS SES account, keep the dashboard, API keys, delivery",
-    "url": "https://github.com/savvyagents/larasend",
-    "homepage": "https://larasend.com",
+    "name": "bobsupra/NuvioTVOS",
+    "description": "Nuvio tvOS client",
+    "url": "https://github.com/bobsupra/NuvioTVOS",
+    "homepage": "https://discord.gg/2YnNr2xmnJ",
     "stars": 500,
-    "language": "PHP",
-    "topics": [
-      "amazon-ses",
-      "docker",
-      "email",
-      "inertiajs",
-      "laravel"
-    ],
+    "language": "Swift",
+    "topics": [],
     "source": "new",
-    "updated": "2026-11-26T08:22:26Z"
+    "updated": "2026-11-30T22:11:45Z"
   },
   {
-    "name": "JoinChang/ghostlock-oneplus",
-    "description": "GhostLock (CVE-2026-43499) kernel exploit for Android devices with locked bootloader",
-    "url": "https://github.com/JoinChang/ghostlock-oneplus",
+    "name": "youshen2/MeloX",
+    "description": "专为 iOS 和 MacOS 原生开发的第三方网易云客户端，使用 SwiftUI 并基于液体玻璃设计，参考 iOS 26.6 / MacOS 26.6 版 Apple Music 的 UI 并提供特色功能。  /   A native th",
+    "url": "https://github.com/youshen2/MeloX",
+    "homepage": "https://melox.luoxe.cn",
+    "stars": 500,
+    "language": "Swift",
+    "topics": [],
+    "source": "new",
+    "updated": "2026-11-30T19:15:18Z"
+  },
+  {
+    "name": "yuedai-pbc/FINESSE-Financial-Reasoning-Agent",
+    "description": "Reference implementation of FINESSE: self-reflective multi-agent financial reasoning with dynamic expert routing and eth",
+    "url": "https://github.com/yuedai-pbc/FINESSE-Financial-Reasoning-Agent",
     "homepage": "",
     "stars": 499,
-    "language": "C",
-    "topics": [
-      "android",
-      "coloros",
-      "ghostlock",
-      "kernelsu",
-      "oneplus"
-    ],
+    "language": "Python",
+    "topics": [],
     "source": "new",
-    "updated": "2026-11-29T07:10:42Z"
+    "updated": "2026-11-30T07:42:09Z"
   }
 ]
