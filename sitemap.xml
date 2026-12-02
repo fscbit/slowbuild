@@ -407,6 +407,16 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://www.slowbuild.top/blog/tool-jsoncrackcom.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.slowbuild.top/blog/en/tool-jsoncrackcom.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://www.slowbuild.top/blog/tool-lampos.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
@@ -523,6 +533,16 @@
   </url>
   <url>
     <loc>https://www.slowbuild.top/blog/en/tool-skillalchemy.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.slowbuild.top/blog/tool-sniffnet.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.slowbuild.top/blog/en/tool-sniffnet.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
