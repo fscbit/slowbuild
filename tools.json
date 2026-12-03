@@ -1,10 +1,95 @@
 [
   {
+    "name": "codecrafters-io/build-your-own-x",
+    "description": "Master programming by recreating your favorite technologies from scratch.",
+    "url": "https://github.com/codecrafters-io/build-your-own-x",
+    "homepage": "https://codecrafters.io",
+    "stars": 567261,
+    "language": "Markdown",
+    "topics": [
+      "awesome-list",
+      "free",
+      "programming",
+      "tutorial-code",
+      "tutorial-exercises"
+    ],
+    "source": "hot",
+    "updated": "2026-12-03T22:59:03Z"
+  },
+  {
+    "name": "sindresorhus/awesome",
+    "description": "😎 Awesome lists about all kinds of interesting topics [NOTE: Pull requests are temporarily disabled until I have a chanc",
+    "url": "https://github.com/sindresorhus/awesome",
+    "homepage": "",
+    "stars": 547084,
+    "language": "",
+    "topics": [
+      "awesome",
+      "awesome-list",
+      "lists",
+      "resources",
+      "unicorns"
+    ],
+    "source": "hot",
+    "updated": "2026-12-03T23:00:01Z"
+  },
+  {
+    "name": "public-apis/public-apis",
+    "description": "A collective list of free APIs",
+    "url": "https://github.com/public-apis/public-apis",
+    "homepage": "https://APILayer.com/?utm_source=Github&utm_medium=Referral&utm_campaign=Public-apis-repo",
+    "stars": 502822,
+    "language": "Python",
+    "topics": [
+      "api",
+      "apis",
+      "dataset",
+      "development",
+      "free"
+    ],
+    "source": "hot",
+    "updated": "2026-12-03T22:59:16Z"
+  },
+  {
+    "name": "morluto/rea",
+    "description": "Reverse engineer anything with agents, from app behavior down to native binaries.",
+    "url": "https://github.com/morluto/rea",
+    "homepage": "https://rea.tools",
+    "stars": 488482,
+    "language": "TypeScript",
+    "topics": [
+      "agent-skills",
+      "ai",
+      "android",
+      "claude-code",
+      "cli"
+    ],
+    "source": "hot",
+    "updated": "2026-12-03T23:00:02Z"
+  },
+  {
+    "name": "freeCodeCamp/freeCodeCamp",
+    "description": "freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free.",
+    "url": "https://github.com/freeCodeCamp/freeCodeCamp",
+    "homepage": "https://contribute.freecodecamp.org",
+    "stars": 459906,
+    "language": "TypeScript",
+    "topics": [
+      "careers",
+      "certification",
+      "community",
+      "curriculum",
+      "d3"
+    ],
+    "source": "hot",
+    "updated": "2026-12-03T22:59:28Z"
+  },
+  {
     "name": "sharkdp/bat",
     "description": "A cat(1) clone with wings.",
     "url": "https://github.com/sharkdp/bat",
     "homepage": "",
-    "stars": 61704,
+    "stars": 61735,
     "language": "Rust",
     "topics": [
       "cli",
@@ -14,14 +99,14 @@
       "rust"
     ],
     "source": "tool",
-    "updated": "2026-12-02T22:19:19Z"
+    "updated": "2026-12-03T22:40:34Z"
   },
   {
     "name": "sharkdp/fd",
     "description": "A simple, fast and user-friendly alternative to 'find'",
     "url": "https://github.com/sharkdp/fd",
     "homepage": "",
-    "stars": 45366,
+    "stars": 45385,
     "language": "Rust",
     "topics": [
       "cli",
@@ -31,14 +116,14 @@
       "regex"
     ],
     "source": "tool",
-    "updated": "2026-12-02T22:56:18Z"
+    "updated": "2026-12-03T22:44:20Z"
   },
   {
     "name": "AykutSarac/jsoncrack.com",
     "description": "✨ Innovative and open-source visualization application that transforms various data formats, such as JSON, YAML, XML and",
     "url": "https://github.com/AykutSarac/jsoncrack.com",
     "homepage": "https://jsoncrack.com/",
-    "stars": 44665,
+    "stars": 44685,
     "language": "TypeScript",
     "topics": [
       "csv",
@@ -48,14 +133,14 @@
       "nextjs"
     ],
     "source": "tool",
-    "updated": "2026-12-02T22:31:46Z"
+    "updated": "2026-12-03T22:01:24Z"
   },
   {
     "name": "GyulyVGC/sniffnet",
     "description": "Comfortably monitor your network traffic 🕵️‍♂️",
     "url": "https://github.com/GyulyVGC/sniffnet",
     "homepage": "https://sniffnet.app",
-    "stars": 43475,
+    "stars": 43484,
     "language": "Rust",
     "topics": [
       "app",
@@ -65,14 +150,14 @@
       "iced"
     ],
     "source": "tool",
-    "updated": "2026-12-02T21:25:33Z"
+    "updated": "2026-12-03T22:18:53Z"
   },
   {
     "name": "CorentinTh/it-tools",
     "description": "Collection of handy online tools for developers, with great UX. ",
     "url": "https://github.com/CorentinTh/it-tools",
     "homepage": "https://it-tools.tech",
-    "stars": 41413,
+    "stars": 41420,
     "language": "Vue",
     "topics": [
       "converter",
@@ -82,6 +167,91 @@
       "javascript"
     ],
     "source": "tool",
-    "updated": "2026-12-02T21:19:33Z"
+    "updated": "2026-12-03T22:50:51Z"
+  },
+  {
+    "name": "gfydfhcf/wechat-ilink-muse-bridge",
+    "description": "把 Muse（Meta 个人 AI 助理）接进微信：腾讯官方 iLink 协议、长轮询秒级收消息、连发消息合并、主动推送、媒体断点续传",
+    "url": "https://github.com/gfydfhcf/wechat-ilink-muse-bridge",
+    "homepage": "",
+    "stars": 500,
+    "language": "Python",
+    "topics": [
+      "ai-agents",
+      "chatbot",
+      "claude",
+      "ilink",
+      "python"
+    ],
+    "source": "new",
+    "updated": "2026-12-03T17:25:17Z"
+  },
+  {
+    "name": "pis10/TraceSurface",
+    "description": "发现藏在前端代码里的 API，验证未授权访问风险 · 动态浏览器追踪 × JavaScript 静态分析",
+    "url": "https://github.com/pis10/TraceSurface",
+    "homepage": "",
+    "stars": 500,
+    "language": "Python",
+    "topics": [
+      "api-discovery",
+      "api-security",
+      "bug-bounty",
+      "penetration-testing",
+      "playwright"
+    ],
+    "source": "new",
+    "updated": "2026-11-29T16:50:29Z"
+  },
+  {
+    "name": "vibeinging/dsh-desktop",
+    "description": "DeepSeek Harness Desktop App: a local AI desktop workspace for DSH Sessions, projects, files, web research, plugins, and",
+    "url": "https://github.com/vibeinging/dsh-desktop",
+    "homepage": "",
+    "stars": 500,
+    "language": "JavaScript",
+    "topics": [
+      "agentic-workflows",
+      "ai-agent",
+      "ai-workbench",
+      "data-analysis",
+      "deepseek-harness"
+    ],
+    "source": "new",
+    "updated": "2026-12-02T11:10:07Z"
+  },
+  {
+    "name": "josskixg/renjana",
+    "description": "Android virtual container app — run multiple isolated instances of any app, each with its own storage, Google account & ",
+    "url": "https://github.com/josskixg/renjana",
+    "homepage": "",
+    "stars": 500,
+    "language": "Kotlin",
+    "topics": [
+      "android",
+      "android-container",
+      "app-cloner",
+      "isolation",
+      "kotlin"
+    ],
+    "source": "new",
+    "updated": "2026-12-03T17:26:41Z"
+  },
+  {
+    "name": "SpatiaOS/Procedura",
+    "description": "Agentic 3D Modeling with Procedural Control — turns a text prompt into an editable parametric program, with optional per",
+    "url": "https://github.com/SpatiaOS/Procedura",
+    "homepage": "https://spatiaos.github.io/projects/procedura/",
+    "stars": 500,
+    "language": "TypeScript",
+    "topics": [
+      "3d-generation",
+      "cad",
+      "generative-3d",
+      "llm-agent",
+      "openusd"
+    ],
+    "source": "new",
+    "updated": "2026-12-03T17:57:29Z"
   }
 ]
