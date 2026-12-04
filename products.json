@@ -5440,6 +5440,116 @@
     "category": "bundle"
   },
   {
+    "id": "gh-codecrafters-io-build-your-own",
+    "type": "digital",
+    "image": "https://www.slowbuild.top/images/default-tool.png",
+    "icon": "⚡",
+    "price": 0,
+    "buyLink": "https://github.com/codecrafters-io/build-your-own-x",
+    "github": "codecrafters-io/build-your-own-x",
+    "github_stars": 567457,
+    "name": {
+      "en": "codecrafters-io/build-your-own-x",
+      "zh-CN": "codecrafters-io/build-your-own-x (GitHub ⭐567457)",
+      "zh-TW": "codecrafters-io/build-your-own-x (GitHub ⭐567457)"
+    },
+    "desc": {
+      "en": "Master programming by recreating your favorite technologies from scratch.",
+      "zh-CN": "Master programming by recreating your favorite technologies from scratch. | GitHub 567457+ Stars 开源项目",
+      "zh-TW": "Master programming by recreating your favorite technologies from scratch. | GitHub 567457+ Stars 開源項目"
+    },
+    "category": "github-tools",
+    "source": "auto"
+  },
+  {
+    "id": "gh-sindresorhus-awesome",
+    "type": "digital",
+    "image": "https://www.slowbuild.top/images/default-tool.png",
+    "icon": "🛠️",
+    "price": 0,
+    "buyLink": "https://github.com/sindresorhus/awesome",
+    "github": "sindresorhus/awesome",
+    "github_stars": 547600,
+    "name": {
+      "en": "sindresorhus/awesome",
+      "zh-CN": "sindresorhus/awesome (GitHub ⭐547600)",
+      "zh-TW": "sindresorhus/awesome (GitHub ⭐547600)"
+    },
+    "desc": {
+      "en": "😎 Awesome lists about all kinds of interesting topics [NOTE: Pull requests are temporarily disabled until I have a chance to catch up with the existin",
+      "zh-CN": "😎 Awesome lists about all kinds of interesting topics [NOTE: Pull requests are temporarily disabled until I have a chance to catch up with the existin | GitHub 547600+ Stars 开源项目",
+      "zh-TW": "😎 Awesome lists about all kinds of interesting topics [NOTE: Pull requests are temporarily disabled until I have a chance to catch up with the existin | GitHub 547600+ Stars 開源項目"
+    },
+    "category": "github-tools",
+    "source": "auto"
+  },
+  {
+    "id": "gh-public-apis-public-apis",
+    "type": "digital",
+    "image": "https://www.slowbuild.top/images/default-tool.png",
+    "icon": "🔮",
+    "price": 0,
+    "buyLink": "https://github.com/public-apis/public-apis",
+    "github": "public-apis/public-apis",
+    "github_stars": 502980,
+    "name": {
+      "en": "public-apis/public-apis",
+      "zh-CN": "public-apis/public-apis (GitHub ⭐502980)",
+      "zh-TW": "public-apis/public-apis (GitHub ⭐502980)"
+    },
+    "desc": {
+      "en": "A collective list of free APIs",
+      "zh-CN": "A collective list of free APIs | GitHub 502980+ Stars 开源项目",
+      "zh-TW": "A collective list of free APIs | GitHub 502980+ Stars 開源項目"
+    },
+    "category": "github-tools",
+    "source": "auto"
+  },
+  {
+    "id": "gh-jia-ethan-keysmith-switch",
+    "type": "digital",
+    "image": "https://www.slowbuild.top/images/default-tool.png",
+    "icon": "🎯",
+    "price": 0,
+    "buyLink": "https://github.com/Jia-Ethan/keysmith-switch",
+    "github": "Jia-Ethan/keysmith-switch",
+    "github_stars": 500,
+    "name": {
+      "en": "Jia-Ethan/keysmith-switch",
+      "zh-CN": "Jia-Ethan/keysmith-switch (GitHub ⭐500)",
+      "zh-TW": "Jia-Ethan/keysmith-switch (GitHub ⭐500)"
+    },
+    "desc": {
+      "en": "Unified desktop manager for Keysmith prompt and instruction profiles.",
+      "zh-CN": "Unified desktop manager for Keysmith prompt and instruction profiles. | GitHub 500+ Stars 开源项目",
+      "zh-TW": "Unified desktop manager for Keysmith prompt and instruction profiles. | GitHub 500+ Stars 開源項目"
+    },
+    "category": "github-tools",
+    "source": "auto"
+  },
+  {
+    "id": "gh-open-knowledge-format-open-kno",
+    "type": "digital",
+    "image": "https://www.slowbuild.top/images/default-tool.png",
+    "icon": "🖥️",
+    "price": 0,
+    "buyLink": "https://github.com/open-knowledge-format/open-knowledge-format",
+    "github": "open-knowledge-format/open-knowledge-format",
+    "github_stars": 500,
+    "name": {
+      "en": "open-knowledge-format/open-knowledge-format",
+      "zh-CN": "open-knowledge-format/open-knowledge-format (GitHub ⭐500)",
+      "zh-TW": "open-knowledge-format/open-knowledge-format (GitHub ⭐500)"
+    },
+    "desc": {
+      "en": "open-knowledge-format/open-knowledge-format - Open source tool",
+      "zh-CN": "open-knowledge-format/open-knowledge-format - Open source tool | GitHub 500+ Stars 开源项目",
+      "zh-TW": "open-knowledge-format/open-knowledge-format - Open source tool | GitHub 500+ Stars 開源項目"
+    },
+    "category": "github-tools",
+    "source": "auto"
+  },
+  {
     "id": "gh-morluto-rea",
     "type": "digital",
     "image": "https://www.slowbuild.top/images/default-tool.png",
@@ -5655,116 +5765,6 @@
       "en": "✨ Innovative and open-source visualization application that transforms various data formats, such as JSON, YAML, XML and CSV into interactive graphs.",
       "zh-CN": "✨ Innovative and open-source visualization application that transforms various data formats, such as JSON, YAML, XML and CSV into interactive graphs. | GitHub 44640+ Stars 开源项目",
       "zh-TW": "✨ Innovative and open-source visualization application that transforms various data formats, such as JSON, YAML, XML and CSV into interactive graphs. | GitHub 44640+ Stars 開源項目"
-    },
-    "category": "github-tools",
-    "source": "auto"
-  },
-  {
-    "id": "gh-gyulyvgc-sniffnet",
-    "type": "digital",
-    "image": "https://www.slowbuild.top/images/default-tool.png",
-    "icon": "📦",
-    "price": 0,
-    "buyLink": "https://github.com/GyulyVGC/sniffnet",
-    "github": "GyulyVGC/sniffnet",
-    "github_stars": 43457,
-    "name": {
-      "en": "GyulyVGC/sniffnet",
-      "zh-CN": "GyulyVGC/sniffnet (GitHub ⭐43457)",
-      "zh-TW": "GyulyVGC/sniffnet (GitHub ⭐43457)"
-    },
-    "desc": {
-      "en": "Comfortably monitor your network traffic 🕵️‍♂️",
-      "zh-CN": "Comfortably monitor your network traffic 🕵️‍♂️ | GitHub 43457+ Stars 开源项目",
-      "zh-TW": "Comfortably monitor your network traffic 🕵️‍♂️ | GitHub 43457+ Stars 開源項目"
-    },
-    "category": "github-tools",
-    "source": "auto"
-  },
-  {
-    "id": "gh-corentinth-it-tools",
-    "type": "digital",
-    "image": "https://www.slowbuild.top/images/default-tool.png",
-    "icon": "💡",
-    "price": 0,
-    "buyLink": "https://github.com/CorentinTh/it-tools",
-    "github": "CorentinTh/it-tools",
-    "github_stars": 41405,
-    "name": {
-      "en": "CorentinTh/it-tools",
-      "zh-CN": "CorentinTh/it-tools (GitHub ⭐41405)",
-      "zh-TW": "CorentinTh/it-tools (GitHub ⭐41405)"
-    },
-    "desc": {
-      "en": "Collection of handy online tools for developers, with great UX.",
-      "zh-CN": "Collection of handy online tools for developers, with great UX. | GitHub 41405+ Stars 开源项目",
-      "zh-TW": "Collection of handy online tools for developers, with great UX. | GitHub 41405+ Stars 開源項目"
-    },
-    "category": "github-tools",
-    "source": "auto"
-  },
-  {
-    "id": "gh-lemonadesaltbagel-sill",
-    "type": "digital",
-    "image": "https://www.slowbuild.top/images/default-tool.png",
-    "icon": "🛠️",
-    "price": 0,
-    "buyLink": "https://github.com/lemonadesaltbagel/sill",
-    "github": "lemonadesaltbagel/sill",
-    "github_stars": 500,
-    "name": {
-      "en": "lemonadesaltbagel/sill",
-      "zh-CN": "lemonadesaltbagel/sill (GitHub ⭐500)",
-      "zh-TW": "lemonadesaltbagel/sill (GitHub ⭐500)"
-    },
-    "desc": {
-      "en": "Native Windows Bash for AI coding agents. Run Claude Code, Codex, opencode & Gemini CLI without Git Bash, MSYS2 or WSL. Built in Rust, with MCP suppor",
-      "zh-CN": "Native Windows Bash for AI coding agents. Run Claude Code, Codex, opencode & Gemini CLI without Git Bash, MSYS2 or WSL. Built in Rust, with MCP suppor | GitHub 500+ Stars 开源项目",
-      "zh-TW": "Native Windows Bash for AI coding agents. Run Claude Code, Codex, opencode & Gemini CLI without Git Bash, MSYS2 or WSL. Built in Rust, with MCP suppor | GitHub 500+ Stars 開源項目"
-    },
-    "category": "github-tools",
-    "source": "auto"
-  },
-  {
-    "id": "gh-tencent-hunyuan-movieroll",
-    "type": "digital",
-    "image": "https://www.slowbuild.top/images/default-tool.png",
-    "icon": "🔮",
-    "price": 0,
-    "buyLink": "https://github.com/Tencent-Hunyuan/MovieRoll",
-    "github": "Tencent-Hunyuan/MovieRoll",
-    "github_stars": 500,
-    "name": {
-      "en": "Tencent-Hunyuan/MovieRoll",
-      "zh-CN": "Tencent-Hunyuan/MovieRoll (GitHub ⭐500)",
-      "zh-TW": "Tencent-Hunyuan/MovieRoll (GitHub ⭐500)"
-    },
-    "desc": {
-      "en": "Tencent-Hunyuan/MovieRoll - Open source tool",
-      "zh-CN": "Tencent-Hunyuan/MovieRoll - Open source tool | GitHub 500+ Stars 开源项目",
-      "zh-TW": "Tencent-Hunyuan/MovieRoll - Open source tool | GitHub 500+ Stars 開源項目"
-    },
-    "category": "github-tools",
-    "source": "auto"
-  },
-  {
-    "id": "gh-mengmengcode-clicd",
-    "type": "digital",
-    "image": "https://www.slowbuild.top/images/default-tool.png",
-    "icon": "⚡",
-    "price": 0,
-    "buyLink": "https://github.com/MengMengCode/CLICD",
-    "github": "MengMengCode/CLICD",
-    "github_stars": 500,
-    "name": {
-      "en": "MengMengCode/CLICD",
-      "zh-CN": "MengMengCode/CLICD (GitHub ⭐500)",
-      "zh-TW": "MengMengCode/CLICD (GitHub ⭐500)"
-    },
-    "desc": {
-      "en": "CLICD is a lightweight LXC/KVM virtualization management panel featuring a web console, batch operations, image management, NAT networking, IPv6 alloc",
-      "zh-CN": "CLICD is a lightweight LXC/KVM virtualization management panel featuring a web console, batch operations, image management, NAT networking, IPv6 alloc | GitHub 500+ Stars 开源项目",
-      "zh-TW": "CLICD is a lightweight LXC/KVM virtualization management panel featuring a web console, batch operations, image management, NAT networking, IPv6 alloc | GitHub 500+ Stars 開源項目"
     },
     "category": "github-tools",
     "source": "auto"
