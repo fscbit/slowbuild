@@ -4,7 +4,7 @@
     "description": "Master programming by recreating your favorite technologies from scratch.",
     "url": "https://github.com/codecrafters-io/build-your-own-x",
     "homepage": "https://codecrafters.io",
-    "stars": 567611,
+    "stars": 567752,
     "language": "Markdown",
     "topics": [
       "awesome-list",
@@ -14,14 +14,14 @@
       "tutorial-exercises"
     ],
     "source": "hot",
-    "updated": "2026-12-05T22:49:31Z"
+    "updated": "2026-12-06T22:59:41Z"
   },
   {
     "name": "sindresorhus/awesome",
     "description": "😎 Awesome lists about all kinds of interesting topics [NOTE: Pull requests are temporarily disabled until I have a chanc",
     "url": "https://github.com/sindresorhus/awesome",
     "homepage": "",
-    "stars": 548056,
+    "stars": 548587,
     "language": "",
     "topics": [
       "awesome",
@@ -31,14 +31,14 @@
       "unicorns"
     ],
     "source": "hot",
-    "updated": "2026-12-05T22:50:07Z"
+    "updated": "2026-12-06T22:59:41Z"
   },
   {
     "name": "public-apis/public-apis",
     "description": "A collective list of free APIs",
     "url": "https://github.com/public-apis/public-apis",
     "homepage": "https://APILayer.com/?utm_source=Github&utm_medium=Referral&utm_campaign=Public-apis-repo",
-    "stars": 503112,
+    "stars": 503320,
     "language": "Python",
     "topics": [
       "api",
@@ -48,14 +48,14 @@
       "free"
     ],
     "source": "hot",
-    "updated": "2026-12-05T22:59:04Z"
+    "updated": "2026-12-06T22:49:51Z"
   },
   {
     "name": "morluto/rea",
     "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:      ",
     "url": "https://github.com/morluto/rea",
     "homepage": "https://rea.tools",
-    "stars": 490465,
+    "stars": 491388,
     "language": "TypeScript",
     "topics": [
       "agent-skills",
@@ -65,14 +65,14 @@
       "cli"
     ],
     "source": "hot",
-    "updated": "2026-12-05T22:58:06Z"
+    "updated": "2026-12-06T22:59:31Z"
   },
   {
     "name": "freeCodeCamp/freeCodeCamp",
     "description": "freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free.",
     "url": "https://github.com/freeCodeCamp/freeCodeCamp",
     "homepage": "https://contribute.freecodecamp.org",
-    "stars": 459951,
+    "stars": 459988,
     "language": "TypeScript",
     "topics": [
       "careers",
@@ -82,14 +82,14 @@
       "d3"
     ],
     "source": "hot",
-    "updated": "2026-12-05T22:38:11Z"
+    "updated": "2026-12-06T22:29:44Z"
   },
   {
     "name": "sharkdp/bat",
     "description": "A cat(1) clone with wings.",
     "url": "https://github.com/sharkdp/bat",
     "homepage": "",
-    "stars": 61801,
+    "stars": 61831,
     "language": "Rust",
     "topics": [
       "cli",
@@ -99,14 +99,14 @@
       "rust"
     ],
     "source": "tool",
-    "updated": "2026-12-05T22:17:02Z"
+    "updated": "2026-12-06T22:37:07Z"
   },
   {
     "name": "sharkdp/fd",
     "description": "A simple, fast and user-friendly alternative to 'find'",
     "url": "https://github.com/sharkdp/fd",
     "homepage": "",
-    "stars": 45427,
+    "stars": 45441,
     "language": "Rust",
     "topics": [
       "cli",
@@ -116,14 +116,14 @@
       "regex"
     ],
     "source": "tool",
-    "updated": "2026-12-05T21:37:40Z"
+    "updated": "2026-12-06T22:32:32Z"
   },
   {
     "name": "AykutSarac/jsoncrack.com",
     "description": "✨ Innovative and open-source visualization application that transforms various data formats, such as JSON, YAML, XML and",
     "url": "https://github.com/AykutSarac/jsoncrack.com",
     "homepage": "https://jsoncrack.com/",
-    "stars": 44696,
+    "stars": 44702,
     "language": "TypeScript",
     "topics": [
       "csv",
@@ -133,14 +133,14 @@
       "nextjs"
     ],
     "source": "tool",
-    "updated": "2026-12-05T19:58:50Z"
+    "updated": "2026-12-06T21:44:42Z"
   },
   {
     "name": "GyulyVGC/sniffnet",
     "description": "Comfortably monitor your network traffic 🕵️‍♂️",
     "url": "https://github.com/GyulyVGC/sniffnet",
     "homepage": "https://sniffnet.app",
-    "stars": 43551,
+    "stars": 43634,
     "language": "Rust",
     "topics": [
       "app",
@@ -150,14 +150,14 @@
       "iced"
     ],
     "source": "tool",
-    "updated": "2026-12-05T22:52:49Z"
+    "updated": "2026-12-06T22:29:32Z"
   },
   {
     "name": "CorentinTh/it-tools",
     "description": "Collection of handy online tools for developers, with great UX. ",
     "url": "https://github.com/CorentinTh/it-tools",
     "homepage": "https://it-tools.tech",
-    "stars": 41434,
+    "stars": 41445,
     "language": "Vue",
     "topics": [
       "converter",
@@ -167,24 +167,7 @@
       "javascript"
     ],
     "source": "tool",
-    "updated": "2026-12-05T22:14:01Z"
-  },
-  {
-    "name": "niyongsheng/AudioScript",
-    "description": "[讯飞同传]免费平替——监听麦克风、应用、系统音频实时翻译转写，国际会议、外语播客、游戏语音、生肉影视，屏幕浮窗、实时字幕、离线识别。Offline real-time audio transcription with floating s",
-    "url": "https://github.com/niyongsheng/AudioScript",
-    "homepage": "https://audioscript.looplooptech.com/",
-    "stars": 500,
-    "language": "Rust",
-    "topics": [
-      "audio-transcription",
-      "audio2text",
-      "cross-platform",
-      "offline-first",
-      "rust"
-    ],
-    "source": "new",
-    "updated": "2026-12-05T15:56:24Z"
+    "updated": "2026-12-06T22:18:08Z"
   },
   {
     "name": "pis10/TraceSurface",
@@ -221,37 +204,36 @@
     "updated": "2026-12-02T11:10:07Z"
   },
   {
-    "name": "Jia-Ethan/keysmith-switch",
-    "description": "Unified desktop manager for Keysmith prompt and instruction profiles.",
-    "url": "https://github.com/Jia-Ethan/keysmith-switch",
-    "homepage": "https://jia-ethan.github.io/keysmith-switch-site/",
-    "stars": 500,
-    "language": "Rust",
-    "topics": [
-      "claude-code",
-      "codex",
-      "desktop-app",
-      "grok",
-      "prompt-management"
-    ],
-    "source": "new",
-    "updated": "2026-12-05T15:27:53Z"
-  },
-  {
-    "name": "josskixg/renjana",
-    "description": "Android virtual container app — run multiple isolated instances of any app, each with its own storage, Google account & ",
-    "url": "https://github.com/josskixg/renjana",
+    "name": "inclusionAI/CodeWorldModel",
+    "description": "",
+    "url": "https://github.com/inclusionAI/CodeWorldModel",
     "homepage": "",
     "stars": 500,
-    "language": "Kotlin",
-    "topics": [
-      "android",
-      "android-container",
-      "app-cloner",
-      "isolation",
-      "kotlin"
-    ],
+    "language": "Python",
+    "topics": [],
     "source": "new",
-    "updated": "2026-12-03T17:26:41Z"
+    "updated": "2026-12-06T16:08:22Z"
+  },
+  {
+    "name": "MiaM1ku/uu-enhance",
+    "description": "UU远程增强 - GameViewer 功能增强补丁",
+    "url": "https://github.com/MiaM1ku/uu-enhance",
+    "homepage": "",
+    "stars": 500,
+    "language": "C++",
+    "topics": [],
+    "source": "new",
+    "updated": "2026-12-06T22:49:16Z"
+  },
+  {
+    "name": "inforcqb/susfs4ksu-for-lkm",
+    "description": "SUSFS ported to a loadable kernel module (LKM) for GKI/CFI devices, loaded via KernelSU ksud",
+    "url": "https://github.com/inforcqb/susfs4ksu-for-lkm",
+    "homepage": "https://inforcqb.github.io/susfs4ksu-for-lkm/",
+    "stars": 500,
+    "language": "C",
+    "topics": [],
+    "source": "new",
+    "updated": "2026-12-06T20:14:30Z"
   }
 ]
