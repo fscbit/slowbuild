@@ -4,7 +4,7 @@
     "description": "Master programming by recreating your favorite technologies from scratch.",
     "url": "https://github.com/codecrafters-io/build-your-own-x",
     "homepage": "https://codecrafters.io",
-    "stars": 567752,
+    "stars": 567955,
     "language": "Markdown",
     "topics": [
       "awesome-list",
@@ -14,14 +14,14 @@
       "tutorial-exercises"
     ],
     "source": "hot",
-    "updated": "2026-12-06T22:59:41Z"
+    "updated": "2026-12-07T22:51:15Z"
   },
   {
     "name": "sindresorhus/awesome",
     "description": "😎 Awesome lists about all kinds of interesting topics [NOTE: Pull requests are temporarily disabled until I have a chanc",
     "url": "https://github.com/sindresorhus/awesome",
     "homepage": "",
-    "stars": 548587,
+    "stars": 549090,
     "language": "",
     "topics": [
       "awesome",
@@ -31,14 +31,14 @@
       "unicorns"
     ],
     "source": "hot",
-    "updated": "2026-12-06T22:59:41Z"
+    "updated": "2026-12-07T22:53:51Z"
   },
   {
     "name": "public-apis/public-apis",
     "description": "A collective list of free APIs",
     "url": "https://github.com/public-apis/public-apis",
     "homepage": "https://APILayer.com/?utm_source=Github&utm_medium=Referral&utm_campaign=Public-apis-repo",
-    "stars": 503320,
+    "stars": 503530,
     "language": "Python",
     "topics": [
       "api",
@@ -48,14 +48,14 @@
       "free"
     ],
     "source": "hot",
-    "updated": "2026-12-06T22:49:51Z"
+    "updated": "2026-12-07T22:58:24Z"
   },
   {
     "name": "morluto/rea",
     "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:      ",
     "url": "https://github.com/morluto/rea",
     "homepage": "https://rea.tools",
-    "stars": 491388,
+    "stars": 492481,
     "language": "TypeScript",
     "topics": [
       "agent-skills",
@@ -65,14 +65,14 @@
       "cli"
     ],
     "source": "hot",
-    "updated": "2026-12-06T22:59:31Z"
+    "updated": "2026-12-07T22:55:09Z"
   },
   {
     "name": "freeCodeCamp/freeCodeCamp",
     "description": "freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free.",
     "url": "https://github.com/freeCodeCamp/freeCodeCamp",
     "homepage": "https://contribute.freecodecamp.org",
-    "stars": 459988,
+    "stars": 460034,
     "language": "TypeScript",
     "topics": [
       "careers",
@@ -82,14 +82,14 @@
       "d3"
     ],
     "source": "hot",
-    "updated": "2026-12-06T22:29:44Z"
+    "updated": "2026-12-07T20:34:59Z"
   },
   {
     "name": "sharkdp/bat",
     "description": "A cat(1) clone with wings.",
     "url": "https://github.com/sharkdp/bat",
     "homepage": "",
-    "stars": 61831,
+    "stars": 61883,
     "language": "Rust",
     "topics": [
       "cli",
@@ -99,14 +99,14 @@
       "rust"
     ],
     "source": "tool",
-    "updated": "2026-12-06T22:37:07Z"
+    "updated": "2026-12-07T22:49:31Z"
   },
   {
     "name": "sharkdp/fd",
     "description": "A simple, fast and user-friendly alternative to 'find'",
     "url": "https://github.com/sharkdp/fd",
     "homepage": "",
-    "stars": 45441,
+    "stars": 45468,
     "language": "Rust",
     "topics": [
       "cli",
@@ -116,14 +116,14 @@
       "regex"
     ],
     "source": "tool",
-    "updated": "2026-12-06T22:32:32Z"
+    "updated": "2026-12-07T22:30:23Z"
   },
   {
     "name": "AykutSarac/jsoncrack.com",
     "description": "✨ Innovative and open-source visualization application that transforms various data formats, such as JSON, YAML, XML and",
     "url": "https://github.com/AykutSarac/jsoncrack.com",
     "homepage": "https://jsoncrack.com/",
-    "stars": 44702,
+    "stars": 44704,
     "language": "TypeScript",
     "topics": [
       "csv",
@@ -133,14 +133,14 @@
       "nextjs"
     ],
     "source": "tool",
-    "updated": "2026-12-06T21:44:42Z"
+    "updated": "2026-12-07T22:41:53Z"
   },
   {
     "name": "GyulyVGC/sniffnet",
     "description": "Comfortably monitor your network traffic 🕵️‍♂️",
     "url": "https://github.com/GyulyVGC/sniffnet",
     "homepage": "https://sniffnet.app",
-    "stars": 43634,
+    "stars": 43690,
     "language": "Rust",
     "topics": [
       "app",
@@ -150,14 +150,14 @@
       "iced"
     ],
     "source": "tool",
-    "updated": "2026-12-06T22:29:32Z"
+    "updated": "2026-12-07T22:17:28Z"
   },
   {
     "name": "CorentinTh/it-tools",
     "description": "Collection of handy online tools for developers, with great UX. ",
     "url": "https://github.com/CorentinTh/it-tools",
     "homepage": "https://it-tools.tech",
-    "stars": 41445,
+    "stars": 41453,
     "language": "Vue",
     "topics": [
       "converter",
@@ -167,7 +167,7 @@
       "javascript"
     ],
     "source": "tool",
-    "updated": "2026-12-06T22:18:08Z"
+    "updated": "2026-12-07T19:14:16Z"
   },
   {
     "name": "pis10/TraceSurface",
@@ -204,36 +204,42 @@
     "updated": "2026-12-02T11:10:07Z"
   },
   {
-    "name": "inclusionAI/CodeWorldModel",
-    "description": "",
-    "url": "https://github.com/inclusionAI/CodeWorldModel",
-    "homepage": "",
+    "name": "ianshulyadav/PixelMusic",
+    "description": "Pixel Music is an open-source Android music player. Stream YouTube Music & Telegram, play Hi-Res lossless FLAC, with syn",
+    "url": "https://github.com/ianshulyadav/PixelMusic",
+    "homepage": "https://pixelmusic.me",
     "stars": 500,
-    "language": "Python",
-    "topics": [],
+    "language": "Kotlin",
+    "topics": [
+      "android",
+      "flac",
+      "innertube",
+      "lossless",
+      "material-3-expressive"
+    ],
     "source": "new",
-    "updated": "2026-12-06T16:08:22Z"
+    "updated": "2026-12-07T22:57:21Z"
   },
   {
-    "name": "MiaM1ku/uu-enhance",
-    "description": "UU远程增强 - GameViewer 功能增强补丁",
-    "url": "https://github.com/MiaM1ku/uu-enhance",
-    "homepage": "",
-    "stars": 500,
-    "language": "C++",
+    "name": "lyallcooper/justif",
+    "description": "Text justification for perfectionists",
+    "url": "https://github.com/lyallcooper/justif",
+    "homepage": "https://justif.lyall.co",
+    "stars": 499,
+    "language": "TypeScript",
     "topics": [],
     "source": "new",
-    "updated": "2026-12-06T22:49:16Z"
+    "updated": "2026-12-06T20:24:37Z"
   },
   {
-    "name": "inforcqb/susfs4ksu-for-lkm",
-    "description": "SUSFS ported to a loadable kernel module (LKM) for GKI/CFI devices, loaded via KernelSU ksud",
-    "url": "https://github.com/inforcqb/susfs4ksu-for-lkm",
-    "homepage": "https://inforcqb.github.io/susfs4ksu-for-lkm/",
-    "stars": 500,
-    "language": "C",
+    "name": "openclaw/openclaw-enterprise",
+    "description": "The Enterprise-grade Control Plane for modern agentic workloads",
+    "url": "https://github.com/openclaw/openclaw-enterprise",
+    "homepage": "",
+    "stars": 499,
+    "language": "TypeScript",
     "topics": [],
     "source": "new",
-    "updated": "2026-12-06T20:14:30Z"
+    "updated": "2026-12-07T16:49:14Z"
   }
 ]
