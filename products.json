@@ -5440,6 +5440,182 @@
     "category": "bundle"
   },
   {
+    "id": "gh-codecrafters-io-build-your-own",
+    "type": "digital",
+    "image": "https://www.slowbuild.top/images/default-tool.png",
+    "icon": "🎯",
+    "price": 0,
+    "buyLink": "https://github.com/codecrafters-io/build-your-own-x",
+    "github": "codecrafters-io/build-your-own-x",
+    "github_stars": 568160,
+    "name": {
+      "en": "codecrafters-io/build-your-own-x",
+      "zh-CN": "codecrafters-io/build-your-own-x (GitHub ⭐568160)",
+      "zh-TW": "codecrafters-io/build-your-own-x (GitHub ⭐568160)"
+    },
+    "desc": {
+      "en": "Master programming by recreating your favorite technologies from scratch.",
+      "zh-CN": "Master programming by recreating your favorite technologies from scratch. | GitHub 568160+ Stars 开源项目",
+      "zh-TW": "Master programming by recreating your favorite technologies from scratch. | GitHub 568160+ Stars 開源項目"
+    },
+    "category": "github-tools",
+    "source": "auto"
+  },
+  {
+    "id": "gh-sindresorhus-awesome",
+    "type": "digital",
+    "image": "https://www.slowbuild.top/images/default-tool.png",
+    "icon": "🛠️",
+    "price": 0,
+    "buyLink": "https://github.com/sindresorhus/awesome",
+    "github": "sindresorhus/awesome",
+    "github_stars": 549604,
+    "name": {
+      "en": "sindresorhus/awesome",
+      "zh-CN": "sindresorhus/awesome (GitHub ⭐549604)",
+      "zh-TW": "sindresorhus/awesome (GitHub ⭐549604)"
+    },
+    "desc": {
+      "en": "😎 Awesome lists about all kinds of interesting topics [NOTE: Pull requests are temporarily disabled until I have a chance to catch up with the existin",
+      "zh-CN": "😎 Awesome lists about all kinds of interesting topics [NOTE: Pull requests are temporarily disabled until I have a chance to catch up with the existin | GitHub 549604+ Stars 开源项目",
+      "zh-TW": "😎 Awesome lists about all kinds of interesting topics [NOTE: Pull requests are temporarily disabled until I have a chance to catch up with the existin | GitHub 549604+ Stars 開源項目"
+    },
+    "category": "github-tools",
+    "source": "auto"
+  },
+  {
+    "id": "gh-public-apis-public-apis",
+    "type": "digital",
+    "image": "https://www.slowbuild.top/images/default-tool.png",
+    "icon": "🎯",
+    "price": 0,
+    "buyLink": "https://github.com/public-apis/public-apis",
+    "github": "public-apis/public-apis",
+    "github_stars": 503754,
+    "name": {
+      "en": "public-apis/public-apis",
+      "zh-CN": "public-apis/public-apis (GitHub ⭐503754)",
+      "zh-TW": "public-apis/public-apis (GitHub ⭐503754)"
+    },
+    "desc": {
+      "en": "A collective list of free APIs",
+      "zh-CN": "A collective list of free APIs | GitHub 503754+ Stars 开源项目",
+      "zh-TW": "A collective list of free APIs | GitHub 503754+ Stars 開源項目"
+    },
+    "category": "github-tools",
+    "source": "auto"
+  },
+  {
+    "id": "gh-morluto-rea",
+    "type": "digital",
+    "image": "https://www.slowbuild.top/images/default-tool.png",
+    "icon": "⚙️",
+    "price": 0,
+    "buyLink": "https://github.com/morluto/rea",
+    "github": "morluto/rea",
+    "github_stars": 493662,
+    "name": {
+      "en": "morluto/rea",
+      "zh-CN": "morluto/rea (GitHub ⭐493662)",
+      "zh-TW": "morluto/rea (GitHub ⭐493662)"
+    },
+    "desc": {
+      "en": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg",
+      "zh-CN": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg | GitHub 493662+ Stars 开源项目",
+      "zh-TW": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg | GitHub 493662+ Stars 開源項目"
+    },
+    "category": "github-tools",
+    "source": "auto"
+  },
+  {
+    "id": "gh-nanmicoder-open-image-prompts",
+    "type": "digital",
+    "image": "https://www.slowbuild.top/images/default-tool.png",
+    "icon": "💡",
+    "price": 0,
+    "buyLink": "https://github.com/NanmiCoder/open-image-prompts",
+    "github": "NanmiCoder/open-image-prompts",
+    "github_stars": 500,
+    "name": {
+      "en": "NanmiCoder/open-image-prompts",
+      "zh-CN": "NanmiCoder/open-image-prompts (GitHub ⭐500)",
+      "zh-TW": "NanmiCoder/open-image-prompts (GitHub ⭐500)"
+    },
+    "desc": {
+      "en": "Open, local-first visual prompt archive with traceable prompt-image references and installable Agent Skills.",
+      "zh-CN": "Open, local-first visual prompt archive with traceable prompt-image references and installable Agent Skills. | GitHub 500+ Stars 开源项目",
+      "zh-TW": "Open, local-first visual prompt archive with traceable prompt-image references and installable Agent Skills. | GitHub 500+ Stars 開源項目"
+    },
+    "category": "github-tools",
+    "source": "auto"
+  },
+  {
+    "id": "gh-openhackai-openhack",
+    "type": "digital",
+    "image": "https://www.slowbuild.top/images/default-tool.png",
+    "icon": "🎯",
+    "price": 0,
+    "buyLink": "https://github.com/openhackai/OpenHack",
+    "github": "openhackai/OpenHack",
+    "github_stars": 500,
+    "name": {
+      "en": "openhackai/OpenHack",
+      "zh-CN": "openhackai/OpenHack (GitHub ⭐500)",
+      "zh-TW": "openhackai/OpenHack (GitHub ⭐500)"
+    },
+    "desc": {
+      "en": "Open Source Agentic Security Scanner",
+      "zh-CN": "Open Source Agentic Security Scanner | GitHub 500+ Stars 开源项目",
+      "zh-TW": "Open Source Agentic Security Scanner | GitHub 500+ Stars 開源項目"
+    },
+    "category": "github-tools",
+    "source": "auto"
+  },
+  {
+    "id": "gh-sresarehumantoo-artex-cc",
+    "type": "digital",
+    "image": "https://www.slowbuild.top/images/default-tool.png",
+    "icon": "🛠️",
+    "price": 0,
+    "buyLink": "https://github.com/sresarehumantoo/ARTEX-CC",
+    "github": "sresarehumantoo/ARTEX-CC",
+    "github_stars": 500,
+    "name": {
+      "en": "sresarehumantoo/ARTEX-CC",
+      "zh-CN": "sresarehumantoo/ARTEX-CC (GitHub ⭐500)",
+      "zh-TW": "sresarehumantoo/ARTEX-CC (GitHub ⭐500)"
+    },
+    "desc": {
+      "en": "Autonomous penetration testing platform for Claude Code. 71 MCP tools, dual-graph architecture, multi-instance coordination, web UI, recording proxy, ",
+      "zh-CN": "Autonomous penetration testing platform for Claude Code. 71 MCP tools, dual-graph architecture, multi-instance coordination, web UI, recording proxy,  | GitHub 500+ Stars 开源项目",
+      "zh-TW": "Autonomous penetration testing platform for Claude Code. 71 MCP tools, dual-graph architecture, multi-instance coordination, web UI, recording proxy,  | GitHub 500+ Stars 開源項目"
+    },
+    "category": "github-tools",
+    "source": "auto"
+  },
+  {
+    "id": "gh-yapfast-yapfast",
+    "type": "digital",
+    "image": "https://www.slowbuild.top/images/default-tool.png",
+    "icon": "🎯",
+    "price": 0,
+    "buyLink": "https://github.com/yapfast/yapfast",
+    "github": "yapfast/yapfast",
+    "github_stars": 500,
+    "name": {
+      "en": "yapfast/yapfast",
+      "zh-CN": "yapfast/yapfast (GitHub ⭐500)",
+      "zh-TW": "yapfast/yapfast (GitHub ⭐500)"
+    },
+    "desc": {
+      "en": "A lightweight Discord client without the web browser. Native, written in Rust, about 30 MB of RAM idle.",
+      "zh-CN": "A lightweight Discord client without the web browser. Native, written in Rust, about 30 MB of RAM idle. | GitHub 500+ Stars 开源项目",
+      "zh-TW": "A lightweight Discord client without the web browser. Native, written in Rust, about 30 MB of RAM idle. | GitHub 500+ Stars 開源項目"
+    },
+    "category": "github-tools",
+    "source": "auto"
+  },
+  {
     "id": "gh-freecodecamp-freecodecamp",
     "type": "digital",
     "image": "https://www.slowbuild.top/images/default-tool.png",
@@ -5589,182 +5765,6 @@
       "en": "A cat(1) clone with wings.",
       "zh-CN": "A cat(1) clone with wings. | GitHub 61831+ Stars 开源项目",
       "zh-TW": "A cat(1) clone with wings. | GitHub 61831+ Stars 開源項目"
-    },
-    "category": "github-tools",
-    "source": "auto"
-  },
-  {
-    "id": "gh-sharkdp-fd",
-    "type": "digital",
-    "image": "https://www.slowbuild.top/images/default-tool.png",
-    "icon": "⚡",
-    "price": 0,
-    "buyLink": "https://github.com/sharkdp/fd",
-    "github": "sharkdp/fd",
-    "github_stars": 45441,
-    "name": {
-      "en": "sharkdp/fd",
-      "zh-CN": "sharkdp/fd (GitHub ⭐45441)",
-      "zh-TW": "sharkdp/fd (GitHub ⭐45441)"
-    },
-    "desc": {
-      "en": "A simple, fast and user-friendly alternative to 'find'",
-      "zh-CN": "A simple, fast and user-friendly alternative to 'find' | GitHub 45441+ Stars 开源项目",
-      "zh-TW": "A simple, fast and user-friendly alternative to 'find' | GitHub 45441+ Stars 開源項目"
-    },
-    "category": "github-tools",
-    "source": "auto"
-  },
-  {
-    "id": "gh-aykutsarac-jsoncrackcom",
-    "type": "digital",
-    "image": "https://www.slowbuild.top/images/default-tool.png",
-    "icon": "💡",
-    "price": 0,
-    "buyLink": "https://github.com/AykutSarac/jsoncrack.com",
-    "github": "AykutSarac/jsoncrack.com",
-    "github_stars": 44702,
-    "name": {
-      "en": "AykutSarac/jsoncrack.com",
-      "zh-CN": "AykutSarac/jsoncrack.com (GitHub ⭐44702)",
-      "zh-TW": "AykutSarac/jsoncrack.com (GitHub ⭐44702)"
-    },
-    "desc": {
-      "en": "✨ Innovative and open-source visualization application that transforms various data formats, such as JSON, YAML, XML and CSV into interactive graphs.",
-      "zh-CN": "✨ Innovative and open-source visualization application that transforms various data formats, such as JSON, YAML, XML and CSV into interactive graphs. | GitHub 44702+ Stars 开源项目",
-      "zh-TW": "✨ Innovative and open-source visualization application that transforms various data formats, such as JSON, YAML, XML and CSV into interactive graphs. | GitHub 44702+ Stars 開源項目"
-    },
-    "category": "github-tools",
-    "source": "auto"
-  },
-  {
-    "id": "gh-inclusionai-codeworldmodel",
-    "type": "digital",
-    "image": "https://www.slowbuild.top/images/default-tool.png",
-    "icon": "⚙️",
-    "price": 0,
-    "buyLink": "https://github.com/inclusionAI/CodeWorldModel",
-    "github": "inclusionAI/CodeWorldModel",
-    "github_stars": 500,
-    "name": {
-      "en": "inclusionAI/CodeWorldModel",
-      "zh-CN": "inclusionAI/CodeWorldModel (GitHub ⭐500)",
-      "zh-TW": "inclusionAI/CodeWorldModel (GitHub ⭐500)"
-    },
-    "desc": {
-      "en": "inclusionAI/CodeWorldModel - Open source tool",
-      "zh-CN": "inclusionAI/CodeWorldModel - Open source tool | GitHub 500+ Stars 开源项目",
-      "zh-TW": "inclusionAI/CodeWorldModel - Open source tool | GitHub 500+ Stars 開源項目"
-    },
-    "category": "github-tools",
-    "source": "auto"
-  },
-  {
-    "id": "gh-miam1ku-uu-enhance",
-    "type": "digital",
-    "image": "https://www.slowbuild.top/images/default-tool.png",
-    "icon": "🔮",
-    "price": 0,
-    "buyLink": "https://github.com/MiaM1ku/uu-enhance",
-    "github": "MiaM1ku/uu-enhance",
-    "github_stars": 500,
-    "name": {
-      "en": "MiaM1ku/uu-enhance",
-      "zh-CN": "MiaM1ku/uu-enhance (GitHub ⭐500)",
-      "zh-TW": "MiaM1ku/uu-enhance (GitHub ⭐500)"
-    },
-    "desc": {
-      "en": "UU远程增强 - GameViewer 功能增强补丁",
-      "zh-CN": "UU远程增强 - GameViewer 功能增强补丁 | GitHub 500+ Stars 开源项目",
-      "zh-TW": "UU远程增强 - GameViewer 功能增强补丁 | GitHub 500+ Stars 開源項目"
-    },
-    "category": "github-tools",
-    "source": "auto"
-  },
-  {
-    "id": "gh-inforcqb-susfs4ksu-for-lkm",
-    "type": "digital",
-    "image": "https://www.slowbuild.top/images/default-tool.png",
-    "icon": "🔧",
-    "price": 0,
-    "buyLink": "https://github.com/inforcqb/susfs4ksu-for-lkm",
-    "github": "inforcqb/susfs4ksu-for-lkm",
-    "github_stars": 500,
-    "name": {
-      "en": "inforcqb/susfs4ksu-for-lkm",
-      "zh-CN": "inforcqb/susfs4ksu-for-lkm (GitHub ⭐500)",
-      "zh-TW": "inforcqb/susfs4ksu-for-lkm (GitHub ⭐500)"
-    },
-    "desc": {
-      "en": "SUSFS ported to a loadable kernel module (LKM) for GKI/CFI devices, loaded via KernelSU ksud",
-      "zh-CN": "SUSFS ported to a loadable kernel module (LKM) for GKI/CFI devices, loaded via KernelSU ksud | GitHub 500+ Stars 开源项目",
-      "zh-TW": "SUSFS ported to a loadable kernel module (LKM) for GKI/CFI devices, loaded via KernelSU ksud | GitHub 500+ Stars 開源項目"
-    },
-    "category": "github-tools",
-    "source": "auto"
-  },
-  {
-    "id": "gh-gyulyvgc-sniffnet",
-    "type": "digital",
-    "image": "https://www.slowbuild.top/images/default-tool.png",
-    "icon": "💡",
-    "price": 0,
-    "buyLink": "https://github.com/GyulyVGC/sniffnet",
-    "github": "GyulyVGC/sniffnet",
-    "github_stars": 43551,
-    "name": {
-      "en": "GyulyVGC/sniffnet",
-      "zh-CN": "GyulyVGC/sniffnet (GitHub ⭐43551)",
-      "zh-TW": "GyulyVGC/sniffnet (GitHub ⭐43551)"
-    },
-    "desc": {
-      "en": "Comfortably monitor your network traffic 🕵️‍♂️",
-      "zh-CN": "Comfortably monitor your network traffic 🕵️‍♂️ | GitHub 43551+ Stars 开源项目",
-      "zh-TW": "Comfortably monitor your network traffic 🕵️‍♂️ | GitHub 43551+ Stars 開源項目"
-    },
-    "category": "github-tools",
-    "source": "auto"
-  },
-  {
-    "id": "gh-corentinth-it-tools",
-    "type": "digital",
-    "image": "https://www.slowbuild.top/images/default-tool.png",
-    "icon": "🔮",
-    "price": 0,
-    "buyLink": "https://github.com/CorentinTh/it-tools",
-    "github": "CorentinTh/it-tools",
-    "github_stars": 41434,
-    "name": {
-      "en": "CorentinTh/it-tools",
-      "zh-CN": "CorentinTh/it-tools (GitHub ⭐41434)",
-      "zh-TW": "CorentinTh/it-tools (GitHub ⭐41434)"
-    },
-    "desc": {
-      "en": "Collection of handy online tools for developers, with great UX.",
-      "zh-CN": "Collection of handy online tools for developers, with great UX. | GitHub 41434+ Stars 开源项目",
-      "zh-TW": "Collection of handy online tools for developers, with great UX. | GitHub 41434+ Stars 開源項目"
-    },
-    "category": "github-tools",
-    "source": "auto"
-  },
-  {
-    "id": "gh-niyongsheng-audioscript",
-    "type": "digital",
-    "image": "https://www.slowbuild.top/images/default-tool.png",
-    "icon": "⚙️",
-    "price": 0,
-    "buyLink": "https://github.com/niyongsheng/AudioScript",
-    "github": "niyongsheng/AudioScript",
-    "github_stars": 500,
-    "name": {
-      "en": "niyongsheng/AudioScript",
-      "zh-CN": "niyongsheng/AudioScript (GitHub ⭐500)",
-      "zh-TW": "niyongsheng/AudioScript (GitHub ⭐500)"
-    },
-    "desc": {
-      "en": "[讯飞同传]免费平替——监听麦克风、应用、系统音频实时翻译转写，国际会议、外语播客、游戏语音、生肉影视，屏幕浮窗、实时字幕、离线识别。Offline real-time audio transcription with floating subtitles.",
-      "zh-CN": "[讯飞同传]免费平替——监听麦克风、应用、系统音频实时翻译转写，国际会议、外语播客、游戏语音、生肉影视，屏幕浮窗、实时字幕、离线识别。Offline real-time audio transcription with floating subtitles. | GitHub 500+ Stars 开源项目",
-      "zh-TW": "[讯飞同传]免费平替——监听麦克风、应用、系统音频实时翻译转写，国际会议、外语播客、游戏语音、生肉影视，屏幕浮窗、实时字幕、离线识别。Offline real-time audio transcription with floating subtitles. | GitHub 500+ Stars 開源項目"
     },
     "category": "github-tools",
     "source": "auto"

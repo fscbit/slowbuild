@@ -4,7 +4,7 @@
     "description": "Master programming by recreating your favorite technologies from scratch.",
     "url": "https://github.com/codecrafters-io/build-your-own-x",
     "homepage": "https://codecrafters.io",
-    "stars": 567955,
+    "stars": 568160,
     "language": "Markdown",
     "topics": [
       "awesome-list",
@@ -14,14 +14,14 @@
       "tutorial-exercises"
     ],
     "source": "hot",
-    "updated": "2026-12-07T22:51:15Z"
+    "updated": "2026-12-08T22:53:45Z"
   },
   {
     "name": "sindresorhus/awesome",
     "description": "😎 Awesome lists about all kinds of interesting topics [NOTE: Pull requests are temporarily disabled until I have a chanc",
     "url": "https://github.com/sindresorhus/awesome",
     "homepage": "",
-    "stars": 549090,
+    "stars": 549604,
     "language": "",
     "topics": [
       "awesome",
@@ -31,14 +31,14 @@
       "unicorns"
     ],
     "source": "hot",
-    "updated": "2026-12-07T22:53:51Z"
+    "updated": "2026-12-08T22:59:36Z"
   },
   {
     "name": "public-apis/public-apis",
     "description": "A collective list of free APIs",
     "url": "https://github.com/public-apis/public-apis",
     "homepage": "https://APILayer.com/?utm_source=Github&utm_medium=Referral&utm_campaign=Public-apis-repo",
-    "stars": 503530,
+    "stars": 503754,
     "language": "Python",
     "topics": [
       "api",
@@ -48,14 +48,14 @@
       "free"
     ],
     "source": "hot",
-    "updated": "2026-12-07T22:58:24Z"
+    "updated": "2026-12-08T22:57:32Z"
   },
   {
     "name": "morluto/rea",
     "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:      ",
     "url": "https://github.com/morluto/rea",
     "homepage": "https://rea.tools",
-    "stars": 492481,
+    "stars": 493662,
     "language": "TypeScript",
     "topics": [
       "agent-skills",
@@ -65,14 +65,14 @@
       "cli"
     ],
     "source": "hot",
-    "updated": "2026-12-07T22:55:09Z"
+    "updated": "2026-12-08T22:58:33Z"
   },
   {
     "name": "freeCodeCamp/freeCodeCamp",
     "description": "freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free.",
     "url": "https://github.com/freeCodeCamp/freeCodeCamp",
     "homepage": "https://contribute.freecodecamp.org",
-    "stars": 460034,
+    "stars": 460077,
     "language": "TypeScript",
     "topics": [
       "careers",
@@ -82,14 +82,14 @@
       "d3"
     ],
     "source": "hot",
-    "updated": "2026-12-07T20:34:59Z"
+    "updated": "2026-12-08T22:48:45Z"
   },
   {
     "name": "sharkdp/bat",
     "description": "A cat(1) clone with wings.",
     "url": "https://github.com/sharkdp/bat",
     "homepage": "",
-    "stars": 61883,
+    "stars": 61897,
     "language": "Rust",
     "topics": [
       "cli",
@@ -99,14 +99,14 @@
       "rust"
     ],
     "source": "tool",
-    "updated": "2026-12-07T22:49:31Z"
+    "updated": "2026-12-08T21:15:49Z"
   },
   {
     "name": "sharkdp/fd",
     "description": "A simple, fast and user-friendly alternative to 'find'",
     "url": "https://github.com/sharkdp/fd",
     "homepage": "",
-    "stars": 45468,
+    "stars": 45484,
     "language": "Rust",
     "topics": [
       "cli",
@@ -116,14 +116,14 @@
       "regex"
     ],
     "source": "tool",
-    "updated": "2026-12-07T22:30:23Z"
+    "updated": "2026-12-08T19:43:00Z"
   },
   {
     "name": "AykutSarac/jsoncrack.com",
     "description": "✨ Innovative and open-source visualization application that transforms various data formats, such as JSON, YAML, XML and",
     "url": "https://github.com/AykutSarac/jsoncrack.com",
     "homepage": "https://jsoncrack.com/",
-    "stars": 44704,
+    "stars": 44709,
     "language": "TypeScript",
     "topics": [
       "csv",
@@ -133,14 +133,14 @@
       "nextjs"
     ],
     "source": "tool",
-    "updated": "2026-12-07T22:41:53Z"
+    "updated": "2026-12-08T22:55:40Z"
   },
   {
     "name": "GyulyVGC/sniffnet",
     "description": "Comfortably monitor your network traffic 🕵️‍♂️",
     "url": "https://github.com/GyulyVGC/sniffnet",
     "homepage": "https://sniffnet.app",
-    "stars": 43690,
+    "stars": 43744,
     "language": "Rust",
     "topics": [
       "app",
@@ -150,14 +150,14 @@
       "iced"
     ],
     "source": "tool",
-    "updated": "2026-12-07T22:17:28Z"
+    "updated": "2026-12-08T22:41:50Z"
   },
   {
     "name": "CorentinTh/it-tools",
     "description": "Collection of handy online tools for developers, with great UX. ",
     "url": "https://github.com/CorentinTh/it-tools",
     "homepage": "https://it-tools.tech",
-    "stars": 41453,
+    "stars": 41461,
     "language": "Vue",
     "topics": [
       "converter",
@@ -167,7 +167,7 @@
       "javascript"
     ],
     "source": "tool",
-    "updated": "2026-12-07T19:14:16Z"
+    "updated": "2026-12-08T22:53:50Z"
   },
   {
     "name": "pis10/TraceSurface",
@@ -187,59 +187,70 @@
     "updated": "2026-11-29T16:50:29Z"
   },
   {
-    "name": "vibeinging/dsh-desktop",
-    "description": "DeepSeek Harness Desktop App: a local AI desktop workspace for DSH Sessions, projects, files, web research, plugins, and",
-    "url": "https://github.com/vibeinging/dsh-desktop",
-    "homepage": "",
+    "name": "NanmiCoder/open-image-prompts",
+    "description": "Open, local-first visual prompt archive with traceable prompt-image references and installable Agent Skills.",
+    "url": "https://github.com/NanmiCoder/open-image-prompts",
+    "homepage": "openimages.ajiang.me",
     "stars": 500,
-    "language": "JavaScript",
+    "language": "Python",
     "topics": [
-      "agentic-workflows",
-      "ai-agent",
-      "ai-workbench",
-      "data-analysis",
-      "deepseek-harness"
+      "image-skill",
+      "imagesprompts",
+      "open-image-prompts",
+      "openimages"
     ],
     "source": "new",
-    "updated": "2026-12-02T11:10:07Z"
+    "updated": "2026-12-08T13:45:52Z"
   },
   {
-    "name": "ianshulyadav/PixelMusic",
-    "description": "Pixel Music is an open-source Android music player. Stream YouTube Music & Telegram, play Hi-Res lossless FLAC, with syn",
-    "url": "https://github.com/ianshulyadav/PixelMusic",
-    "homepage": "https://pixelmusic.me",
+    "name": "openhackai/OpenHack",
+    "description": "Open Source Agentic Security Scanner",
+    "url": "https://github.com/openhackai/OpenHack",
+    "homepage": "https://openhack.com",
     "stars": 500,
-    "language": "Kotlin",
+    "language": "TypeScript",
     "topics": [
-      "android",
-      "flac",
-      "innertube",
-      "lossless",
-      "material-3-expressive"
+      "agents",
+      "ai",
+      "cybersecurity",
+      "hacking",
+      "llm"
     ],
     "source": "new",
-    "updated": "2026-12-07T22:57:21Z"
+    "updated": "2026-12-08T16:52:35Z"
   },
   {
-    "name": "lyallcooper/justif",
-    "description": "Text justification for perfectionists",
-    "url": "https://github.com/lyallcooper/justif",
-    "homepage": "https://justif.lyall.co",
-    "stars": 499,
-    "language": "TypeScript",
-    "topics": [],
+    "name": "sresarehumantoo/ARTEX-CC",
+    "description": "Autonomous penetration testing platform for Claude Code. 71 MCP tools, dual-graph architecture, multi-instance coordinat",
+    "url": "https://github.com/sresarehumantoo/ARTEX-CC",
+    "homepage": "https://artex-cc.com",
+    "stars": 500,
+    "language": "Go",
+    "topics": [
+      "ai-security",
+      "autonomous-pentesting",
+      "claude-code",
+      "cybersecurity",
+      "golang"
+    ],
     "source": "new",
-    "updated": "2026-12-06T20:24:37Z"
+    "updated": "2026-12-08T18:44:54Z"
   },
   {
-    "name": "openclaw/openclaw-enterprise",
-    "description": "The Enterprise-grade Control Plane for modern agentic workloads",
-    "url": "https://github.com/openclaw/openclaw-enterprise",
-    "homepage": "",
-    "stars": 499,
-    "language": "TypeScript",
-    "topics": [],
+    "name": "yapfast/yapfast",
+    "description": "A lightweight Discord client without the web browser. Native, written in Rust, about 30 MB of RAM idle.",
+    "url": "https://github.com/yapfast/yapfast",
+    "homepage": "https://yapfast.com",
+    "stars": 500,
+    "language": "Rust",
+    "topics": [
+      "chat",
+      "desktop-app",
+      "discord",
+      "discord-client",
+      "iced"
+    ],
     "source": "new",
-    "updated": "2026-12-07T16:49:14Z"
+    "updated": "2026-12-08T22:59:16Z"
   }
 ]
