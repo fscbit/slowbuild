@@ -5440,6 +5440,138 @@
     "category": "bundle"
   },
   {
+    "id": "gh-sharkdp-fd",
+    "type": "digital",
+    "image": "https://www.slowbuild.top/images/default-tool.png",
+    "icon": "🔮",
+    "price": 0,
+    "buyLink": "https://github.com/sharkdp/fd",
+    "github": "sharkdp/fd",
+    "github_stars": 45491,
+    "name": {
+      "en": "sharkdp/fd",
+      "zh-CN": "sharkdp/fd (GitHub ⭐45491)",
+      "zh-TW": "sharkdp/fd (GitHub ⭐45491)"
+    },
+    "desc": {
+      "en": "A simple, fast and user-friendly alternative to 'find'",
+      "zh-CN": "A simple, fast and user-friendly alternative to 'find' | GitHub 45491+ Stars 开源项目",
+      "zh-TW": "A simple, fast and user-friendly alternative to 'find' | GitHub 45491+ Stars 開源項目"
+    },
+    "category": "github-tools",
+    "source": "auto"
+  },
+  {
+    "id": "gh-aykutsarac-jsoncrackcom",
+    "type": "digital",
+    "image": "https://www.slowbuild.top/images/default-tool.png",
+    "icon": "💡",
+    "price": 0,
+    "buyLink": "https://github.com/AykutSarac/jsoncrack.com",
+    "github": "AykutSarac/jsoncrack.com",
+    "github_stars": 44718,
+    "name": {
+      "en": "AykutSarac/jsoncrack.com",
+      "zh-CN": "AykutSarac/jsoncrack.com (GitHub ⭐44718)",
+      "zh-TW": "AykutSarac/jsoncrack.com (GitHub ⭐44718)"
+    },
+    "desc": {
+      "en": "✨ Innovative and open-source visualization application that transforms various data formats, such as JSON, YAML, XML and CSV into interactive graphs.",
+      "zh-CN": "✨ Innovative and open-source visualization application that transforms various data formats, such as JSON, YAML, XML and CSV into interactive graphs. | GitHub 44718+ Stars 开源项目",
+      "zh-TW": "✨ Innovative and open-source visualization application that transforms various data formats, such as JSON, YAML, XML and CSV into interactive graphs. | GitHub 44718+ Stars 開源項目"
+    },
+    "category": "github-tools",
+    "source": "auto"
+  },
+  {
+    "id": "gh-gyulyvgc-sniffnet",
+    "type": "digital",
+    "image": "https://www.slowbuild.top/images/default-tool.png",
+    "icon": "⚡",
+    "price": 0,
+    "buyLink": "https://github.com/GyulyVGC/sniffnet",
+    "github": "GyulyVGC/sniffnet",
+    "github_stars": 43801,
+    "name": {
+      "en": "GyulyVGC/sniffnet",
+      "zh-CN": "GyulyVGC/sniffnet (GitHub ⭐43801)",
+      "zh-TW": "GyulyVGC/sniffnet (GitHub ⭐43801)"
+    },
+    "desc": {
+      "en": "Comfortably monitor your network traffic 🕵️‍♂️",
+      "zh-CN": "Comfortably monitor your network traffic 🕵️‍♂️ | GitHub 43801+ Stars 开源项目",
+      "zh-TW": "Comfortably monitor your network traffic 🕵️‍♂️ | GitHub 43801+ Stars 開源項目"
+    },
+    "category": "github-tools",
+    "source": "auto"
+  },
+  {
+    "id": "gh-corentinth-it-tools",
+    "type": "digital",
+    "image": "https://www.slowbuild.top/images/default-tool.png",
+    "icon": "🔮",
+    "price": 0,
+    "buyLink": "https://github.com/CorentinTh/it-tools",
+    "github": "CorentinTh/it-tools",
+    "github_stars": 41476,
+    "name": {
+      "en": "CorentinTh/it-tools",
+      "zh-CN": "CorentinTh/it-tools (GitHub ⭐41476)",
+      "zh-TW": "CorentinTh/it-tools (GitHub ⭐41476)"
+    },
+    "desc": {
+      "en": "Collection of handy online tools for developers, with great UX.",
+      "zh-CN": "Collection of handy online tools for developers, with great UX. | GitHub 41476+ Stars 开源项目",
+      "zh-TW": "Collection of handy online tools for developers, with great UX. | GitHub 41476+ Stars 開源項目"
+    },
+    "category": "github-tools",
+    "source": "auto"
+  },
+  {
+    "id": "gh-gnacho-netpulse",
+    "type": "digital",
+    "image": "https://www.slowbuild.top/images/default-tool.png",
+    "icon": "🖥️",
+    "price": 0,
+    "buyLink": "https://github.com/gnacho/netpulse",
+    "github": "gnacho/netpulse",
+    "github_stars": 500,
+    "name": {
+      "en": "gnacho/netpulse",
+      "zh-CN": "gnacho/netpulse (GitHub ⭐500)",
+      "zh-TW": "gnacho/netpulse (GitHub ⭐500)"
+    },
+    "desc": {
+      "en": "PWA dashboard for monitoring OpenWrt/GL.iNet home networks: fleet status, per-router health, devices, WireGuard peers, AdGuard Home stats and alerts i",
+      "zh-CN": "PWA dashboard for monitoring OpenWrt/GL.iNet home networks: fleet status, per-router health, devices, WireGuard peers, AdGuard Home stats and alerts i | GitHub 500+ Stars 开源项目",
+      "zh-TW": "PWA dashboard for monitoring OpenWrt/GL.iNet home networks: fleet status, per-router health, devices, WireGuard peers, AdGuard Home stats and alerts i | GitHub 500+ Stars 開源項目"
+    },
+    "category": "github-tools",
+    "source": "auto"
+  },
+  {
+    "id": "gh-getkern-kern",
+    "type": "digital",
+    "image": "https://www.slowbuild.top/images/default-tool.png",
+    "icon": "🚀",
+    "price": 0,
+    "buyLink": "https://github.com/getkern/kern",
+    "github": "getkern/kern",
+    "github_stars": 500,
+    "name": {
+      "en": "getkern/kern",
+      "zh-CN": "getkern/kern (GitHub ⭐500)",
+      "zh-TW": "getkern/kern (GitHub ⭐500)"
+    },
+    "desc": {
+      "en": "a fast, rootless container runtime and sandbox, no daemon",
+      "zh-CN": "a fast, rootless container runtime and sandbox, no daemon | GitHub 500+ Stars 开源项目",
+      "zh-TW": "a fast, rootless container runtime and sandbox, no daemon | GitHub 500+ Stars 開源項目"
+    },
+    "category": "github-tools",
+    "source": "auto"
+  },
+  {
     "id": "gh-codecrafters-io-build-your-own",
     "type": "digital",
     "image": "https://www.slowbuild.top/images/default-tool.png",
@@ -5633,138 +5765,6 @@
       "en": "freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free.",
       "zh-CN": "freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free. | GitHub 460034+ Stars 开源项目",
       "zh-TW": "freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free. | GitHub 460034+ Stars 開源項目"
-    },
-    "category": "github-tools",
-    "source": "auto"
-  },
-  {
-    "id": "gh-pis10-tracesurface",
-    "type": "digital",
-    "image": "https://www.slowbuild.top/images/default-tool.png",
-    "icon": "🔧",
-    "price": 0,
-    "buyLink": "https://github.com/pis10/TraceSurface",
-    "github": "pis10/TraceSurface",
-    "github_stars": 500,
-    "name": {
-      "en": "pis10/TraceSurface",
-      "zh-CN": "pis10/TraceSurface (GitHub ⭐500)",
-      "zh-TW": "pis10/TraceSurface (GitHub ⭐500)"
-    },
-    "desc": {
-      "en": "发现藏在前端代码里的 API，验证未授权访问风险 · 动态浏览器追踪 × JavaScript 静态分析",
-      "zh-CN": "发现藏在前端代码里的 API，验证未授权访问风险 · 动态浏览器追踪 × JavaScript 静态分析 | GitHub 500+ Stars 开源项目",
-      "zh-TW": "发现藏在前端代码里的 API，验证未授权访问风险 · 动态浏览器追踪 × JavaScript 静态分析 | GitHub 500+ Stars 開源項目"
-    },
-    "category": "github-tools",
-    "source": "auto"
-  },
-  {
-    "id": "gh-vibeinging-dsh-desktop",
-    "type": "digital",
-    "image": "https://www.slowbuild.top/images/default-tool.png",
-    "icon": "🔮",
-    "price": 0,
-    "buyLink": "https://github.com/vibeinging/dsh-desktop",
-    "github": "vibeinging/dsh-desktop",
-    "github_stars": 500,
-    "name": {
-      "en": "vibeinging/dsh-desktop",
-      "zh-CN": "vibeinging/dsh-desktop (GitHub ⭐500)",
-      "zh-TW": "vibeinging/dsh-desktop (GitHub ⭐500)"
-    },
-    "desc": {
-      "en": "DeepSeek Harness Desktop App: a local AI desktop workspace for DSH Sessions, projects, files, web research, plugins, and Office artifacts.",
-      "zh-CN": "DeepSeek Harness Desktop App: a local AI desktop workspace for DSH Sessions, projects, files, web research, plugins, and Office artifacts. | GitHub 500+ Stars 开源项目",
-      "zh-TW": "DeepSeek Harness Desktop App: a local AI desktop workspace for DSH Sessions, projects, files, web research, plugins, and Office artifacts. | GitHub 500+ Stars 開源項目"
-    },
-    "category": "github-tools",
-    "source": "auto"
-  },
-  {
-    "id": "gh-ianshulyadav-pixelmusic",
-    "type": "digital",
-    "image": "https://www.slowbuild.top/images/default-tool.png",
-    "icon": "💡",
-    "price": 0,
-    "buyLink": "https://github.com/ianshulyadav/PixelMusic",
-    "github": "ianshulyadav/PixelMusic",
-    "github_stars": 500,
-    "name": {
-      "en": "ianshulyadav/PixelMusic",
-      "zh-CN": "ianshulyadav/PixelMusic (GitHub ⭐500)",
-      "zh-TW": "ianshulyadav/PixelMusic (GitHub ⭐500)"
-    },
-    "desc": {
-      "en": "Pixel Music is an open-source Android music player. Stream YouTube Music & Telegram, play Hi-Res lossless FLAC, with synced lyrics & 10-band EQ.",
-      "zh-CN": "Pixel Music is an open-source Android music player. Stream YouTube Music & Telegram, play Hi-Res lossless FLAC, with synced lyrics & 10-band EQ. | GitHub 500+ Stars 开源项目",
-      "zh-TW": "Pixel Music is an open-source Android music player. Stream YouTube Music & Telegram, play Hi-Res lossless FLAC, with synced lyrics & 10-band EQ. | GitHub 500+ Stars 開源項目"
-    },
-    "category": "github-tools",
-    "source": "auto"
-  },
-  {
-    "id": "gh-lyallcooper-justif",
-    "type": "digital",
-    "image": "https://www.slowbuild.top/images/default-tool.png",
-    "icon": "🔧",
-    "price": 0,
-    "buyLink": "https://github.com/lyallcooper/justif",
-    "github": "lyallcooper/justif",
-    "github_stars": 499,
-    "name": {
-      "en": "lyallcooper/justif",
-      "zh-CN": "lyallcooper/justif (GitHub ⭐499)",
-      "zh-TW": "lyallcooper/justif (GitHub ⭐499)"
-    },
-    "desc": {
-      "en": "Text justification for perfectionists",
-      "zh-CN": "Text justification for perfectionists | GitHub 499+ Stars 开源项目",
-      "zh-TW": "Text justification for perfectionists | GitHub 499+ Stars 開源項目"
-    },
-    "category": "github-tools",
-    "source": "auto"
-  },
-  {
-    "id": "gh-openclaw-openclaw-enterprise",
-    "type": "digital",
-    "image": "https://www.slowbuild.top/images/default-tool.png",
-    "icon": "🎯",
-    "price": 0,
-    "buyLink": "https://github.com/openclaw/openclaw-enterprise",
-    "github": "openclaw/openclaw-enterprise",
-    "github_stars": 499,
-    "name": {
-      "en": "openclaw/openclaw-enterprise",
-      "zh-CN": "openclaw/openclaw-enterprise (GitHub ⭐499)",
-      "zh-TW": "openclaw/openclaw-enterprise (GitHub ⭐499)"
-    },
-    "desc": {
-      "en": "The Enterprise-grade Control Plane for modern agentic workloads",
-      "zh-CN": "The Enterprise-grade Control Plane for modern agentic workloads | GitHub 499+ Stars 开源项目",
-      "zh-TW": "The Enterprise-grade Control Plane for modern agentic workloads | GitHub 499+ Stars 開源項目"
-    },
-    "category": "github-tools",
-    "source": "auto"
-  },
-  {
-    "id": "gh-sharkdp-bat",
-    "type": "digital",
-    "image": "https://www.slowbuild.top/images/default-tool.png",
-    "icon": "🔮",
-    "price": 0,
-    "buyLink": "https://github.com/sharkdp/bat",
-    "github": "sharkdp/bat",
-    "github_stars": 61831,
-    "name": {
-      "en": "sharkdp/bat",
-      "zh-CN": "sharkdp/bat (GitHub ⭐61831)",
-      "zh-TW": "sharkdp/bat (GitHub ⭐61831)"
-    },
-    "desc": {
-      "en": "A cat(1) clone with wings.",
-      "zh-CN": "A cat(1) clone with wings. | GitHub 61831+ Stars 开源项目",
-      "zh-TW": "A cat(1) clone with wings. | GitHub 61831+ Stars 開源項目"
     },
     "category": "github-tools",
     "source": "auto"
