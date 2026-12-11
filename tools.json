@@ -4,7 +4,7 @@
     "description": "Master programming by recreating your favorite technologies from scratch.",
     "url": "https://github.com/codecrafters-io/build-your-own-x",
     "homepage": "https://codecrafters.io",
-    "stars": 568537,
+    "stars": 568721,
     "language": "Markdown",
     "topics": [
       "awesome-list",
@@ -14,14 +14,14 @@
       "tutorial-exercises"
     ],
     "source": "hot",
-    "updated": "2026-12-10T22:59:18Z"
+    "updated": "2026-12-11T22:59:59Z"
   },
   {
     "name": "sindresorhus/awesome",
     "description": "😎 Awesome lists about all kinds of interesting topics [NOTE: Pull requests are temporarily disabled until I have a chanc",
     "url": "https://github.com/sindresorhus/awesome",
     "homepage": "",
-    "stars": 550619,
+    "stars": 551158,
     "language": "",
     "topics": [
       "awesome",
@@ -31,14 +31,14 @@
       "unicorns"
     ],
     "source": "hot",
-    "updated": "2026-12-10T22:54:31Z"
+    "updated": "2026-12-11T22:59:49Z"
   },
   {
     "name": "public-apis/public-apis",
     "description": "A collective list of free APIs",
     "url": "https://github.com/public-apis/public-apis",
     "homepage": "https://APILayer.com/?utm_source=Github&utm_medium=Referral&utm_campaign=Public-apis-repo",
-    "stars": 504161,
+    "stars": 504334,
     "language": "Python",
     "topics": [
       "api",
@@ -48,14 +48,14 @@
       "free"
     ],
     "source": "hot",
-    "updated": "2026-12-10T22:43:25Z"
+    "updated": "2026-12-11T22:56:26Z"
   },
   {
     "name": "morluto/rea",
     "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:      ",
     "url": "https://github.com/morluto/rea",
     "homepage": "https://rea.tools",
-    "stars": 495696,
+    "stars": 496633,
     "language": "TypeScript",
     "topics": [
       "agent-skills",
@@ -65,14 +65,14 @@
       "cli"
     ],
     "source": "hot",
-    "updated": "2026-12-10T22:55:54Z"
+    "updated": "2026-12-11T22:55:58Z"
   },
   {
     "name": "freeCodeCamp/freeCodeCamp",
     "description": "freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free.",
     "url": "https://github.com/freeCodeCamp/freeCodeCamp",
     "homepage": "https://contribute.freecodecamp.org",
-    "stars": 460146,
+    "stars": 460186,
     "language": "TypeScript",
     "topics": [
       "careers",
@@ -82,14 +82,14 @@
       "d3"
     ],
     "source": "hot",
-    "updated": "2026-12-10T22:47:02Z"
+    "updated": "2026-12-11T22:47:37Z"
   },
   {
     "name": "sharkdp/bat",
     "description": "A cat(1) clone with wings.",
     "url": "https://github.com/sharkdp/bat",
     "homepage": "",
-    "stars": 61911,
+    "stars": 61867,
     "language": "Rust",
     "topics": [
       "cli",
@@ -99,14 +99,14 @@
       "rust"
     ],
     "source": "tool",
-    "updated": "2026-12-10T20:28:08Z"
+    "updated": "2026-12-11T22:59:54Z"
   },
   {
     "name": "sharkdp/fd",
     "description": "A simple, fast and user-friendly alternative to 'find'",
     "url": "https://github.com/sharkdp/fd",
     "homepage": "",
-    "stars": 45491,
+    "stars": 45449,
     "language": "Rust",
     "topics": [
       "cli",
@@ -116,14 +116,14 @@
       "regex"
     ],
     "source": "tool",
-    "updated": "2026-12-10T22:20:15Z"
+    "updated": "2026-12-11T22:59:55Z"
   },
   {
     "name": "AykutSarac/jsoncrack.com",
     "description": "✨ Innovative and open-source visualization application that transforms various data formats, such as JSON, YAML, XML and",
     "url": "https://github.com/AykutSarac/jsoncrack.com",
     "homepage": "https://jsoncrack.com/",
-    "stars": 44718,
+    "stars": 44715,
     "language": "TypeScript",
     "topics": [
       "csv",
@@ -133,14 +133,14 @@
       "nextjs"
     ],
     "source": "tool",
-    "updated": "2026-12-10T17:41:41Z"
+    "updated": "2026-12-11T18:08:58Z"
   },
   {
     "name": "GyulyVGC/sniffnet",
     "description": "Comfortably monitor your network traffic 🕵️‍♂️",
     "url": "https://github.com/GyulyVGC/sniffnet",
     "homepage": "https://sniffnet.app",
-    "stars": 43801,
+    "stars": 43817,
     "language": "Rust",
     "topics": [
       "app",
@@ -150,14 +150,14 @@
       "iced"
     ],
     "source": "tool",
-    "updated": "2026-12-10T19:52:16Z"
+    "updated": "2026-12-11T21:49:31Z"
   },
   {
     "name": "CorentinTh/it-tools",
     "description": "Collection of handy online tools for developers, with great UX. ",
     "url": "https://github.com/CorentinTh/it-tools",
     "homepage": "https://it-tools.tech",
-    "stars": 41476,
+    "stars": 41483,
     "language": "Vue",
     "topics": [
       "converter",
@@ -167,7 +167,24 @@
       "javascript"
     ],
     "source": "tool",
-    "updated": "2026-12-10T22:12:44Z"
+    "updated": "2026-12-11T21:46:58Z"
+  },
+  {
+    "name": "nonecap/nonecap-extension",
+    "description": "hCaptcha solver extension for Chrome, powered by the NoneCap API. 100 free solves a day, no account needed.",
+    "url": "https://github.com/nonecap/nonecap-extension",
+    "homepage": "https://nonecap.com/",
+    "stars": 500,
+    "language": "",
+    "topics": [
+      "browser-extension",
+      "captcha",
+      "captcha-solver",
+      "chrome-extension",
+      "hcaptcha"
+    ],
+    "source": "new",
+    "updated": "2026-12-11T19:59:41Z"
   },
   {
     "name": "pis10/TraceSurface",
@@ -230,22 +247,5 @@
     ],
     "source": "new",
     "updated": "2026-12-08T16:52:35Z"
-  },
-  {
-    "name": "getkern/kern",
-    "description": "a fast, rootless container runtime and sandbox, no daemon",
-    "url": "https://github.com/getkern/kern",
-    "homepage": "https://getkern.dev",
-    "stars": 500,
-    "language": "Rust",
-    "topics": [
-      "ai-agents",
-      "cgroups",
-      "code-execution",
-      "code-interpreter",
-      "container-runtime"
-    ],
-    "source": "new",
-    "updated": "2026-12-08T02:26:32Z"
   }
 ]

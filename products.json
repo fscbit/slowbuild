@@ -5440,6 +5440,94 @@
     "category": "bundle"
   },
   {
+    "id": "gh-sharkdp-bat",
+    "type": "digital",
+    "image": "https://www.slowbuild.top/images/default-tool.png",
+    "icon": "⚙️",
+    "price": 0,
+    "buyLink": "https://github.com/sharkdp/bat",
+    "github": "sharkdp/bat",
+    "github_stars": 61867,
+    "name": {
+      "en": "sharkdp/bat",
+      "zh-CN": "sharkdp/bat (GitHub ⭐61867)",
+      "zh-TW": "sharkdp/bat (GitHub ⭐61867)"
+    },
+    "desc": {
+      "en": "A cat(1) clone with wings.",
+      "zh-CN": "A cat(1) clone with wings. | GitHub 61867+ Stars 开源项目",
+      "zh-TW": "A cat(1) clone with wings. | GitHub 61867+ Stars 開源項目"
+    },
+    "category": "github-tools",
+    "source": "auto"
+  },
+  {
+    "id": "gh-nonecap-nonecap-extension",
+    "type": "digital",
+    "image": "https://www.slowbuild.top/images/default-tool.png",
+    "icon": "⚙️",
+    "price": 0,
+    "buyLink": "https://github.com/nonecap/nonecap-extension",
+    "github": "nonecap/nonecap-extension",
+    "github_stars": 500,
+    "name": {
+      "en": "nonecap/nonecap-extension",
+      "zh-CN": "nonecap/nonecap-extension (GitHub ⭐500)",
+      "zh-TW": "nonecap/nonecap-extension (GitHub ⭐500)"
+    },
+    "desc": {
+      "en": "hCaptcha solver extension for Chrome, powered by the NoneCap API. 100 free solves a day, no account needed.",
+      "zh-CN": "hCaptcha solver extension for Chrome, powered by the NoneCap API. 100 free solves a day, no account needed. | GitHub 500+ Stars 开源项目",
+      "zh-TW": "hCaptcha solver extension for Chrome, powered by the NoneCap API. 100 free solves a day, no account needed. | GitHub 500+ Stars 開源項目"
+    },
+    "category": "github-tools",
+    "source": "auto"
+  },
+  {
+    "id": "gh-pis10-tracesurface",
+    "type": "digital",
+    "image": "https://www.slowbuild.top/images/default-tool.png",
+    "icon": "💡",
+    "price": 0,
+    "buyLink": "https://github.com/pis10/TraceSurface",
+    "github": "pis10/TraceSurface",
+    "github_stars": 500,
+    "name": {
+      "en": "pis10/TraceSurface",
+      "zh-CN": "pis10/TraceSurface (GitHub ⭐500)",
+      "zh-TW": "pis10/TraceSurface (GitHub ⭐500)"
+    },
+    "desc": {
+      "en": "发现藏在前端代码里的 API，验证未授权访问风险 · 动态浏览器追踪 × JavaScript 静态分析",
+      "zh-CN": "发现藏在前端代码里的 API，验证未授权访问风险 · 动态浏览器追踪 × JavaScript 静态分析 | GitHub 500+ Stars 开源项目",
+      "zh-TW": "发现藏在前端代码里的 API，验证未授权访问风险 · 动态浏览器追踪 × JavaScript 静态分析 | GitHub 500+ Stars 開源項目"
+    },
+    "category": "github-tools",
+    "source": "auto"
+  },
+  {
+    "id": "gh-lyallcooper-justif",
+    "type": "digital",
+    "image": "https://www.slowbuild.top/images/default-tool.png",
+    "icon": "⚙️",
+    "price": 0,
+    "buyLink": "https://github.com/lyallcooper/justif",
+    "github": "lyallcooper/justif",
+    "github_stars": 500,
+    "name": {
+      "en": "lyallcooper/justif",
+      "zh-CN": "lyallcooper/justif (GitHub ⭐500)",
+      "zh-TW": "lyallcooper/justif (GitHub ⭐500)"
+    },
+    "desc": {
+      "en": "Text justification for perfectionists",
+      "zh-CN": "Text justification for perfectionists | GitHub 500+ Stars 开源项目",
+      "zh-TW": "Text justification for perfectionists | GitHub 500+ Stars 開源項目"
+    },
+    "category": "github-tools",
+    "source": "auto"
+  },
+  {
     "id": "gh-sharkdp-fd",
     "type": "digital",
     "image": "https://www.slowbuild.top/images/default-tool.png",
@@ -5677,94 +5765,6 @@
       "en": "Open, local-first visual prompt archive with traceable prompt-image references and installable Agent Skills.",
       "zh-CN": "Open, local-first visual prompt archive with traceable prompt-image references and installable Agent Skills. | GitHub 500+ Stars 开源项目",
       "zh-TW": "Open, local-first visual prompt archive with traceable prompt-image references and installable Agent Skills. | GitHub 500+ Stars 開源項目"
-    },
-    "category": "github-tools",
-    "source": "auto"
-  },
-  {
-    "id": "gh-openhackai-openhack",
-    "type": "digital",
-    "image": "https://www.slowbuild.top/images/default-tool.png",
-    "icon": "🎯",
-    "price": 0,
-    "buyLink": "https://github.com/openhackai/OpenHack",
-    "github": "openhackai/OpenHack",
-    "github_stars": 500,
-    "name": {
-      "en": "openhackai/OpenHack",
-      "zh-CN": "openhackai/OpenHack (GitHub ⭐500)",
-      "zh-TW": "openhackai/OpenHack (GitHub ⭐500)"
-    },
-    "desc": {
-      "en": "Open Source Agentic Security Scanner",
-      "zh-CN": "Open Source Agentic Security Scanner | GitHub 500+ Stars 开源项目",
-      "zh-TW": "Open Source Agentic Security Scanner | GitHub 500+ Stars 開源項目"
-    },
-    "category": "github-tools",
-    "source": "auto"
-  },
-  {
-    "id": "gh-sresarehumantoo-artex-cc",
-    "type": "digital",
-    "image": "https://www.slowbuild.top/images/default-tool.png",
-    "icon": "🛠️",
-    "price": 0,
-    "buyLink": "https://github.com/sresarehumantoo/ARTEX-CC",
-    "github": "sresarehumantoo/ARTEX-CC",
-    "github_stars": 500,
-    "name": {
-      "en": "sresarehumantoo/ARTEX-CC",
-      "zh-CN": "sresarehumantoo/ARTEX-CC (GitHub ⭐500)",
-      "zh-TW": "sresarehumantoo/ARTEX-CC (GitHub ⭐500)"
-    },
-    "desc": {
-      "en": "Autonomous penetration testing platform for Claude Code. 71 MCP tools, dual-graph architecture, multi-instance coordination, web UI, recording proxy, ",
-      "zh-CN": "Autonomous penetration testing platform for Claude Code. 71 MCP tools, dual-graph architecture, multi-instance coordination, web UI, recording proxy,  | GitHub 500+ Stars 开源项目",
-      "zh-TW": "Autonomous penetration testing platform for Claude Code. 71 MCP tools, dual-graph architecture, multi-instance coordination, web UI, recording proxy,  | GitHub 500+ Stars 開源項目"
-    },
-    "category": "github-tools",
-    "source": "auto"
-  },
-  {
-    "id": "gh-yapfast-yapfast",
-    "type": "digital",
-    "image": "https://www.slowbuild.top/images/default-tool.png",
-    "icon": "🎯",
-    "price": 0,
-    "buyLink": "https://github.com/yapfast/yapfast",
-    "github": "yapfast/yapfast",
-    "github_stars": 500,
-    "name": {
-      "en": "yapfast/yapfast",
-      "zh-CN": "yapfast/yapfast (GitHub ⭐500)",
-      "zh-TW": "yapfast/yapfast (GitHub ⭐500)"
-    },
-    "desc": {
-      "en": "A lightweight Discord client without the web browser. Native, written in Rust, about 30 MB of RAM idle.",
-      "zh-CN": "A lightweight Discord client without the web browser. Native, written in Rust, about 30 MB of RAM idle. | GitHub 500+ Stars 开源项目",
-      "zh-TW": "A lightweight Discord client without the web browser. Native, written in Rust, about 30 MB of RAM idle. | GitHub 500+ Stars 開源項目"
-    },
-    "category": "github-tools",
-    "source": "auto"
-  },
-  {
-    "id": "gh-freecodecamp-freecodecamp",
-    "type": "digital",
-    "image": "https://www.slowbuild.top/images/default-tool.png",
-    "icon": "⚙️",
-    "price": 0,
-    "buyLink": "https://github.com/freeCodeCamp/freeCodeCamp",
-    "github": "freeCodeCamp/freeCodeCamp",
-    "github_stars": 460034,
-    "name": {
-      "en": "freeCodeCamp/freeCodeCamp",
-      "zh-CN": "freeCodeCamp/freeCodeCamp (GitHub ⭐460034)",
-      "zh-TW": "freeCodeCamp/freeCodeCamp (GitHub ⭐460034)"
-    },
-    "desc": {
-      "en": "freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free.",
-      "zh-CN": "freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free. | GitHub 460034+ Stars 开源项目",
-      "zh-TW": "freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free. | GitHub 460034+ Stars 開源項目"
     },
     "category": "github-tools",
     "source": "auto"
