@@ -1,1 +1,245 @@
-[]
+[
+  {
+    "name": "codecrafters-io/build-your-own-x",
+    "description": "Master programming by recreating your favorite technologies from scratch.",
+    "url": "https://github.com/codecrafters-io/build-your-own-x",
+    "homepage": "https://codecrafters.io",
+    "stars": 569068,
+    "language": "Markdown",
+    "topics": [
+      "awesome-list",
+      "free",
+      "programming",
+      "tutorial-code",
+      "tutorial-exercises"
+    ],
+    "source": "hot",
+    "updated": "2026-12-13T22:40:02Z"
+  },
+  {
+    "name": "sindresorhus/awesome",
+    "description": "😎 Awesome lists about all kinds of interesting topics [NOTE: Pull requests are temporarily disabled until I have a chanc",
+    "url": "https://github.com/sindresorhus/awesome",
+    "homepage": "",
+    "stars": 552203,
+    "language": "",
+    "topics": [
+      "awesome",
+      "awesome-list",
+      "lists",
+      "resources",
+      "unicorns"
+    ],
+    "source": "hot",
+    "updated": "2026-12-13T22:57:26Z"
+  },
+  {
+    "name": "public-apis/public-apis",
+    "description": "A collective list of free APIs",
+    "url": "https://github.com/public-apis/public-apis",
+    "homepage": "https://APILayer.com/?utm_source=Github&utm_medium=Referral&utm_campaign=Public-apis-repo",
+    "stars": 504665,
+    "language": "Python",
+    "topics": [
+      "api",
+      "apis",
+      "dataset",
+      "development",
+      "free"
+    ],
+    "source": "hot",
+    "updated": "2026-12-13T22:08:19Z"
+  },
+  {
+    "name": "morluto/rea",
+    "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:      ",
+    "url": "https://github.com/morluto/rea",
+    "homepage": "https://rea.tools",
+    "stars": 498375,
+    "language": "TypeScript",
+    "topics": [
+      "agent-skills",
+      "ai",
+      "android",
+      "claude-code",
+      "cli"
+    ],
+    "source": "hot",
+    "updated": "2026-12-13T22:59:29Z"
+  },
+  {
+    "name": "freeCodeCamp/freeCodeCamp",
+    "description": "freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free.",
+    "url": "https://github.com/freeCodeCamp/freeCodeCamp",
+    "homepage": "https://contribute.freecodecamp.org",
+    "stars": 460220,
+    "language": "TypeScript",
+    "topics": [
+      "careers",
+      "certification",
+      "community",
+      "curriculum",
+      "d3"
+    ],
+    "source": "hot",
+    "updated": "2026-12-13T21:40:41Z"
+  },
+  {
+    "name": "sharkdp/bat",
+    "description": "A cat(1) clone with wings.",
+    "url": "https://github.com/sharkdp/bat",
+    "homepage": "",
+    "stars": 61844,
+    "language": "Rust",
+    "topics": [
+      "cli",
+      "command-line",
+      "git",
+      "hacktoberfest",
+      "rust"
+    ],
+    "source": "tool",
+    "updated": "2026-12-13T21:34:58Z"
+  },
+  {
+    "name": "sharkdp/fd",
+    "description": "A simple, fast and user-friendly alternative to 'find'",
+    "url": "https://github.com/sharkdp/fd",
+    "homepage": "",
+    "stars": 45446,
+    "language": "Rust",
+    "topics": [
+      "cli",
+      "command-line",
+      "filesystem",
+      "hacktoberfest",
+      "regex"
+    ],
+    "source": "tool",
+    "updated": "2026-12-13T19:50:24Z"
+  },
+  {
+    "name": "AykutSarac/jsoncrack.com",
+    "description": "✨ Innovative and open-source visualization application that transforms various data formats, such as JSON, YAML, XML and",
+    "url": "https://github.com/AykutSarac/jsoncrack.com",
+    "homepage": "https://jsoncrack.com/",
+    "stars": 44720,
+    "language": "TypeScript",
+    "topics": [
+      "csv",
+      "diagrams",
+      "graph",
+      "json",
+      "nextjs"
+    ],
+    "source": "tool",
+    "updated": "2026-12-13T18:14:57Z"
+  },
+  {
+    "name": "GyulyVGC/sniffnet",
+    "description": "Comfortably monitor your network traffic 🕵️‍♂️",
+    "url": "https://github.com/GyulyVGC/sniffnet",
+    "homepage": "https://sniffnet.app",
+    "stars": 43853,
+    "language": "Rust",
+    "topics": [
+      "app",
+      "application",
+      "cybersecurity",
+      "gui",
+      "iced"
+    ],
+    "source": "tool",
+    "updated": "2026-12-13T22:19:05Z"
+  },
+  {
+    "name": "CorentinTh/it-tools",
+    "description": "Collection of handy online tools for developers, with great UX. ",
+    "url": "https://github.com/CorentinTh/it-tools",
+    "homepage": "https://it-tools.tech",
+    "stars": 41496,
+    "language": "Vue",
+    "topics": [
+      "converter",
+      "developer-productivity",
+      "developer-tools",
+      "frontend",
+      "javascript"
+    ],
+    "source": "tool",
+    "updated": "2026-12-13T21:41:20Z"
+  },
+  {
+    "name": "KJGX66F/bot-hosting-vless",
+    "description": "",
+    "url": "https://github.com/KJGX66F/bot-hosting-vless",
+    "homepage": "",
+    "stars": 500,
+    "language": "JavaScript",
+    "topics": [],
+    "source": "new",
+    "updated": "2026-12-13T05:45:12Z"
+  },
+  {
+    "name": "pis10/TraceSurface",
+    "description": "发现藏在前端代码里的 API，验证未授权访问风险 · 动态浏览器追踪 × JavaScript 静态分析",
+    "url": "https://github.com/pis10/TraceSurface",
+    "homepage": "",
+    "stars": 500,
+    "language": "Python",
+    "topics": [
+      "api-discovery",
+      "api-security",
+      "bug-bounty",
+      "penetration-testing",
+      "playwright"
+    ],
+    "source": "new",
+    "updated": "2026-11-29T16:50:29Z"
+  },
+  {
+    "name": "JuneYaooo/teacher-to-skills",
+    "description": "Distill your teacher into a source-backed Skill that teaches you until you can work on your own.",
+    "url": "https://github.com/JuneYaooo/teacher-to-skills",
+    "homepage": "",
+    "stars": 500,
+    "language": "Python",
+    "topics": [
+      "agent-skills",
+      "ai-tutor",
+      "claude-code-skills",
+      "course-distillation",
+      "education-ai"
+    ],
+    "source": "new",
+    "updated": "2026-12-13T07:38:26Z"
+  },
+  {
+    "name": "Tencent/AngelSpec",
+    "description": "A unified, torch-native training framework for MTP and block-parallel speculative decoding.",
+    "url": "https://github.com/Tencent/AngelSpec",
+    "homepage": "https://angelspec.readthedocs.io",
+    "stars": 500,
+    "language": "Python",
+    "topics": [
+      "d-cut",
+      "dflash",
+      "dfly",
+      "inference-acceleration",
+      "speculative-decoding"
+    ],
+    "source": "new",
+    "updated": "2026-12-12T03:08:47Z"
+  },
+  {
+    "name": "missuo/tokens",
+    "description": "Track, visualize, and compete on your AI coding-assistant token usage — CLI + web leaderboard. A fork of junhoyeo/toksca",
+    "url": "https://github.com/missuo/tokens",
+    "homepage": "https://tokens.ci",
+    "stars": 500,
+    "language": "Rust",
+    "topics": [],
+    "source": "new",
+    "updated": "2026-12-13T05:46:17Z"
+  }
+]
