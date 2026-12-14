@@ -4,7 +4,7 @@
     "description": "Master programming by recreating your favorite technologies from scratch.",
     "url": "https://github.com/codecrafters-io/build-your-own-x",
     "homepage": "https://codecrafters.io",
-    "stars": 569068,
+    "stars": 569217,
     "language": "Markdown",
     "topics": [
       "awesome-list",
@@ -14,14 +14,14 @@
       "tutorial-exercises"
     ],
     "source": "hot",
-    "updated": "2026-12-13T22:40:02Z"
+    "updated": "2026-12-14T22:58:36Z"
   },
   {
     "name": "sindresorhus/awesome",
     "description": "😎 Awesome lists about all kinds of interesting topics [NOTE: Pull requests are temporarily disabled until I have a chanc",
     "url": "https://github.com/sindresorhus/awesome",
     "homepage": "",
-    "stars": 552203,
+    "stars": 552753,
     "language": "",
     "topics": [
       "awesome",
@@ -31,14 +31,14 @@
       "unicorns"
     ],
     "source": "hot",
-    "updated": "2026-12-13T22:57:26Z"
+    "updated": "2026-12-14T22:58:27Z"
   },
   {
     "name": "public-apis/public-apis",
     "description": "A collective list of free APIs",
     "url": "https://github.com/public-apis/public-apis",
     "homepage": "https://APILayer.com/?utm_source=Github&utm_medium=Referral&utm_campaign=Public-apis-repo",
-    "stars": 504665,
+    "stars": 504843,
     "language": "Python",
     "topics": [
       "api",
@@ -48,14 +48,14 @@
       "free"
     ],
     "source": "hot",
-    "updated": "2026-12-13T22:08:19Z"
+    "updated": "2026-12-14T22:37:34Z"
   },
   {
     "name": "morluto/rea",
     "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:      ",
     "url": "https://github.com/morluto/rea",
     "homepage": "https://rea.tools",
-    "stars": 498375,
+    "stars": 499494,
     "language": "TypeScript",
     "topics": [
       "agent-skills",
@@ -65,14 +65,14 @@
       "cli"
     ],
     "source": "hot",
-    "updated": "2026-12-13T22:59:29Z"
+    "updated": "2026-12-14T22:59:29Z"
   },
   {
     "name": "freeCodeCamp/freeCodeCamp",
     "description": "freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free.",
     "url": "https://github.com/freeCodeCamp/freeCodeCamp",
     "homepage": "https://contribute.freecodecamp.org",
-    "stars": 460220,
+    "stars": 460272,
     "language": "TypeScript",
     "topics": [
       "careers",
@@ -82,14 +82,14 @@
       "d3"
     ],
     "source": "hot",
-    "updated": "2026-12-13T21:40:41Z"
+    "updated": "2026-12-14T22:57:36Z"
   },
   {
     "name": "sharkdp/bat",
     "description": "A cat(1) clone with wings.",
     "url": "https://github.com/sharkdp/bat",
     "homepage": "",
-    "stars": 61844,
+    "stars": 61790,
     "language": "Rust",
     "topics": [
       "cli",
@@ -99,14 +99,14 @@
       "rust"
     ],
     "source": "tool",
-    "updated": "2026-12-13T21:34:58Z"
+    "updated": "2026-12-14T22:58:26Z"
   },
   {
     "name": "sharkdp/fd",
     "description": "A simple, fast and user-friendly alternative to 'find'",
     "url": "https://github.com/sharkdp/fd",
     "homepage": "",
-    "stars": 45446,
+    "stars": 45378,
     "language": "Rust",
     "topics": [
       "cli",
@@ -116,14 +116,14 @@
       "regex"
     ],
     "source": "tool",
-    "updated": "2026-12-13T19:50:24Z"
+    "updated": "2026-12-14T22:58:09Z"
   },
   {
     "name": "AykutSarac/jsoncrack.com",
     "description": "✨ Innovative and open-source visualization application that transforms various data formats, such as JSON, YAML, XML and",
     "url": "https://github.com/AykutSarac/jsoncrack.com",
     "homepage": "https://jsoncrack.com/",
-    "stars": 44720,
+    "stars": 44725,
     "language": "TypeScript",
     "topics": [
       "csv",
@@ -133,14 +133,14 @@
       "nextjs"
     ],
     "source": "tool",
-    "updated": "2026-12-13T18:14:57Z"
+    "updated": "2026-12-14T20:09:03Z"
   },
   {
     "name": "GyulyVGC/sniffnet",
     "description": "Comfortably monitor your network traffic 🕵️‍♂️",
     "url": "https://github.com/GyulyVGC/sniffnet",
     "homepage": "https://sniffnet.app",
-    "stars": 43853,
+    "stars": 43863,
     "language": "Rust",
     "topics": [
       "app",
@@ -150,14 +150,14 @@
       "iced"
     ],
     "source": "tool",
-    "updated": "2026-12-13T22:19:05Z"
+    "updated": "2026-12-14T22:19:14Z"
   },
   {
     "name": "CorentinTh/it-tools",
     "description": "Collection of handy online tools for developers, with great UX. ",
     "url": "https://github.com/CorentinTh/it-tools",
     "homepage": "https://it-tools.tech",
-    "stars": 41496,
+    "stars": 41495,
     "language": "Vue",
     "topics": [
       "converter",
@@ -167,18 +167,18 @@
       "javascript"
     ],
     "source": "tool",
-    "updated": "2026-12-13T21:41:20Z"
+    "updated": "2026-12-14T19:58:49Z"
   },
   {
-    "name": "KJGX66F/bot-hosting-vless",
-    "description": "",
-    "url": "https://github.com/KJGX66F/bot-hosting-vless",
+    "name": "cloudflare/oxlint-config",
+    "description": "Shared Oxlint rules for Cloudflare JavaScript and TypeScript projects",
+    "url": "https://github.com/cloudflare/oxlint-config",
     "homepage": "",
     "stars": 500,
     "language": "JavaScript",
     "topics": [],
     "source": "new",
-    "updated": "2026-12-13T05:45:12Z"
+    "updated": "2026-12-14T17:57:35Z"
   },
   {
     "name": "pis10/TraceSurface",
@@ -215,6 +215,23 @@
     "updated": "2026-12-13T07:38:26Z"
   },
   {
+    "name": "cristipufu/strata-files",
+    "description": "Strata Files: a fast, native, keyboard-first file manager and Finder alternative for macOS. Instant search, live folder ",
+    "url": "https://github.com/cristipufu/strata-files",
+    "homepage": "https://stratafiles.app/",
+    "stars": 500,
+    "language": "Swift",
+    "topics": [
+      "appkit",
+      "apple-intelligence",
+      "command-palette",
+      "developer-tools",
+      "disk-space-analyzer"
+    ],
+    "source": "new",
+    "updated": "2026-12-14T18:44:35Z"
+  },
+  {
     "name": "Tencent/AngelSpec",
     "description": "A unified, torch-native training framework for MTP and block-parallel speculative decoding.",
     "url": "https://github.com/Tencent/AngelSpec",
@@ -230,16 +247,5 @@
     ],
     "source": "new",
     "updated": "2026-12-12T03:08:47Z"
-  },
-  {
-    "name": "missuo/tokens",
-    "description": "Track, visualize, and compete on your AI coding-assistant token usage — CLI + web leaderboard. A fork of junhoyeo/toksca",
-    "url": "https://github.com/missuo/tokens",
-    "homepage": "https://tokens.ci",
-    "stars": 500,
-    "language": "Rust",
-    "topics": [],
-    "source": "new",
-    "updated": "2026-12-13T05:46:17Z"
   }
 ]
