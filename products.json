@@ -5440,6 +5440,204 @@
     "category": "bundle"
   },
   {
+    "id": "gh-sharkdp-fd",
+    "type": "digital",
+    "image": "https://www.slowbuild.top/images/default-tool.png",
+    "icon": "⚙️",
+    "price": 0,
+    "buyLink": "https://github.com/sharkdp/fd",
+    "github": "sharkdp/fd",
+    "github_stars": 45390,
+    "name": {
+      "en": "sharkdp/fd",
+      "zh-CN": "sharkdp/fd (GitHub ⭐45390)",
+      "zh-TW": "sharkdp/fd (GitHub ⭐45390)"
+    },
+    "desc": {
+      "en": "A simple, fast and user-friendly alternative to 'find'",
+      "zh-CN": "A simple, fast and user-friendly alternative to 'find' | GitHub 45390+ Stars 开源项目",
+      "zh-TW": "A simple, fast and user-friendly alternative to 'find' | GitHub 45390+ Stars 開源項目"
+    },
+    "category": "github-tools",
+    "source": "auto"
+  },
+  {
+    "id": "gh-aykutsarac-jsoncrackcom",
+    "type": "digital",
+    "image": "https://www.slowbuild.top/images/default-tool.png",
+    "icon": "🚀",
+    "price": 0,
+    "buyLink": "https://github.com/AykutSarac/jsoncrack.com",
+    "github": "AykutSarac/jsoncrack.com",
+    "github_stars": 44734,
+    "name": {
+      "en": "AykutSarac/jsoncrack.com",
+      "zh-CN": "AykutSarac/jsoncrack.com (GitHub ⭐44734)",
+      "zh-TW": "AykutSarac/jsoncrack.com (GitHub ⭐44734)"
+    },
+    "desc": {
+      "en": "✨ Innovative and open-source visualization application that transforms various data formats, such as JSON, YAML, XML and CSV into interactive graphs.",
+      "zh-CN": "✨ Innovative and open-source visualization application that transforms various data formats, such as JSON, YAML, XML and CSV into interactive graphs. | GitHub 44734+ Stars 开源项目",
+      "zh-TW": "✨ Innovative and open-source visualization application that transforms various data formats, such as JSON, YAML, XML and CSV into interactive graphs. | GitHub 44734+ Stars 開源項目"
+    },
+    "category": "github-tools",
+    "source": "auto"
+  },
+  {
+    "id": "gh-gyulyvgc-sniffnet",
+    "type": "digital",
+    "image": "https://www.slowbuild.top/images/default-tool.png",
+    "icon": "💡",
+    "price": 0,
+    "buyLink": "https://github.com/GyulyVGC/sniffnet",
+    "github": "GyulyVGC/sniffnet",
+    "github_stars": 43891,
+    "name": {
+      "en": "GyulyVGC/sniffnet",
+      "zh-CN": "GyulyVGC/sniffnet (GitHub ⭐43891)",
+      "zh-TW": "GyulyVGC/sniffnet (GitHub ⭐43891)"
+    },
+    "desc": {
+      "en": "Comfortably monitor your network traffic 🕵️‍♂️",
+      "zh-CN": "Comfortably monitor your network traffic 🕵️‍♂️ | GitHub 43891+ Stars 开源项目",
+      "zh-TW": "Comfortably monitor your network traffic 🕵️‍♂️ | GitHub 43891+ Stars 開源項目"
+    },
+    "category": "github-tools",
+    "source": "auto"
+  },
+  {
+    "id": "gh-corentinth-it-tools",
+    "type": "digital",
+    "image": "https://www.slowbuild.top/images/default-tool.png",
+    "icon": "⚙️",
+    "price": 0,
+    "buyLink": "https://github.com/CorentinTh/it-tools",
+    "github": "CorentinTh/it-tools",
+    "github_stars": 41500,
+    "name": {
+      "en": "CorentinTh/it-tools",
+      "zh-CN": "CorentinTh/it-tools (GitHub ⭐41500)",
+      "zh-TW": "CorentinTh/it-tools (GitHub ⭐41500)"
+    },
+    "desc": {
+      "en": "Collection of handy online tools for developers, with great UX.",
+      "zh-CN": "Collection of handy online tools for developers, with great UX. | GitHub 41500+ Stars 开源项目",
+      "zh-TW": "Collection of handy online tools for developers, with great UX. | GitHub 41500+ Stars 開源項目"
+    },
+    "category": "github-tools",
+    "source": "auto"
+  },
+  {
+    "id": "gh-liuxiangjian-ai-official-docum",
+    "type": "digital",
+    "image": "https://www.slowbuild.top/images/default-tool.png",
+    "icon": "🚀",
+    "price": 0,
+    "buyLink": "https://github.com/Liuxiangjian-ai/official-document-skill",
+    "github": "Liuxiangjian-ai/official-document-skill",
+    "github_stars": 500,
+    "name": {
+      "en": "Liuxiangjian-ai/official-document-skill",
+      "zh-CN": "Liuxiangjian-ai/official-document-skill (GitHub ⭐500)",
+      "zh-TW": "Liuxiangjian-ai/official-document-skill (GitHub ⭐500)"
+    },
+    "desc": {
+      "en": "一个面向公文写作的skill，基于数百篇《人民日报》等报刊文章总结而来。根据文种、场景和材料，生成结构规范、表达稳妥、内容具体、去 AI 味的公文。",
+      "zh-CN": "一个面向公文写作的skill，基于数百篇《人民日报》等报刊文章总结而来。根据文种、场景和材料，生成结构规范、表达稳妥、内容具体、去 AI 味的公文。 | GitHub 500+ Stars 开源项目",
+      "zh-TW": "一个面向公文写作的skill，基于数百篇《人民日报》等报刊文章总结而来。根据文种、场景和材料，生成结构规范、表达稳妥、内容具体、去 AI 味的公文。 | GitHub 500+ Stars 開源項目"
+    },
+    "category": "github-tools",
+    "source": "auto"
+  },
+  {
+    "id": "gh-rollingsirius-equity-research-",
+    "type": "digital",
+    "image": "https://www.slowbuild.top/images/default-tool.png",
+    "icon": "⚙️",
+    "price": 0,
+    "buyLink": "https://github.com/rollingSirius/equity-research-skill",
+    "github": "rollingSirius/equity-research-skill",
+    "github_stars": 500,
+    "name": {
+      "en": "rollingSirius/equity-research-skill",
+      "zh-CN": "rollingSirius/equity-research-skill (GitHub ⭐500)",
+      "zh-TW": "rollingSirius/equity-research-skill (GitHub ⭐500)"
+    },
+    "desc": {
+      "en": "Possibly the deepest AI equity-research skill: nine-chapter single-stock deep dives and earnings deep-dives, with scripted DCF/EPV/EVA and reproducibl",
+      "zh-CN": "Possibly the deepest AI equity-research skill: nine-chapter single-stock deep dives and earnings deep-dives, with scripted DCF/EPV/EVA and reproducibl | GitHub 500+ Stars 开源项目",
+      "zh-TW": "Possibly the deepest AI equity-research skill: nine-chapter single-stock deep dives and earnings deep-dives, with scripted DCF/EPV/EVA and reproducibl | GitHub 500+ Stars 開源項目"
+    },
+    "category": "github-tools",
+    "source": "auto"
+  },
+  {
+    "id": "gh-gnacho-netpulse",
+    "type": "digital",
+    "image": "https://www.slowbuild.top/images/default-tool.png",
+    "icon": "🔧",
+    "price": 0,
+    "buyLink": "https://github.com/gnacho/netpulse",
+    "github": "gnacho/netpulse",
+    "github_stars": 500,
+    "name": {
+      "en": "gnacho/netpulse",
+      "zh-CN": "gnacho/netpulse (GitHub ⭐500)",
+      "zh-TW": "gnacho/netpulse (GitHub ⭐500)"
+    },
+    "desc": {
+      "en": "PWA dashboard for monitoring OpenWrt/GL.iNet home networks: fleet status, per-router health, devices, WireGuard peers, AdGuard Home stats and alerts i",
+      "zh-CN": "PWA dashboard for monitoring OpenWrt/GL.iNet home networks: fleet status, per-router health, devices, WireGuard peers, AdGuard Home stats and alerts i | GitHub 500+ Stars 开源项目",
+      "zh-TW": "PWA dashboard for monitoring OpenWrt/GL.iNet home networks: fleet status, per-router health, devices, WireGuard peers, AdGuard Home stats and alerts i | GitHub 500+ Stars 開源項目"
+    },
+    "category": "github-tools",
+    "source": "auto"
+  },
+  {
+    "id": "gh-claycui828-asu-resume-skills",
+    "type": "digital",
+    "image": "https://www.slowbuild.top/images/default-tool.png",
+    "icon": "💡",
+    "price": 0,
+    "buyLink": "https://github.com/Claycui828/ASu-resume-skills",
+    "github": "Claycui828/ASu-resume-skills",
+    "github_stars": 500,
+    "name": {
+      "en": "Claycui828/ASu-resume-skills",
+      "zh-CN": "Claycui828/ASu-resume-skills (GitHub ⭐500)",
+      "zh-TW": "Claycui828/ASu-resume-skills (GitHub ⭐500)"
+    },
+    "desc": {
+      "en": "阿酥式高密度技术履历生成与证据优先简历审计",
+      "zh-CN": "阿酥式高密度技术履历生成与证据优先简历审计 | GitHub 500+ Stars 开源项目",
+      "zh-TW": "阿酥式高密度技术履历生成与证据优先简历审计 | GitHub 500+ Stars 開源項目"
+    },
+    "category": "github-tools",
+    "source": "auto"
+  },
+  {
+    "id": "gh-savvyagents-larasend",
+    "type": "digital",
+    "image": "https://www.slowbuild.top/images/default-tool.png",
+    "icon": "⚙️",
+    "price": 0,
+    "buyLink": "https://github.com/savvyagents/larasend",
+    "github": "savvyagents/larasend",
+    "github_stars": 500,
+    "name": {
+      "en": "savvyagents/larasend",
+      "zh-CN": "savvyagents/larasend (GitHub ⭐500)",
+      "zh-TW": "savvyagents/larasend (GitHub ⭐500)"
+    },
+    "desc": {
+      "en": "Self-hosted transactional email platform — send through your own AWS SES account, keep the dashboard, API keys, delivery logs, and webhooks on your ow",
+      "zh-CN": "Self-hosted transactional email platform — send through your own AWS SES account, keep the dashboard, API keys, delivery logs, and webhooks on your ow | GitHub 500+ Stars 开源项目",
+      "zh-TW": "Self-hosted transactional email platform — send through your own AWS SES account, keep the dashboard, API keys, delivery logs, and webhooks on your ow | GitHub 500+ Stars 開源項目"
+    },
+    "category": "github-tools",
+    "source": "auto"
+  },
+  {
     "id": "gh-codecrafters-io-build-your-own",
     "type": "digital",
     "image": "https://www.slowbuild.top/images/default-tool.png",
@@ -5567,204 +5765,6 @@
       "en": "Strata Files: a fast, native, keyboard-first file manager and Finder alternative for macOS. Instant search, live folder sizes, disk usage map, dual pa",
       "zh-CN": "Strata Files: a fast, native, keyboard-first file manager and Finder alternative for macOS. Instant search, live folder sizes, disk usage map, dual pa | GitHub 500+ Stars 开源项目",
       "zh-TW": "Strata Files: a fast, native, keyboard-first file manager and Finder alternative for macOS. Instant search, live folder sizes, disk usage map, dual pa | GitHub 500+ Stars 開源項目"
-    },
-    "category": "github-tools",
-    "source": "auto"
-  },
-  {
-    "id": "gh-freecodecamp-freecodecamp",
-    "type": "digital",
-    "image": "https://www.slowbuild.top/images/default-tool.png",
-    "icon": "🛠️",
-    "price": 0,
-    "buyLink": "https://github.com/freeCodeCamp/freeCodeCamp",
-    "github": "freeCodeCamp/freeCodeCamp",
-    "github_stars": 460220,
-    "name": {
-      "en": "freeCodeCamp/freeCodeCamp",
-      "zh-CN": "freeCodeCamp/freeCodeCamp (GitHub ⭐460220)",
-      "zh-TW": "freeCodeCamp/freeCodeCamp (GitHub ⭐460220)"
-    },
-    "desc": {
-      "en": "freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free.",
-      "zh-CN": "freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free. | GitHub 460220+ Stars 开源项目",
-      "zh-TW": "freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free. | GitHub 460220+ Stars 開源項目"
-    },
-    "category": "github-tools",
-    "source": "auto"
-  },
-  {
-    "id": "gh-kjgx66f-bot-hosting-vless",
-    "type": "digital",
-    "image": "https://www.slowbuild.top/images/default-tool.png",
-    "icon": "🎯",
-    "price": 0,
-    "buyLink": "https://github.com/KJGX66F/bot-hosting-vless",
-    "github": "KJGX66F/bot-hosting-vless",
-    "github_stars": 500,
-    "name": {
-      "en": "KJGX66F/bot-hosting-vless",
-      "zh-CN": "KJGX66F/bot-hosting-vless (GitHub ⭐500)",
-      "zh-TW": "KJGX66F/bot-hosting-vless (GitHub ⭐500)"
-    },
-    "desc": {
-      "en": "KJGX66F/bot-hosting-vless - Open source tool",
-      "zh-CN": "KJGX66F/bot-hosting-vless - Open source tool | GitHub 500+ Stars 开源项目",
-      "zh-TW": "KJGX66F/bot-hosting-vless - Open source tool | GitHub 500+ Stars 開源項目"
-    },
-    "category": "github-tools",
-    "source": "auto"
-  },
-  {
-    "id": "gh-juneyaooo-teacher-to-skills",
-    "type": "digital",
-    "image": "https://www.slowbuild.top/images/default-tool.png",
-    "icon": "📦",
-    "price": 0,
-    "buyLink": "https://github.com/JuneYaooo/teacher-to-skills",
-    "github": "JuneYaooo/teacher-to-skills",
-    "github_stars": 500,
-    "name": {
-      "en": "JuneYaooo/teacher-to-skills",
-      "zh-CN": "JuneYaooo/teacher-to-skills (GitHub ⭐500)",
-      "zh-TW": "JuneYaooo/teacher-to-skills (GitHub ⭐500)"
-    },
-    "desc": {
-      "en": "Distill your teacher into a source-backed Skill that teaches you until you can work on your own.",
-      "zh-CN": "Distill your teacher into a source-backed Skill that teaches you until you can work on your own. | GitHub 500+ Stars 开源项目",
-      "zh-TW": "Distill your teacher into a source-backed Skill that teaches you until you can work on your own. | GitHub 500+ Stars 開源項目"
-    },
-    "category": "github-tools",
-    "source": "auto"
-  },
-  {
-    "id": "gh-tencent-angelspec",
-    "type": "digital",
-    "image": "https://www.slowbuild.top/images/default-tool.png",
-    "icon": "🔮",
-    "price": 0,
-    "buyLink": "https://github.com/Tencent/AngelSpec",
-    "github": "Tencent/AngelSpec",
-    "github_stars": 500,
-    "name": {
-      "en": "Tencent/AngelSpec",
-      "zh-CN": "Tencent/AngelSpec (GitHub ⭐500)",
-      "zh-TW": "Tencent/AngelSpec (GitHub ⭐500)"
-    },
-    "desc": {
-      "en": "A unified, torch-native training framework for MTP and block-parallel speculative decoding.",
-      "zh-CN": "A unified, torch-native training framework for MTP and block-parallel speculative decoding. | GitHub 500+ Stars 开源项目",
-      "zh-TW": "A unified, torch-native training framework for MTP and block-parallel speculative decoding. | GitHub 500+ Stars 開源項目"
-    },
-    "category": "github-tools",
-    "source": "auto"
-  },
-  {
-    "id": "gh-missuo-tokens",
-    "type": "digital",
-    "image": "https://www.slowbuild.top/images/default-tool.png",
-    "icon": "🛠️",
-    "price": 0,
-    "buyLink": "https://github.com/missuo/tokens",
-    "github": "missuo/tokens",
-    "github_stars": 500,
-    "name": {
-      "en": "missuo/tokens",
-      "zh-CN": "missuo/tokens (GitHub ⭐500)",
-      "zh-TW": "missuo/tokens (GitHub ⭐500)"
-    },
-    "desc": {
-      "en": "Track, visualize, and compete on your AI coding-assistant token usage — CLI + web leaderboard. A fork of junhoyeo/tokscale.",
-      "zh-CN": "Track, visualize, and compete on your AI coding-assistant token usage — CLI + web leaderboard. A fork of junhoyeo/tokscale. | GitHub 500+ Stars 开源项目",
-      "zh-TW": "Track, visualize, and compete on your AI coding-assistant token usage — CLI + web leaderboard. A fork of junhoyeo/tokscale. | GitHub 500+ Stars 開源項目"
-    },
-    "category": "github-tools",
-    "source": "auto"
-  },
-  {
-    "id": "gh-sharkdp-bat",
-    "type": "digital",
-    "image": "https://www.slowbuild.top/images/default-tool.png",
-    "icon": "⚙️",
-    "price": 0,
-    "buyLink": "https://github.com/sharkdp/bat",
-    "github": "sharkdp/bat",
-    "github_stars": 61867,
-    "name": {
-      "en": "sharkdp/bat",
-      "zh-CN": "sharkdp/bat (GitHub ⭐61867)",
-      "zh-TW": "sharkdp/bat (GitHub ⭐61867)"
-    },
-    "desc": {
-      "en": "A cat(1) clone with wings.",
-      "zh-CN": "A cat(1) clone with wings. | GitHub 61867+ Stars 开源项目",
-      "zh-TW": "A cat(1) clone with wings. | GitHub 61867+ Stars 開源項目"
-    },
-    "category": "github-tools",
-    "source": "auto"
-  },
-  {
-    "id": "gh-nonecap-nonecap-extension",
-    "type": "digital",
-    "image": "https://www.slowbuild.top/images/default-tool.png",
-    "icon": "⚙️",
-    "price": 0,
-    "buyLink": "https://github.com/nonecap/nonecap-extension",
-    "github": "nonecap/nonecap-extension",
-    "github_stars": 500,
-    "name": {
-      "en": "nonecap/nonecap-extension",
-      "zh-CN": "nonecap/nonecap-extension (GitHub ⭐500)",
-      "zh-TW": "nonecap/nonecap-extension (GitHub ⭐500)"
-    },
-    "desc": {
-      "en": "hCaptcha solver extension for Chrome, powered by the NoneCap API. 100 free solves a day, no account needed.",
-      "zh-CN": "hCaptcha solver extension for Chrome, powered by the NoneCap API. 100 free solves a day, no account needed. | GitHub 500+ Stars 开源项目",
-      "zh-TW": "hCaptcha solver extension for Chrome, powered by the NoneCap API. 100 free solves a day, no account needed. | GitHub 500+ Stars 開源項目"
-    },
-    "category": "github-tools",
-    "source": "auto"
-  },
-  {
-    "id": "gh-pis10-tracesurface",
-    "type": "digital",
-    "image": "https://www.slowbuild.top/images/default-tool.png",
-    "icon": "💡",
-    "price": 0,
-    "buyLink": "https://github.com/pis10/TraceSurface",
-    "github": "pis10/TraceSurface",
-    "github_stars": 500,
-    "name": {
-      "en": "pis10/TraceSurface",
-      "zh-CN": "pis10/TraceSurface (GitHub ⭐500)",
-      "zh-TW": "pis10/TraceSurface (GitHub ⭐500)"
-    },
-    "desc": {
-      "en": "发现藏在前端代码里的 API，验证未授权访问风险 · 动态浏览器追踪 × JavaScript 静态分析",
-      "zh-CN": "发现藏在前端代码里的 API，验证未授权访问风险 · 动态浏览器追踪 × JavaScript 静态分析 | GitHub 500+ Stars 开源项目",
-      "zh-TW": "发现藏在前端代码里的 API，验证未授权访问风险 · 动态浏览器追踪 × JavaScript 静态分析 | GitHub 500+ Stars 開源項目"
-    },
-    "category": "github-tools",
-    "source": "auto"
-  },
-  {
-    "id": "gh-lyallcooper-justif",
-    "type": "digital",
-    "image": "https://www.slowbuild.top/images/default-tool.png",
-    "icon": "⚙️",
-    "price": 0,
-    "buyLink": "https://github.com/lyallcooper/justif",
-    "github": "lyallcooper/justif",
-    "github_stars": 500,
-    "name": {
-      "en": "lyallcooper/justif",
-      "zh-CN": "lyallcooper/justif (GitHub ⭐500)",
-      "zh-TW": "lyallcooper/justif (GitHub ⭐500)"
-    },
-    "desc": {
-      "en": "Text justification for perfectionists",
-      "zh-CN": "Text justification for perfectionists | GitHub 500+ Stars 开源项目",
-      "zh-TW": "Text justification for perfectionists | GitHub 500+ Stars 開源項目"
     },
     "category": "github-tools",
     "source": "auto"

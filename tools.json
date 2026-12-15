@@ -4,7 +4,7 @@
     "description": "Master programming by recreating your favorite technologies from scratch.",
     "url": "https://github.com/codecrafters-io/build-your-own-x",
     "homepage": "https://codecrafters.io",
-    "stars": 569217,
+    "stars": 569361,
     "language": "Markdown",
     "topics": [
       "awesome-list",
@@ -14,14 +14,14 @@
       "tutorial-exercises"
     ],
     "source": "hot",
-    "updated": "2026-12-14T22:58:36Z"
+    "updated": "2026-12-15T22:58:29Z"
   },
   {
     "name": "sindresorhus/awesome",
     "description": "😎 Awesome lists about all kinds of interesting topics [NOTE: Pull requests are temporarily disabled until I have a chanc",
     "url": "https://github.com/sindresorhus/awesome",
     "homepage": "",
-    "stars": 552753,
+    "stars": 553273,
     "language": "",
     "topics": [
       "awesome",
@@ -31,14 +31,14 @@
       "unicorns"
     ],
     "source": "hot",
-    "updated": "2026-12-14T22:58:27Z"
+    "updated": "2026-12-15T22:59:03Z"
   },
   {
     "name": "public-apis/public-apis",
     "description": "A collective list of free APIs",
     "url": "https://github.com/public-apis/public-apis",
     "homepage": "https://APILayer.com/?utm_source=Github&utm_medium=Referral&utm_campaign=Public-apis-repo",
-    "stars": 504843,
+    "stars": 505009,
     "language": "Python",
     "topics": [
       "api",
@@ -48,14 +48,14 @@
       "free"
     ],
     "source": "hot",
-    "updated": "2026-12-14T22:37:34Z"
+    "updated": "2026-12-15T22:51:22Z"
   },
   {
     "name": "morluto/rea",
     "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:      ",
     "url": "https://github.com/morluto/rea",
     "homepage": "https://rea.tools",
-    "stars": 499494,
+    "stars": 500521,
     "language": "TypeScript",
     "topics": [
       "agent-skills",
@@ -65,14 +65,14 @@
       "cli"
     ],
     "source": "hot",
-    "updated": "2026-12-14T22:59:29Z"
+    "updated": "2026-12-15T22:56:52Z"
   },
   {
     "name": "freeCodeCamp/freeCodeCamp",
     "description": "freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free.",
     "url": "https://github.com/freeCodeCamp/freeCodeCamp",
     "homepage": "https://contribute.freecodecamp.org",
-    "stars": 460272,
+    "stars": 460277,
     "language": "TypeScript",
     "topics": [
       "careers",
@@ -82,14 +82,14 @@
       "d3"
     ],
     "source": "hot",
-    "updated": "2026-12-14T22:57:36Z"
+    "updated": "2026-12-15T22:09:11Z"
   },
   {
     "name": "sharkdp/bat",
     "description": "A cat(1) clone with wings.",
     "url": "https://github.com/sharkdp/bat",
     "homepage": "",
-    "stars": 61790,
+    "stars": 61802,
     "language": "Rust",
     "topics": [
       "cli",
@@ -99,14 +99,14 @@
       "rust"
     ],
     "source": "tool",
-    "updated": "2026-12-14T22:58:26Z"
+    "updated": "2026-12-15T22:55:25Z"
   },
   {
     "name": "sharkdp/fd",
     "description": "A simple, fast and user-friendly alternative to 'find'",
     "url": "https://github.com/sharkdp/fd",
     "homepage": "",
-    "stars": 45378,
+    "stars": 45390,
     "language": "Rust",
     "topics": [
       "cli",
@@ -116,14 +116,14 @@
       "regex"
     ],
     "source": "tool",
-    "updated": "2026-12-14T22:58:09Z"
+    "updated": "2026-12-15T22:30:45Z"
   },
   {
     "name": "AykutSarac/jsoncrack.com",
     "description": "✨ Innovative and open-source visualization application that transforms various data formats, such as JSON, YAML, XML and",
     "url": "https://github.com/AykutSarac/jsoncrack.com",
     "homepage": "https://jsoncrack.com/",
-    "stars": 44725,
+    "stars": 44734,
     "language": "TypeScript",
     "topics": [
       "csv",
@@ -133,14 +133,14 @@
       "nextjs"
     ],
     "source": "tool",
-    "updated": "2026-12-14T20:09:03Z"
+    "updated": "2026-12-15T22:04:53Z"
   },
   {
     "name": "GyulyVGC/sniffnet",
     "description": "Comfortably monitor your network traffic 🕵️‍♂️",
     "url": "https://github.com/GyulyVGC/sniffnet",
     "homepage": "https://sniffnet.app",
-    "stars": 43863,
+    "stars": 43891,
     "language": "Rust",
     "topics": [
       "app",
@@ -150,14 +150,14 @@
       "iced"
     ],
     "source": "tool",
-    "updated": "2026-12-14T22:19:14Z"
+    "updated": "2026-12-15T22:43:29Z"
   },
   {
     "name": "CorentinTh/it-tools",
     "description": "Collection of handy online tools for developers, with great UX. ",
     "url": "https://github.com/CorentinTh/it-tools",
     "homepage": "https://it-tools.tech",
-    "stars": 41495,
+    "stars": 41500,
     "language": "Vue",
     "topics": [
       "converter",
@@ -167,85 +167,85 @@
       "javascript"
     ],
     "source": "tool",
-    "updated": "2026-12-14T19:58:49Z"
+    "updated": "2026-12-15T09:31:59Z"
   },
   {
-    "name": "cloudflare/oxlint-config",
-    "description": "Shared Oxlint rules for Cloudflare JavaScript and TypeScript projects",
-    "url": "https://github.com/cloudflare/oxlint-config",
+    "name": "Liuxiangjian-ai/official-document-skill",
+    "description": "一个面向公文写作的skill，基于数百篇《人民日报》等报刊文章总结而来。根据文种、场景和材料，生成结构规范、表达稳妥、内容具体、去 AI 味的公文。",
+    "url": "https://github.com/Liuxiangjian-ai/official-document-skill",
     "homepage": "",
     "stars": 500,
-    "language": "JavaScript",
+    "language": "",
     "topics": [],
     "source": "new",
-    "updated": "2026-12-14T17:57:35Z"
+    "updated": "2026-12-15T22:30:02Z"
   },
   {
-    "name": "pis10/TraceSurface",
-    "description": "发现藏在前端代码里的 API，验证未授权访问风险 · 动态浏览器追踪 × JavaScript 静态分析",
-    "url": "https://github.com/pis10/TraceSurface",
-    "homepage": "",
-    "stars": 500,
-    "language": "Python",
-    "topics": [
-      "api-discovery",
-      "api-security",
-      "bug-bounty",
-      "penetration-testing",
-      "playwright"
-    ],
-    "source": "new",
-    "updated": "2026-11-29T16:50:29Z"
-  },
-  {
-    "name": "JuneYaooo/teacher-to-skills",
-    "description": "Distill your teacher into a source-backed Skill that teaches you until you can work on your own.",
-    "url": "https://github.com/JuneYaooo/teacher-to-skills",
-    "homepage": "",
+    "name": "rollingSirius/equity-research-skill",
+    "description": "Possibly the deepest AI equity-research skill: nine-chapter single-stock deep dives and earnings deep-dives, with script",
+    "url": "https://github.com/rollingSirius/equity-research-skill",
+    "homepage": "https://x.com/rollingSirius",
     "stars": 500,
     "language": "Python",
     "topics": [
       "agent-skills",
-      "ai-tutor",
-      "claude-code-skills",
-      "course-distillation",
-      "education-ai"
+      "ai",
+      "dcf",
+      "equity-research",
+      "investing"
     ],
     "source": "new",
-    "updated": "2026-12-13T07:38:26Z"
+    "updated": "2026-12-15T12:40:49Z"
   },
   {
-    "name": "cristipufu/strata-files",
-    "description": "Strata Files: a fast, native, keyboard-first file manager and Finder alternative for macOS. Instant search, live folder ",
-    "url": "https://github.com/cristipufu/strata-files",
-    "homepage": "https://stratafiles.app/",
+    "name": "gnacho/netpulse",
+    "description": "PWA dashboard for monitoring OpenWrt/GL.iNet home networks: fleet status, per-router health, devices, WireGuard peers, A",
+    "url": "https://github.com/gnacho/netpulse",
+    "homepage": "https://netpulse.cloudless.club/",
     "stars": 500,
-    "language": "Swift",
+    "language": "Go",
     "topics": [
-      "appkit",
-      "apple-intelligence",
-      "command-palette",
-      "developer-tools",
-      "disk-space-analyzer"
+      "adguard-home",
+      "dashboard",
+      "glinet",
+      "go",
+      "golang"
     ],
     "source": "new",
-    "updated": "2026-12-14T18:44:35Z"
+    "updated": "2026-12-15T11:42:26Z"
   },
   {
-    "name": "Tencent/AngelSpec",
-    "description": "A unified, torch-native training framework for MTP and block-parallel speculative decoding.",
-    "url": "https://github.com/Tencent/AngelSpec",
-    "homepage": "https://angelspec.readthedocs.io",
+    "name": "Claycui828/ASu-resume-skills",
+    "description": "阿酥式高密度技术履历生成与证据优先简历审计",
+    "url": "https://github.com/Claycui828/ASu-resume-skills",
+    "homepage": "",
     "stars": 500,
     "language": "Python",
     "topics": [
-      "d-cut",
-      "dflash",
-      "dfly",
-      "inference-acceleration",
-      "speculative-decoding"
+      "ai-agent",
+      "chinese",
+      "codex",
+      "resume",
+      "resume-audit"
     ],
     "source": "new",
-    "updated": "2026-12-12T03:08:47Z"
+    "updated": "2026-12-15T06:04:12Z"
+  },
+  {
+    "name": "savvyagents/larasend",
+    "description": "Self-hosted transactional email platform — send through your own AWS SES account, keep the dashboard, API keys, delivery",
+    "url": "https://github.com/savvyagents/larasend",
+    "homepage": "https://larasend.com",
+    "stars": 500,
+    "language": "PHP",
+    "topics": [
+      "amazon-ses",
+      "docker",
+      "email",
+      "inertiajs",
+      "laravel"
+    ],
+    "source": "new",
+    "updated": "2026-12-13T02:30:20Z"
   }
 ]
