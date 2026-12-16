@@ -287,6 +287,16 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://www.slowbuild.top/blog/tool-china-textbook-new.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.slowbuild.top/blog/en/tool-china-textbook-new.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://www.slowbuild.top/blog/tool-deepsec.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
@@ -473,6 +483,16 @@
   </url>
   <url>
     <loc>https://www.slowbuild.top/blog/en/tool-marketingdashboard.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.slowbuild.top/blog/tool-mddog.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.slowbuild.top/blog/en/tool-mddog.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>

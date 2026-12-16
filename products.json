@@ -5440,6 +5440,72 @@
     "category": "bundle"
   },
   {
+    "id": "gh-freecodecamp-freecodecamp",
+    "type": "digital",
+    "image": "https://www.slowbuild.top/images/default-tool.png",
+    "icon": "⚡",
+    "price": 0,
+    "buyLink": "https://github.com/freeCodeCamp/freeCodeCamp",
+    "github": "freeCodeCamp/freeCodeCamp",
+    "github_stars": 460335,
+    "name": {
+      "en": "freeCodeCamp/freeCodeCamp",
+      "zh-CN": "freeCodeCamp/freeCodeCamp (GitHub ⭐460335)",
+      "zh-TW": "freeCodeCamp/freeCodeCamp (GitHub ⭐460335)"
+    },
+    "desc": {
+      "en": "freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free.",
+      "zh-CN": "freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free. | GitHub 460335+ Stars 开源项目",
+      "zh-TW": "freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free. | GitHub 460335+ Stars 開源項目"
+    },
+    "category": "github-tools",
+    "source": "auto"
+  },
+  {
+    "id": "gh-qu8n-mddog",
+    "type": "digital",
+    "image": "https://www.slowbuild.top/images/default-tool.png",
+    "icon": "🎯",
+    "price": 0,
+    "buyLink": "https://github.com/qu8n/mddog",
+    "github": "qu8n/mddog",
+    "github_stars": 500,
+    "name": {
+      "en": "qu8n/mddog",
+      "zh-CN": "qu8n/mddog (GitHub ⭐500)",
+      "zh-TW": "qu8n/mddog (GitHub ⭐500)"
+    },
+    "desc": {
+      "en": "Read Markdown in your terminal like it's on GitHub or Obsidian, with big headings, diagrams, and math",
+      "zh-CN": "Read Markdown in your terminal like it's on GitHub or Obsidian, with big headings, diagrams, and math | GitHub 500+ Stars 开源项目",
+      "zh-TW": "Read Markdown in your terminal like it's on GitHub or Obsidian, with big headings, diagrams, and math | GitHub 500+ Stars 開源項目"
+    },
+    "category": "github-tools",
+    "source": "auto"
+  },
+  {
+    "id": "gh-nbrangerf-china-textbook-new",
+    "type": "digital",
+    "image": "https://www.slowbuild.top/images/default-tool.png",
+    "icon": "🎯",
+    "price": 0,
+    "buyLink": "https://github.com/NBrangerF/China-Textbook-New",
+    "github": "NBrangerF/China-Textbook-New",
+    "github_stars": 500,
+    "name": {
+      "en": "NBrangerF/China-Textbook-New",
+      "zh-CN": "NBrangerF/China-Textbook-New (GitHub ⭐500)",
+      "zh-TW": "NBrangerF/China-Textbook-New (GitHub ⭐500)"
+    },
+    "desc": {
+      "en": "一至九年级教材 PDF，按年级、学科和版本找书。新版取自国家中小学智慧教育平台，标明修订版和现行版。备课查课标，见 kebiao.org · Grades 1–9 textbook PDFs",
+      "zh-CN": "一至九年级教材 PDF，按年级、学科和版本找书。新版取自国家中小学智慧教育平台，标明修订版和现行版。备课查课标，见 kebiao.org · Grades 1–9 textbook PDFs | GitHub 500+ Stars 开源项目",
+      "zh-TW": "一至九年级教材 PDF，按年级、学科和版本找书。新版取自国家中小学智慧教育平台，标明修订版和现行版。备课查课标，见 kebiao.org · Grades 1–9 textbook PDFs | GitHub 500+ Stars 開源項目"
+    },
+    "category": "github-tools",
+    "source": "auto"
+  },
+  {
     "id": "gh-sharkdp-fd",
     "type": "digital",
     "image": "https://www.slowbuild.top/images/default-tool.png",
@@ -5699,72 +5765,6 @@
       "en": "A collective list of free APIs",
       "zh-CN": "A collective list of free APIs | GitHub 504843+ Stars 开源项目",
       "zh-TW": "A collective list of free APIs | GitHub 504843+ Stars 開源項目"
-    },
-    "category": "github-tools",
-    "source": "auto"
-  },
-  {
-    "id": "gh-morluto-rea",
-    "type": "digital",
-    "image": "https://www.slowbuild.top/images/default-tool.png",
-    "icon": "🔮",
-    "price": 0,
-    "buyLink": "https://github.com/morluto/rea",
-    "github": "morluto/rea",
-    "github_stars": 499494,
-    "name": {
-      "en": "morluto/rea",
-      "zh-CN": "morluto/rea (GitHub ⭐499494)",
-      "zh-TW": "morluto/rea (GitHub ⭐499494)"
-    },
-    "desc": {
-      "en": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg",
-      "zh-CN": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg | GitHub 499494+ Stars 开源项目",
-      "zh-TW": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg | GitHub 499494+ Stars 開源項目"
-    },
-    "category": "github-tools",
-    "source": "auto"
-  },
-  {
-    "id": "gh-cloudflare-oxlint-config",
-    "type": "digital",
-    "image": "https://www.slowbuild.top/images/default-tool.png",
-    "icon": "🖥️",
-    "price": 0,
-    "buyLink": "https://github.com/cloudflare/oxlint-config",
-    "github": "cloudflare/oxlint-config",
-    "github_stars": 500,
-    "name": {
-      "en": "cloudflare/oxlint-config",
-      "zh-CN": "cloudflare/oxlint-config (GitHub ⭐500)",
-      "zh-TW": "cloudflare/oxlint-config (GitHub ⭐500)"
-    },
-    "desc": {
-      "en": "Shared Oxlint rules for Cloudflare JavaScript and TypeScript projects",
-      "zh-CN": "Shared Oxlint rules for Cloudflare JavaScript and TypeScript projects | GitHub 500+ Stars 开源项目",
-      "zh-TW": "Shared Oxlint rules for Cloudflare JavaScript and TypeScript projects | GitHub 500+ Stars 開源項目"
-    },
-    "category": "github-tools",
-    "source": "auto"
-  },
-  {
-    "id": "gh-cristipufu-strata-files",
-    "type": "digital",
-    "image": "https://www.slowbuild.top/images/default-tool.png",
-    "icon": "⚙️",
-    "price": 0,
-    "buyLink": "https://github.com/cristipufu/strata-files",
-    "github": "cristipufu/strata-files",
-    "github_stars": 500,
-    "name": {
-      "en": "cristipufu/strata-files",
-      "zh-CN": "cristipufu/strata-files (GitHub ⭐500)",
-      "zh-TW": "cristipufu/strata-files (GitHub ⭐500)"
-    },
-    "desc": {
-      "en": "Strata Files: a fast, native, keyboard-first file manager and Finder alternative for macOS. Instant search, live folder sizes, disk usage map, dual pa",
-      "zh-CN": "Strata Files: a fast, native, keyboard-first file manager and Finder alternative for macOS. Instant search, live folder sizes, disk usage map, dual pa | GitHub 500+ Stars 开源项目",
-      "zh-TW": "Strata Files: a fast, native, keyboard-first file manager and Finder alternative for macOS. Instant search, live folder sizes, disk usage map, dual pa | GitHub 500+ Stars 開源項目"
     },
     "category": "github-tools",
     "source": "auto"

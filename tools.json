@@ -4,7 +4,7 @@
     "description": "Master programming by recreating your favorite technologies from scratch.",
     "url": "https://github.com/codecrafters-io/build-your-own-x",
     "homepage": "https://codecrafters.io",
-    "stars": 569361,
+    "stars": 569578,
     "language": "Markdown",
     "topics": [
       "awesome-list",
@@ -14,14 +14,14 @@
       "tutorial-exercises"
     ],
     "source": "hot",
-    "updated": "2026-12-15T22:58:29Z"
+    "updated": "2026-12-16T22:59:30Z"
   },
   {
     "name": "sindresorhus/awesome",
     "description": "😎 Awesome lists about all kinds of interesting topics [NOTE: Pull requests are temporarily disabled until I have a chanc",
     "url": "https://github.com/sindresorhus/awesome",
     "homepage": "",
-    "stars": 553273,
+    "stars": 553761,
     "language": "",
     "topics": [
       "awesome",
@@ -31,14 +31,14 @@
       "unicorns"
     ],
     "source": "hot",
-    "updated": "2026-12-15T22:59:03Z"
+    "updated": "2026-12-16T22:59:06Z"
   },
   {
     "name": "public-apis/public-apis",
     "description": "A collective list of free APIs",
     "url": "https://github.com/public-apis/public-apis",
     "homepage": "https://APILayer.com/?utm_source=Github&utm_medium=Referral&utm_campaign=Public-apis-repo",
-    "stars": 505009,
+    "stars": 505166,
     "language": "Python",
     "topics": [
       "api",
@@ -48,14 +48,14 @@
       "free"
     ],
     "source": "hot",
-    "updated": "2026-12-15T22:51:22Z"
+    "updated": "2026-12-16T22:58:43Z"
   },
   {
     "name": "morluto/rea",
     "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:      ",
     "url": "https://github.com/morluto/rea",
     "homepage": "https://rea.tools",
-    "stars": 500521,
+    "stars": 501759,
     "language": "TypeScript",
     "topics": [
       "agent-skills",
@@ -65,14 +65,14 @@
       "cli"
     ],
     "source": "hot",
-    "updated": "2026-12-15T22:56:52Z"
+    "updated": "2026-12-16T22:59:36Z"
   },
   {
     "name": "freeCodeCamp/freeCodeCamp",
     "description": "freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free.",
     "url": "https://github.com/freeCodeCamp/freeCodeCamp",
     "homepage": "https://contribute.freecodecamp.org",
-    "stars": 460277,
+    "stars": 460335,
     "language": "TypeScript",
     "topics": [
       "careers",
@@ -82,103 +82,24 @@
       "d3"
     ],
     "source": "hot",
-    "updated": "2026-12-15T22:09:11Z"
+    "updated": "2026-12-16T22:59:36Z"
   },
   {
-    "name": "sharkdp/bat",
-    "description": "A cat(1) clone with wings.",
-    "url": "https://github.com/sharkdp/bat",
-    "homepage": "",
-    "stars": 61802,
-    "language": "Rust",
-    "topics": [
-      "cli",
-      "command-line",
-      "git",
-      "hacktoberfest",
-      "rust"
-    ],
-    "source": "tool",
-    "updated": "2026-12-15T22:55:25Z"
-  },
-  {
-    "name": "sharkdp/fd",
-    "description": "A simple, fast and user-friendly alternative to 'find'",
-    "url": "https://github.com/sharkdp/fd",
-    "homepage": "",
-    "stars": 45390,
-    "language": "Rust",
-    "topics": [
-      "cli",
-      "command-line",
-      "filesystem",
-      "hacktoberfest",
-      "regex"
-    ],
-    "source": "tool",
-    "updated": "2026-12-15T22:30:45Z"
-  },
-  {
-    "name": "AykutSarac/jsoncrack.com",
-    "description": "✨ Innovative and open-source visualization application that transforms various data formats, such as JSON, YAML, XML and",
-    "url": "https://github.com/AykutSarac/jsoncrack.com",
-    "homepage": "https://jsoncrack.com/",
-    "stars": 44734,
-    "language": "TypeScript",
-    "topics": [
-      "csv",
-      "diagrams",
-      "graph",
-      "json",
-      "nextjs"
-    ],
-    "source": "tool",
-    "updated": "2026-12-15T22:04:53Z"
-  },
-  {
-    "name": "GyulyVGC/sniffnet",
-    "description": "Comfortably monitor your network traffic 🕵️‍♂️",
-    "url": "https://github.com/GyulyVGC/sniffnet",
-    "homepage": "https://sniffnet.app",
-    "stars": 43891,
-    "language": "Rust",
-    "topics": [
-      "app",
-      "application",
-      "cybersecurity",
-      "gui",
-      "iced"
-    ],
-    "source": "tool",
-    "updated": "2026-12-15T22:43:29Z"
-  },
-  {
-    "name": "CorentinTh/it-tools",
-    "description": "Collection of handy online tools for developers, with great UX. ",
-    "url": "https://github.com/CorentinTh/it-tools",
-    "homepage": "https://it-tools.tech",
-    "stars": 41500,
-    "language": "Vue",
-    "topics": [
-      "converter",
-      "developer-productivity",
-      "developer-tools",
-      "frontend",
-      "javascript"
-    ],
-    "source": "tool",
-    "updated": "2026-12-15T09:31:59Z"
-  },
-  {
-    "name": "Liuxiangjian-ai/official-document-skill",
-    "description": "一个面向公文写作的skill，基于数百篇《人民日报》等报刊文章总结而来。根据文种、场景和材料，生成结构规范、表达稳妥、内容具体、去 AI 味的公文。",
-    "url": "https://github.com/Liuxiangjian-ai/official-document-skill",
-    "homepage": "",
+    "name": "qu8n/mddog",
+    "description": "Read Markdown in your terminal like it's on GitHub or Obsidian, with big headings, diagrams, and math",
+    "url": "https://github.com/qu8n/mddog",
+    "homepage": "https://mddog.dev",
     "stars": 500,
-    "language": "",
-    "topics": [],
+    "language": "Rust",
+    "topics": [
+      "cli",
+      "herdr-app",
+      "herdr-core",
+      "markdown",
+      "markdown-viewer"
+    ],
     "source": "new",
-    "updated": "2026-12-15T22:30:02Z"
+    "updated": "2026-12-16T21:59:16Z"
   },
   {
     "name": "rollingSirius/equity-research-skill",
@@ -212,24 +133,7 @@
       "golang"
     ],
     "source": "new",
-    "updated": "2026-12-15T11:42:26Z"
-  },
-  {
-    "name": "Claycui828/ASu-resume-skills",
-    "description": "阿酥式高密度技术履历生成与证据优先简历审计",
-    "url": "https://github.com/Claycui828/ASu-resume-skills",
-    "homepage": "",
-    "stars": 500,
-    "language": "Python",
-    "topics": [
-      "ai-agent",
-      "chinese",
-      "codex",
-      "resume",
-      "resume-audit"
-    ],
-    "source": "new",
-    "updated": "2026-12-15T06:04:12Z"
+    "updated": "2026-12-16T20:46:12Z"
   },
   {
     "name": "savvyagents/larasend",
@@ -247,5 +151,22 @@
     ],
     "source": "new",
     "updated": "2026-12-13T02:30:20Z"
+  },
+  {
+    "name": "NBrangerF/China-Textbook-New",
+    "description": "一至九年级教材 PDF，按年级、学科和版本找书。新版取自国家中小学智慧教育平台，标明修订版和现行版。备课查课标，见 kebiao.org · Grades 1–9 textbook PDFs",
+    "url": "https://github.com/NBrangerF/China-Textbook-New",
+    "homepage": "https://www.kebiao.org",
+    "stars": 500,
+    "language": "Python",
+    "topics": [
+      "china",
+      "chinese-textbooks",
+      "curriculum",
+      "education",
+      "k12"
+    ],
+    "source": "new",
+    "updated": "2026-12-16T17:11:22Z"
   }
 ]
