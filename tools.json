@@ -4,7 +4,7 @@
     "description": "Master programming by recreating your favorite technologies from scratch.",
     "url": "https://github.com/codecrafters-io/build-your-own-x",
     "homepage": "https://codecrafters.io",
-    "stars": 569578,
+    "stars": 569763,
     "language": "Markdown",
     "topics": [
       "awesome-list",
@@ -14,14 +14,14 @@
       "tutorial-exercises"
     ],
     "source": "hot",
-    "updated": "2026-12-16T22:59:30Z"
+    "updated": "2026-12-17T22:44:41Z"
   },
   {
     "name": "sindresorhus/awesome",
     "description": "😎 Awesome lists about all kinds of interesting topics [NOTE: Pull requests are temporarily disabled until I have a chanc",
     "url": "https://github.com/sindresorhus/awesome",
     "homepage": "",
-    "stars": 553761,
+    "stars": 554283,
     "language": "",
     "topics": [
       "awesome",
@@ -31,14 +31,14 @@
       "unicorns"
     ],
     "source": "hot",
-    "updated": "2026-12-16T22:59:06Z"
+    "updated": "2026-12-17T22:59:22Z"
   },
   {
     "name": "public-apis/public-apis",
     "description": "A collective list of free APIs",
     "url": "https://github.com/public-apis/public-apis",
     "homepage": "https://APILayer.com/?utm_source=Github&utm_medium=Referral&utm_campaign=Public-apis-repo",
-    "stars": 505166,
+    "stars": 505306,
     "language": "Python",
     "topics": [
       "api",
@@ -48,14 +48,14 @@
       "free"
     ],
     "source": "hot",
-    "updated": "2026-12-16T22:58:43Z"
+    "updated": "2026-12-17T22:52:14Z"
   },
   {
     "name": "morluto/rea",
     "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:      ",
     "url": "https://github.com/morluto/rea",
     "homepage": "https://rea.tools",
-    "stars": 501759,
+    "stars": 502881,
     "language": "TypeScript",
     "topics": [
       "agent-skills",
@@ -65,14 +65,14 @@
       "cli"
     ],
     "source": "hot",
-    "updated": "2026-12-16T22:59:36Z"
+    "updated": "2026-12-17T23:00:01Z"
   },
   {
     "name": "freeCodeCamp/freeCodeCamp",
     "description": "freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free.",
     "url": "https://github.com/freeCodeCamp/freeCodeCamp",
     "homepage": "https://contribute.freecodecamp.org",
-    "stars": 460335,
+    "stars": 460341,
     "language": "TypeScript",
     "topics": [
       "careers",
@@ -82,24 +82,148 @@
       "d3"
     ],
     "source": "hot",
-    "updated": "2026-12-16T22:59:36Z"
+    "updated": "2026-12-17T22:45:43Z"
   },
   {
-    "name": "qu8n/mddog",
-    "description": "Read Markdown in your terminal like it's on GitHub or Obsidian, with big headings, diagrams, and math",
-    "url": "https://github.com/qu8n/mddog",
-    "homepage": "https://mddog.dev",
-    "stars": 500,
+    "name": "sharkdp/bat",
+    "description": "A cat(1) clone with wings.",
+    "url": "https://github.com/sharkdp/bat",
+    "homepage": "",
+    "stars": 61829,
     "language": "Rust",
     "topics": [
       "cli",
-      "herdr-app",
-      "herdr-core",
-      "markdown",
-      "markdown-viewer"
+      "command-line",
+      "git",
+      "hacktoberfest",
+      "rust"
+    ],
+    "source": "tool",
+    "updated": "2026-12-17T22:14:45Z"
+  },
+  {
+    "name": "sharkdp/fd",
+    "description": "A simple, fast and user-friendly alternative to 'find'",
+    "url": "https://github.com/sharkdp/fd",
+    "homepage": "",
+    "stars": 45416,
+    "language": "Rust",
+    "topics": [
+      "cli",
+      "command-line",
+      "filesystem",
+      "hacktoberfest",
+      "regex"
+    ],
+    "source": "tool",
+    "updated": "2026-12-17T21:39:19Z"
+  },
+  {
+    "name": "AykutSarac/jsoncrack.com",
+    "description": "✨ Innovative and open-source visualization application that transforms various data formats, such as JSON, YAML, XML and",
+    "url": "https://github.com/AykutSarac/jsoncrack.com",
+    "homepage": "https://jsoncrack.com/",
+    "stars": 44731,
+    "language": "TypeScript",
+    "topics": [
+      "csv",
+      "diagrams",
+      "graph",
+      "json",
+      "nextjs"
+    ],
+    "source": "tool",
+    "updated": "2026-12-17T19:57:08Z"
+  },
+  {
+    "name": "GyulyVGC/sniffnet",
+    "description": "Comfortably monitor your network traffic 🕵️‍♂️",
+    "url": "https://github.com/GyulyVGC/sniffnet",
+    "homepage": "https://sniffnet.app",
+    "stars": 43966,
+    "language": "Rust",
+    "topics": [
+      "app",
+      "application",
+      "cybersecurity",
+      "gui",
+      "iced"
+    ],
+    "source": "tool",
+    "updated": "2026-12-17T22:43:32Z"
+  },
+  {
+    "name": "CorentinTh/it-tools",
+    "description": "Collection of handy online tools for developers, with great UX. ",
+    "url": "https://github.com/CorentinTh/it-tools",
+    "homepage": "https://it-tools.tech",
+    "stars": 41520,
+    "language": "Vue",
+    "topics": [
+      "converter",
+      "developer-productivity",
+      "developer-tools",
+      "frontend",
+      "javascript"
+    ],
+    "source": "tool",
+    "updated": "2026-12-17T21:54:59Z"
+  },
+  {
+    "name": "databrickslabs/lakemeter-oss",
+    "description": "Open-source Databricks cost estimator for workload sizing, DBU pricing, cloud costs, and exportable estimates.",
+    "url": "https://github.com/databrickslabs/lakemeter-oss",
+    "homepage": "https://databrickslabs.github.io/lakemeter-oss/",
+    "stars": 500,
+    "language": "Python",
+    "topics": [
+      "cloud-cost",
+      "cost-estimation",
+      "cost-optimization",
+      "databricks",
+      "databricks-apps"
     ],
     "source": "new",
-    "updated": "2026-12-16T21:59:16Z"
+    "updated": "2026-12-17T21:24:58Z"
+  },
+  {
+    "name": "ompweb-dev/ompweb",
+    "description": "Web UI for the OMP coding agent",
+    "url": "https://github.com/ompweb-dev/ompweb",
+    "homepage": "",
+    "stars": 500,
+    "language": "TypeScript",
+    "topics": [],
+    "source": "new",
+    "updated": "2026-12-17T16:50:46Z"
+  },
+  {
+    "name": "fzlzjerry/wechat-antirecall",
+    "description": "antirecall for macos wechat 4 or later",
+    "url": "https://github.com/fzlzjerry/wechat-antirecall",
+    "homepage": "",
+    "stars": 500,
+    "language": "Swift",
+    "topics": [],
+    "source": "new",
+    "updated": "2026-12-17T06:48:22Z"
+  },
+  {
+    "name": "HKUSTDial/DataMagic",
+    "description": "AI-powered data-to-video generation. Upload a table, get a narrated animated data story.",
+    "url": "https://github.com/HKUSTDial/DataMagic",
+    "homepage": "https://datamagic.chat/",
+    "stars": 500,
+    "language": "TypeScript",
+    "topics": [
+      "ai",
+      "data-storytelling",
+      "data-visualization",
+      "llm",
+      "python"
+    ],
+    "source": "new",
+    "updated": "2026-12-17T13:29:42Z"
   },
   {
     "name": "rollingSirius/equity-research-skill",
@@ -117,56 +241,5 @@
     ],
     "source": "new",
     "updated": "2026-12-15T12:40:49Z"
-  },
-  {
-    "name": "gnacho/netpulse",
-    "description": "PWA dashboard for monitoring OpenWrt/GL.iNet home networks: fleet status, per-router health, devices, WireGuard peers, A",
-    "url": "https://github.com/gnacho/netpulse",
-    "homepage": "https://netpulse.cloudless.club/",
-    "stars": 500,
-    "language": "Go",
-    "topics": [
-      "adguard-home",
-      "dashboard",
-      "glinet",
-      "go",
-      "golang"
-    ],
-    "source": "new",
-    "updated": "2026-12-16T20:46:12Z"
-  },
-  {
-    "name": "savvyagents/larasend",
-    "description": "Self-hosted transactional email platform — send through your own AWS SES account, keep the dashboard, API keys, delivery",
-    "url": "https://github.com/savvyagents/larasend",
-    "homepage": "https://larasend.com",
-    "stars": 500,
-    "language": "PHP",
-    "topics": [
-      "amazon-ses",
-      "docker",
-      "email",
-      "inertiajs",
-      "laravel"
-    ],
-    "source": "new",
-    "updated": "2026-12-13T02:30:20Z"
-  },
-  {
-    "name": "NBrangerF/China-Textbook-New",
-    "description": "一至九年级教材 PDF，按年级、学科和版本找书。新版取自国家中小学智慧教育平台，标明修订版和现行版。备课查课标，见 kebiao.org · Grades 1–9 textbook PDFs",
-    "url": "https://github.com/NBrangerF/China-Textbook-New",
-    "homepage": "https://www.kebiao.org",
-    "stars": 500,
-    "language": "Python",
-    "topics": [
-      "china",
-      "chinese-textbooks",
-      "curriculum",
-      "education",
-      "k12"
-    ],
-    "source": "new",
-    "updated": "2026-12-16T17:11:22Z"
   }
 ]

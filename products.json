@@ -5440,6 +5440,138 @@
     "category": "bundle"
   },
   {
+    "id": "gh-morluto-rea",
+    "type": "digital",
+    "image": "https://www.slowbuild.top/images/default-tool.png",
+    "icon": "⚙️",
+    "price": 0,
+    "buyLink": "https://github.com/morluto/rea",
+    "github": "morluto/rea",
+    "github_stars": 502881,
+    "name": {
+      "en": "morluto/rea",
+      "zh-CN": "morluto/rea (GitHub ⭐502881)",
+      "zh-TW": "morluto/rea (GitHub ⭐502881)"
+    },
+    "desc": {
+      "en": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg",
+      "zh-CN": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg | GitHub 502881+ Stars 开源项目",
+      "zh-TW": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg | GitHub 502881+ Stars 開源項目"
+    },
+    "category": "github-tools",
+    "source": "auto"
+  },
+  {
+    "id": "gh-sharkdp-bat",
+    "type": "digital",
+    "image": "https://www.slowbuild.top/images/default-tool.png",
+    "icon": "⚡",
+    "price": 0,
+    "buyLink": "https://github.com/sharkdp/bat",
+    "github": "sharkdp/bat",
+    "github_stars": 61829,
+    "name": {
+      "en": "sharkdp/bat",
+      "zh-CN": "sharkdp/bat (GitHub ⭐61829)",
+      "zh-TW": "sharkdp/bat (GitHub ⭐61829)"
+    },
+    "desc": {
+      "en": "A cat(1) clone with wings.",
+      "zh-CN": "A cat(1) clone with wings. | GitHub 61829+ Stars 开源项目",
+      "zh-TW": "A cat(1) clone with wings. | GitHub 61829+ Stars 開源項目"
+    },
+    "category": "github-tools",
+    "source": "auto"
+  },
+  {
+    "id": "gh-databrickslabs-lakemeter-oss",
+    "type": "digital",
+    "image": "https://www.slowbuild.top/images/default-tool.png",
+    "icon": "🔮",
+    "price": 0,
+    "buyLink": "https://github.com/databrickslabs/lakemeter-oss",
+    "github": "databrickslabs/lakemeter-oss",
+    "github_stars": 500,
+    "name": {
+      "en": "databrickslabs/lakemeter-oss",
+      "zh-CN": "databrickslabs/lakemeter-oss (GitHub ⭐500)",
+      "zh-TW": "databrickslabs/lakemeter-oss (GitHub ⭐500)"
+    },
+    "desc": {
+      "en": "Open-source Databricks cost estimator for workload sizing, DBU pricing, cloud costs, and exportable estimates.",
+      "zh-CN": "Open-source Databricks cost estimator for workload sizing, DBU pricing, cloud costs, and exportable estimates. | GitHub 500+ Stars 开源项目",
+      "zh-TW": "Open-source Databricks cost estimator for workload sizing, DBU pricing, cloud costs, and exportable estimates. | GitHub 500+ Stars 開源項目"
+    },
+    "category": "github-tools",
+    "source": "auto"
+  },
+  {
+    "id": "gh-ompweb-dev-ompweb",
+    "type": "digital",
+    "image": "https://www.slowbuild.top/images/default-tool.png",
+    "icon": "🎯",
+    "price": 0,
+    "buyLink": "https://github.com/ompweb-dev/ompweb",
+    "github": "ompweb-dev/ompweb",
+    "github_stars": 500,
+    "name": {
+      "en": "ompweb-dev/ompweb",
+      "zh-CN": "ompweb-dev/ompweb (GitHub ⭐500)",
+      "zh-TW": "ompweb-dev/ompweb (GitHub ⭐500)"
+    },
+    "desc": {
+      "en": "Web UI for the OMP coding agent",
+      "zh-CN": "Web UI for the OMP coding agent | GitHub 500+ Stars 开源项目",
+      "zh-TW": "Web UI for the OMP coding agent | GitHub 500+ Stars 開源項目"
+    },
+    "category": "github-tools",
+    "source": "auto"
+  },
+  {
+    "id": "gh-fzlzjerry-wechat-antirecall",
+    "type": "digital",
+    "image": "https://www.slowbuild.top/images/default-tool.png",
+    "icon": "⚡",
+    "price": 0,
+    "buyLink": "https://github.com/fzlzjerry/wechat-antirecall",
+    "github": "fzlzjerry/wechat-antirecall",
+    "github_stars": 500,
+    "name": {
+      "en": "fzlzjerry/wechat-antirecall",
+      "zh-CN": "fzlzjerry/wechat-antirecall (GitHub ⭐500)",
+      "zh-TW": "fzlzjerry/wechat-antirecall (GitHub ⭐500)"
+    },
+    "desc": {
+      "en": "antirecall for macos wechat 4 or later",
+      "zh-CN": "antirecall for macos wechat 4 or later | GitHub 500+ Stars 开源项目",
+      "zh-TW": "antirecall for macos wechat 4 or later | GitHub 500+ Stars 開源項目"
+    },
+    "category": "github-tools",
+    "source": "auto"
+  },
+  {
+    "id": "gh-hkustdial-datamagic",
+    "type": "digital",
+    "image": "https://www.slowbuild.top/images/default-tool.png",
+    "icon": "🔮",
+    "price": 0,
+    "buyLink": "https://github.com/HKUSTDial/DataMagic",
+    "github": "HKUSTDial/DataMagic",
+    "github_stars": 500,
+    "name": {
+      "en": "HKUSTDial/DataMagic",
+      "zh-CN": "HKUSTDial/DataMagic (GitHub ⭐500)",
+      "zh-TW": "HKUSTDial/DataMagic (GitHub ⭐500)"
+    },
+    "desc": {
+      "en": "AI-powered data-to-video generation. Upload a table, get a narrated animated data story.",
+      "zh-CN": "AI-powered data-to-video generation. Upload a table, get a narrated animated data story. | GitHub 500+ Stars 开源项目",
+      "zh-TW": "AI-powered data-to-video generation. Upload a table, get a narrated animated data story. | GitHub 500+ Stars 開源項目"
+    },
+    "category": "github-tools",
+    "source": "auto"
+  },
+  {
     "id": "gh-freecodecamp-freecodecamp",
     "type": "digital",
     "image": "https://www.slowbuild.top/images/default-tool.png",
@@ -5633,138 +5765,6 @@
       "en": "Possibly the deepest AI equity-research skill: nine-chapter single-stock deep dives and earnings deep-dives, with scripted DCF/EPV/EVA and reproducibl",
       "zh-CN": "Possibly the deepest AI equity-research skill: nine-chapter single-stock deep dives and earnings deep-dives, with scripted DCF/EPV/EVA and reproducibl | GitHub 500+ Stars 开源项目",
       "zh-TW": "Possibly the deepest AI equity-research skill: nine-chapter single-stock deep dives and earnings deep-dives, with scripted DCF/EPV/EVA and reproducibl | GitHub 500+ Stars 開源項目"
-    },
-    "category": "github-tools",
-    "source": "auto"
-  },
-  {
-    "id": "gh-gnacho-netpulse",
-    "type": "digital",
-    "image": "https://www.slowbuild.top/images/default-tool.png",
-    "icon": "🔧",
-    "price": 0,
-    "buyLink": "https://github.com/gnacho/netpulse",
-    "github": "gnacho/netpulse",
-    "github_stars": 500,
-    "name": {
-      "en": "gnacho/netpulse",
-      "zh-CN": "gnacho/netpulse (GitHub ⭐500)",
-      "zh-TW": "gnacho/netpulse (GitHub ⭐500)"
-    },
-    "desc": {
-      "en": "PWA dashboard for monitoring OpenWrt/GL.iNet home networks: fleet status, per-router health, devices, WireGuard peers, AdGuard Home stats and alerts i",
-      "zh-CN": "PWA dashboard for monitoring OpenWrt/GL.iNet home networks: fleet status, per-router health, devices, WireGuard peers, AdGuard Home stats and alerts i | GitHub 500+ Stars 开源项目",
-      "zh-TW": "PWA dashboard for monitoring OpenWrt/GL.iNet home networks: fleet status, per-router health, devices, WireGuard peers, AdGuard Home stats and alerts i | GitHub 500+ Stars 開源項目"
-    },
-    "category": "github-tools",
-    "source": "auto"
-  },
-  {
-    "id": "gh-claycui828-asu-resume-skills",
-    "type": "digital",
-    "image": "https://www.slowbuild.top/images/default-tool.png",
-    "icon": "💡",
-    "price": 0,
-    "buyLink": "https://github.com/Claycui828/ASu-resume-skills",
-    "github": "Claycui828/ASu-resume-skills",
-    "github_stars": 500,
-    "name": {
-      "en": "Claycui828/ASu-resume-skills",
-      "zh-CN": "Claycui828/ASu-resume-skills (GitHub ⭐500)",
-      "zh-TW": "Claycui828/ASu-resume-skills (GitHub ⭐500)"
-    },
-    "desc": {
-      "en": "阿酥式高密度技术履历生成与证据优先简历审计",
-      "zh-CN": "阿酥式高密度技术履历生成与证据优先简历审计 | GitHub 500+ Stars 开源项目",
-      "zh-TW": "阿酥式高密度技术履历生成与证据优先简历审计 | GitHub 500+ Stars 開源項目"
-    },
-    "category": "github-tools",
-    "source": "auto"
-  },
-  {
-    "id": "gh-savvyagents-larasend",
-    "type": "digital",
-    "image": "https://www.slowbuild.top/images/default-tool.png",
-    "icon": "⚙️",
-    "price": 0,
-    "buyLink": "https://github.com/savvyagents/larasend",
-    "github": "savvyagents/larasend",
-    "github_stars": 500,
-    "name": {
-      "en": "savvyagents/larasend",
-      "zh-CN": "savvyagents/larasend (GitHub ⭐500)",
-      "zh-TW": "savvyagents/larasend (GitHub ⭐500)"
-    },
-    "desc": {
-      "en": "Self-hosted transactional email platform — send through your own AWS SES account, keep the dashboard, API keys, delivery logs, and webhooks on your ow",
-      "zh-CN": "Self-hosted transactional email platform — send through your own AWS SES account, keep the dashboard, API keys, delivery logs, and webhooks on your ow | GitHub 500+ Stars 开源项目",
-      "zh-TW": "Self-hosted transactional email platform — send through your own AWS SES account, keep the dashboard, API keys, delivery logs, and webhooks on your ow | GitHub 500+ Stars 開源項目"
-    },
-    "category": "github-tools",
-    "source": "auto"
-  },
-  {
-    "id": "gh-codecrafters-io-build-your-own",
-    "type": "digital",
-    "image": "https://www.slowbuild.top/images/default-tool.png",
-    "icon": "🚀",
-    "price": 0,
-    "buyLink": "https://github.com/codecrafters-io/build-your-own-x",
-    "github": "codecrafters-io/build-your-own-x",
-    "github_stars": 569217,
-    "name": {
-      "en": "codecrafters-io/build-your-own-x",
-      "zh-CN": "codecrafters-io/build-your-own-x (GitHub ⭐569217)",
-      "zh-TW": "codecrafters-io/build-your-own-x (GitHub ⭐569217)"
-    },
-    "desc": {
-      "en": "Master programming by recreating your favorite technologies from scratch.",
-      "zh-CN": "Master programming by recreating your favorite technologies from scratch. | GitHub 569217+ Stars 开源项目",
-      "zh-TW": "Master programming by recreating your favorite technologies from scratch. | GitHub 569217+ Stars 開源項目"
-    },
-    "category": "github-tools",
-    "source": "auto"
-  },
-  {
-    "id": "gh-sindresorhus-awesome",
-    "type": "digital",
-    "image": "https://www.slowbuild.top/images/default-tool.png",
-    "icon": "🔧",
-    "price": 0,
-    "buyLink": "https://github.com/sindresorhus/awesome",
-    "github": "sindresorhus/awesome",
-    "github_stars": 552753,
-    "name": {
-      "en": "sindresorhus/awesome",
-      "zh-CN": "sindresorhus/awesome (GitHub ⭐552753)",
-      "zh-TW": "sindresorhus/awesome (GitHub ⭐552753)"
-    },
-    "desc": {
-      "en": "😎 Awesome lists about all kinds of interesting topics [NOTE: Pull requests are temporarily disabled until I have a chance to catch up with the existin",
-      "zh-CN": "😎 Awesome lists about all kinds of interesting topics [NOTE: Pull requests are temporarily disabled until I have a chance to catch up with the existin | GitHub 552753+ Stars 开源项目",
-      "zh-TW": "😎 Awesome lists about all kinds of interesting topics [NOTE: Pull requests are temporarily disabled until I have a chance to catch up with the existin | GitHub 552753+ Stars 開源項目"
-    },
-    "category": "github-tools",
-    "source": "auto"
-  },
-  {
-    "id": "gh-public-apis-public-apis",
-    "type": "digital",
-    "image": "https://www.slowbuild.top/images/default-tool.png",
-    "icon": "🛠️",
-    "price": 0,
-    "buyLink": "https://github.com/public-apis/public-apis",
-    "github": "public-apis/public-apis",
-    "github_stars": 504843,
-    "name": {
-      "en": "public-apis/public-apis",
-      "zh-CN": "public-apis/public-apis (GitHub ⭐504843)",
-      "zh-TW": "public-apis/public-apis (GitHub ⭐504843)"
-    },
-    "desc": {
-      "en": "A collective list of free APIs",
-      "zh-CN": "A collective list of free APIs | GitHub 504843+ Stars 开源项目",
-      "zh-TW": "A collective list of free APIs | GitHub 504843+ Stars 開源項目"
     },
     "category": "github-tools",
     "source": "auto"
