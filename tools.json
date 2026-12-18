@@ -4,7 +4,7 @@
     "description": "Master programming by recreating your favorite technologies from scratch.",
     "url": "https://github.com/codecrafters-io/build-your-own-x",
     "homepage": "https://codecrafters.io",
-    "stars": 569763,
+    "stars": 569940,
     "language": "Markdown",
     "topics": [
       "awesome-list",
@@ -14,14 +14,14 @@
       "tutorial-exercises"
     ],
     "source": "hot",
-    "updated": "2026-12-17T22:44:41Z"
+    "updated": "2026-12-18T22:58:02Z"
   },
   {
     "name": "sindresorhus/awesome",
     "description": "😎 Awesome lists about all kinds of interesting topics [NOTE: Pull requests are temporarily disabled until I have a chanc",
     "url": "https://github.com/sindresorhus/awesome",
     "homepage": "",
-    "stars": 554283,
+    "stars": 554778,
     "language": "",
     "topics": [
       "awesome",
@@ -31,14 +31,14 @@
       "unicorns"
     ],
     "source": "hot",
-    "updated": "2026-12-17T22:59:22Z"
+    "updated": "2026-12-18T22:59:36Z"
   },
   {
     "name": "public-apis/public-apis",
     "description": "A collective list of free APIs",
     "url": "https://github.com/public-apis/public-apis",
     "homepage": "https://APILayer.com/?utm_source=Github&utm_medium=Referral&utm_campaign=Public-apis-repo",
-    "stars": 505306,
+    "stars": 505437,
     "language": "Python",
     "topics": [
       "api",
@@ -48,14 +48,14 @@
       "free"
     ],
     "source": "hot",
-    "updated": "2026-12-17T22:52:14Z"
+    "updated": "2026-12-18T22:06:19Z"
   },
   {
     "name": "morluto/rea",
     "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:      ",
     "url": "https://github.com/morluto/rea",
     "homepage": "https://rea.tools",
-    "stars": 502881,
+    "stars": 503940,
     "language": "TypeScript",
     "topics": [
       "agent-skills",
@@ -65,14 +65,14 @@
       "cli"
     ],
     "source": "hot",
-    "updated": "2026-12-17T23:00:01Z"
+    "updated": "2026-12-18T22:59:57Z"
   },
   {
     "name": "freeCodeCamp/freeCodeCamp",
     "description": "freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free.",
     "url": "https://github.com/freeCodeCamp/freeCodeCamp",
     "homepage": "https://contribute.freecodecamp.org",
-    "stars": 460341,
+    "stars": 460383,
     "language": "TypeScript",
     "topics": [
       "careers",
@@ -82,14 +82,14 @@
       "d3"
     ],
     "source": "hot",
-    "updated": "2026-12-17T22:45:43Z"
+    "updated": "2026-12-18T22:25:59Z"
   },
   {
     "name": "sharkdp/bat",
     "description": "A cat(1) clone with wings.",
     "url": "https://github.com/sharkdp/bat",
     "homepage": "",
-    "stars": 61829,
+    "stars": 61852,
     "language": "Rust",
     "topics": [
       "cli",
@@ -99,14 +99,14 @@
       "rust"
     ],
     "source": "tool",
-    "updated": "2026-12-17T22:14:45Z"
+    "updated": "2026-12-18T22:22:16Z"
   },
   {
     "name": "sharkdp/fd",
     "description": "A simple, fast and user-friendly alternative to 'find'",
     "url": "https://github.com/sharkdp/fd",
     "homepage": "",
-    "stars": 45416,
+    "stars": 45431,
     "language": "Rust",
     "topics": [
       "cli",
@@ -116,14 +116,14 @@
       "regex"
     ],
     "source": "tool",
-    "updated": "2026-12-17T21:39:19Z"
+    "updated": "2026-12-18T21:47:44Z"
   },
   {
     "name": "AykutSarac/jsoncrack.com",
     "description": "✨ Innovative and open-source visualization application that transforms various data formats, such as JSON, YAML, XML and",
     "url": "https://github.com/AykutSarac/jsoncrack.com",
     "homepage": "https://jsoncrack.com/",
-    "stars": 44731,
+    "stars": 44733,
     "language": "TypeScript",
     "topics": [
       "csv",
@@ -133,14 +133,14 @@
       "nextjs"
     ],
     "source": "tool",
-    "updated": "2026-12-17T19:57:08Z"
+    "updated": "2026-12-18T19:31:19Z"
   },
   {
     "name": "GyulyVGC/sniffnet",
     "description": "Comfortably monitor your network traffic 🕵️‍♂️",
     "url": "https://github.com/GyulyVGC/sniffnet",
     "homepage": "https://sniffnet.app",
-    "stars": 43966,
+    "stars": 44005,
     "language": "Rust",
     "topics": [
       "app",
@@ -150,14 +150,14 @@
       "iced"
     ],
     "source": "tool",
-    "updated": "2026-12-17T22:43:32Z"
+    "updated": "2026-12-18T19:55:37Z"
   },
   {
     "name": "CorentinTh/it-tools",
     "description": "Collection of handy online tools for developers, with great UX. ",
     "url": "https://github.com/CorentinTh/it-tools",
     "homepage": "https://it-tools.tech",
-    "stars": 41520,
+    "stars": 41527,
     "language": "Vue",
     "topics": [
       "converter",
@@ -167,35 +167,18 @@
       "javascript"
     ],
     "source": "tool",
-    "updated": "2026-12-17T21:54:59Z"
+    "updated": "2026-12-18T19:09:07Z"
   },
   {
-    "name": "databrickslabs/lakemeter-oss",
-    "description": "Open-source Databricks cost estimator for workload sizing, DBU pricing, cloud costs, and exportable estimates.",
-    "url": "https://github.com/databrickslabs/lakemeter-oss",
-    "homepage": "https://databrickslabs.github.io/lakemeter-oss/",
-    "stars": 500,
-    "language": "Python",
-    "topics": [
-      "cloud-cost",
-      "cost-estimation",
-      "cost-optimization",
-      "databricks",
-      "databricks-apps"
-    ],
-    "source": "new",
-    "updated": "2026-12-17T21:24:58Z"
-  },
-  {
-    "name": "ompweb-dev/ompweb",
-    "description": "Web UI for the OMP coding agent",
-    "url": "https://github.com/ompweb-dev/ompweb",
+    "name": "KJGX66F/bot-hosting-vless",
+    "description": "",
+    "url": "https://github.com/KJGX66F/bot-hosting-vless",
     "homepage": "",
     "stars": 500,
-    "language": "TypeScript",
+    "language": "JavaScript",
     "topics": [],
     "source": "new",
-    "updated": "2026-12-17T16:50:46Z"
+    "updated": "2026-12-18T05:44:51Z"
   },
   {
     "name": "fzlzjerry/wechat-antirecall",
@@ -209,37 +192,54 @@
     "updated": "2026-12-17T06:48:22Z"
   },
   {
-    "name": "HKUSTDial/DataMagic",
-    "description": "AI-powered data-to-video generation. Upload a table, get a narrated animated data story.",
-    "url": "https://github.com/HKUSTDial/DataMagic",
-    "homepage": "https://datamagic.chat/",
-    "stars": 500,
-    "language": "TypeScript",
-    "topics": [
-      "ai",
-      "data-storytelling",
-      "data-visualization",
-      "llm",
-      "python"
-    ],
-    "source": "new",
-    "updated": "2026-12-17T13:29:42Z"
-  },
-  {
-    "name": "rollingSirius/equity-research-skill",
-    "description": "Possibly the deepest AI equity-research skill: nine-chapter single-stock deep dives and earnings deep-dives, with script",
-    "url": "https://github.com/rollingSirius/equity-research-skill",
-    "homepage": "https://x.com/rollingSirius",
+    "name": "erlansandi76/AI-Futa-Manhwa-Generator",
+    "description": "Uncensored AI futa & manhwa character generator: trans and futa-style adult characters in anime or webtoon style, with c",
+    "url": "https://github.com/erlansandi76/AI-Futa-Manhwa-Generator",
+    "homepage": "https://dchai.in/g/github.com/tn",
     "stars": 500,
     "language": "Python",
     "topics": [
-      "agent-skills",
-      "ai",
-      "dcf",
-      "equity-research",
-      "investing"
+      "9anime",
+      "ai-futa-generator",
+      "ai-futanari-generator",
+      "ai-generated-futa",
+      "ai-generator-tools"
     ],
     "source": "new",
-    "updated": "2026-12-15T12:40:49Z"
+    "updated": "2026-12-18T10:16:09Z"
+  },
+  {
+    "name": "savannahfeder/agentbox",
+    "description": "A desktop GUI for running dozens of Claude Code and Codex agents in parallel, each in its own git worktree. Answer them ",
+    "url": "https://github.com/savannahfeder/agentbox",
+    "homepage": "https://agentbox.ac",
+    "stars": 500,
+    "language": "TypeScript",
+    "topics": [
+      "agent-dashboard",
+      "agent-manager",
+      "agent-orchestration",
+      "ai-agents",
+      "claude"
+    ],
+    "source": "new",
+    "updated": "2026-12-18T13:22:21Z"
+  },
+  {
+    "name": "qianshuixia/shrimpreel",
+    "description": "Open-source template for \"one photo → AI video that follows a viral template\" SaaS sites, one site per trending keyword.",
+    "url": "https://github.com/qianshuixia/shrimpreel",
+    "homepage": "",
+    "stars": 500,
+    "language": "TypeScript",
+    "topics": [
+      "ai-video",
+      "cloudflare-d1",
+      "cloudflare-r2",
+      "cloudflare-workers",
+      "fal-ai"
+    ],
+    "source": "new",
+    "updated": "2026-12-18T09:26:36Z"
   }
 ]
