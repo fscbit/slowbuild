@@ -4,7 +4,7 @@
     "description": "Master programming by recreating your favorite technologies from scratch.",
     "url": "https://github.com/codecrafters-io/build-your-own-x",
     "homepage": "https://codecrafters.io",
-    "stars": 569940,
+    "stars": 570054,
     "language": "Markdown",
     "topics": [
       "awesome-list",
@@ -14,14 +14,14 @@
       "tutorial-exercises"
     ],
     "source": "hot",
-    "updated": "2026-12-18T22:58:02Z"
+    "updated": "2026-12-19T22:58:51Z"
   },
   {
     "name": "sindresorhus/awesome",
     "description": "😎 Awesome lists about all kinds of interesting topics [NOTE: Pull requests are temporarily disabled until I have a chanc",
     "url": "https://github.com/sindresorhus/awesome",
     "homepage": "",
-    "stars": 554778,
+    "stars": 555262,
     "language": "",
     "topics": [
       "awesome",
@@ -31,14 +31,14 @@
       "unicorns"
     ],
     "source": "hot",
-    "updated": "2026-12-18T22:59:36Z"
+    "updated": "2026-12-19T22:58:25Z"
   },
   {
     "name": "public-apis/public-apis",
     "description": "A collective list of free APIs",
     "url": "https://github.com/public-apis/public-apis",
     "homepage": "https://APILayer.com/?utm_source=Github&utm_medium=Referral&utm_campaign=Public-apis-repo",
-    "stars": 505437,
+    "stars": 505523,
     "language": "Python",
     "topics": [
       "api",
@@ -48,14 +48,14 @@
       "free"
     ],
     "source": "hot",
-    "updated": "2026-12-18T22:06:19Z"
+    "updated": "2026-12-19T22:59:00Z"
   },
   {
     "name": "morluto/rea",
     "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:      ",
     "url": "https://github.com/morluto/rea",
     "homepage": "https://rea.tools",
-    "stars": 503940,
+    "stars": 504778,
     "language": "TypeScript",
     "topics": [
       "agent-skills",
@@ -65,14 +65,14 @@
       "cli"
     ],
     "source": "hot",
-    "updated": "2026-12-18T22:59:57Z"
+    "updated": "2026-12-19T22:59:43Z"
   },
   {
     "name": "freeCodeCamp/freeCodeCamp",
     "description": "freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free.",
     "url": "https://github.com/freeCodeCamp/freeCodeCamp",
     "homepage": "https://contribute.freecodecamp.org",
-    "stars": 460383,
+    "stars": 460391,
     "language": "TypeScript",
     "topics": [
       "careers",
@@ -82,14 +82,14 @@
       "d3"
     ],
     "source": "hot",
-    "updated": "2026-12-18T22:25:59Z"
+    "updated": "2026-12-19T22:00:52Z"
   },
   {
     "name": "sharkdp/bat",
     "description": "A cat(1) clone with wings.",
     "url": "https://github.com/sharkdp/bat",
     "homepage": "",
-    "stars": 61852,
+    "stars": 61881,
     "language": "Rust",
     "topics": [
       "cli",
@@ -99,14 +99,14 @@
       "rust"
     ],
     "source": "tool",
-    "updated": "2026-12-18T22:22:16Z"
+    "updated": "2026-12-19T22:35:08Z"
   },
   {
     "name": "sharkdp/fd",
     "description": "A simple, fast and user-friendly alternative to 'find'",
     "url": "https://github.com/sharkdp/fd",
     "homepage": "",
-    "stars": 45431,
+    "stars": 45456,
     "language": "Rust",
     "topics": [
       "cli",
@@ -116,14 +116,14 @@
       "regex"
     ],
     "source": "tool",
-    "updated": "2026-12-18T21:47:44Z"
+    "updated": "2026-12-19T21:51:18Z"
   },
   {
     "name": "AykutSarac/jsoncrack.com",
     "description": "✨ Innovative and open-source visualization application that transforms various data formats, such as JSON, YAML, XML and",
     "url": "https://github.com/AykutSarac/jsoncrack.com",
     "homepage": "https://jsoncrack.com/",
-    "stars": 44733,
+    "stars": 44732,
     "language": "TypeScript",
     "topics": [
       "csv",
@@ -133,14 +133,14 @@
       "nextjs"
     ],
     "source": "tool",
-    "updated": "2026-12-18T19:31:19Z"
+    "updated": "2026-12-19T12:39:35Z"
   },
   {
     "name": "GyulyVGC/sniffnet",
     "description": "Comfortably monitor your network traffic 🕵️‍♂️",
     "url": "https://github.com/GyulyVGC/sniffnet",
     "homepage": "https://sniffnet.app",
-    "stars": 44005,
+    "stars": 44049,
     "language": "Rust",
     "topics": [
       "app",
@@ -150,14 +150,14 @@
       "iced"
     ],
     "source": "tool",
-    "updated": "2026-12-18T19:55:37Z"
+    "updated": "2026-12-19T22:35:12Z"
   },
   {
     "name": "CorentinTh/it-tools",
     "description": "Collection of handy online tools for developers, with great UX. ",
     "url": "https://github.com/CorentinTh/it-tools",
     "homepage": "https://it-tools.tech",
-    "stars": 41527,
+    "stars": 41531,
     "language": "Vue",
     "topics": [
       "converter",
@@ -167,7 +167,7 @@
       "javascript"
     ],
     "source": "tool",
-    "updated": "2026-12-18T19:09:07Z"
+    "updated": "2026-12-19T19:52:14Z"
   },
   {
     "name": "KJGX66F/bot-hosting-vless",
@@ -192,6 +192,23 @@
     "updated": "2026-12-17T06:48:22Z"
   },
   {
+    "name": "orionsheep/wordlink",
+    "description": "AI-powered vocabulary learning — a fine-tuned 1.5B model (SFT+DPO) that runs offline in your browser. Live: wordlink.lif",
+    "url": "https://github.com/orionsheep/wordlink",
+    "homepage": "https://wordlink.lifeplayertribe.com",
+    "stars": 500,
+    "language": "TypeScript",
+    "topics": [
+      "ai-education",
+      "dpo",
+      "english-learning",
+      "fine-tuning",
+      "llm"
+    ],
+    "source": "new",
+    "updated": "2026-12-19T10:35:33Z"
+  },
+  {
     "name": "erlansandi76/AI-Futa-Manhwa-Generator",
     "description": "Uncensored AI futa & manhwa character generator: trans and futa-style adult characters in anime or webtoon style, with c",
     "url": "https://github.com/erlansandi76/AI-Futa-Manhwa-Generator",
@@ -209,37 +226,14 @@
     "updated": "2026-12-18T10:16:09Z"
   },
   {
-    "name": "savannahfeder/agentbox",
-    "description": "A desktop GUI for running dozens of Claude Code and Codex agents in parallel, each in its own git worktree. Answer them ",
-    "url": "https://github.com/savannahfeder/agentbox",
-    "homepage": "https://agentbox.ac",
-    "stars": 500,
-    "language": "TypeScript",
-    "topics": [
-      "agent-dashboard",
-      "agent-manager",
-      "agent-orchestration",
-      "ai-agents",
-      "claude"
-    ],
-    "source": "new",
-    "updated": "2026-12-18T13:22:21Z"
-  },
-  {
-    "name": "qianshuixia/shrimpreel",
-    "description": "Open-source template for \"one photo → AI video that follows a viral template\" SaaS sites, one site per trending keyword.",
-    "url": "https://github.com/qianshuixia/shrimpreel",
+    "name": "deepseek-ai/DeepJIT",
+    "description": "A lightweight library for xPU kernel JIT compilation",
+    "url": "https://github.com/deepseek-ai/DeepJIT",
     "homepage": "",
     "stars": 500,
-    "language": "TypeScript",
-    "topics": [
-      "ai-video",
-      "cloudflare-d1",
-      "cloudflare-r2",
-      "cloudflare-workers",
-      "fal-ai"
-    ],
+    "language": "C++",
+    "topics": [],
     "source": "new",
-    "updated": "2026-12-18T09:26:36Z"
+    "updated": "2026-12-19T11:19:05Z"
   }
 ]

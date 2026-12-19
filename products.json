@@ -5440,6 +5440,138 @@
     "category": "bundle"
   },
   {
+    "id": "gh-sharkdp-fd",
+    "type": "digital",
+    "image": "https://www.slowbuild.top/images/default-tool.png",
+    "icon": "🚀",
+    "price": 0,
+    "buyLink": "https://github.com/sharkdp/fd",
+    "github": "sharkdp/fd",
+    "github_stars": 45456,
+    "name": {
+      "en": "sharkdp/fd",
+      "zh-CN": "sharkdp/fd (GitHub ⭐45456)",
+      "zh-TW": "sharkdp/fd (GitHub ⭐45456)"
+    },
+    "desc": {
+      "en": "A simple, fast and user-friendly alternative to 'find'",
+      "zh-CN": "A simple, fast and user-friendly alternative to 'find' | GitHub 45456+ Stars 开源项目",
+      "zh-TW": "A simple, fast and user-friendly alternative to 'find' | GitHub 45456+ Stars 開源項目"
+    },
+    "category": "github-tools",
+    "source": "auto"
+  },
+  {
+    "id": "gh-aykutsarac-jsoncrackcom",
+    "type": "digital",
+    "image": "https://www.slowbuild.top/images/default-tool.png",
+    "icon": "🛠️",
+    "price": 0,
+    "buyLink": "https://github.com/AykutSarac/jsoncrack.com",
+    "github": "AykutSarac/jsoncrack.com",
+    "github_stars": 44732,
+    "name": {
+      "en": "AykutSarac/jsoncrack.com",
+      "zh-CN": "AykutSarac/jsoncrack.com (GitHub ⭐44732)",
+      "zh-TW": "AykutSarac/jsoncrack.com (GitHub ⭐44732)"
+    },
+    "desc": {
+      "en": "✨ Innovative and open-source visualization application that transforms various data formats, such as JSON, YAML, XML and CSV into interactive graphs.",
+      "zh-CN": "✨ Innovative and open-source visualization application that transforms various data formats, such as JSON, YAML, XML and CSV into interactive graphs. | GitHub 44732+ Stars 开源项目",
+      "zh-TW": "✨ Innovative and open-source visualization application that transforms various data formats, such as JSON, YAML, XML and CSV into interactive graphs. | GitHub 44732+ Stars 開源項目"
+    },
+    "category": "github-tools",
+    "source": "auto"
+  },
+  {
+    "id": "gh-gyulyvgc-sniffnet",
+    "type": "digital",
+    "image": "https://www.slowbuild.top/images/default-tool.png",
+    "icon": "🔧",
+    "price": 0,
+    "buyLink": "https://github.com/GyulyVGC/sniffnet",
+    "github": "GyulyVGC/sniffnet",
+    "github_stars": 44049,
+    "name": {
+      "en": "GyulyVGC/sniffnet",
+      "zh-CN": "GyulyVGC/sniffnet (GitHub ⭐44049)",
+      "zh-TW": "GyulyVGC/sniffnet (GitHub ⭐44049)"
+    },
+    "desc": {
+      "en": "Comfortably monitor your network traffic 🕵️‍♂️",
+      "zh-CN": "Comfortably monitor your network traffic 🕵️‍♂️ | GitHub 44049+ Stars 开源项目",
+      "zh-TW": "Comfortably monitor your network traffic 🕵️‍♂️ | GitHub 44049+ Stars 開源項目"
+    },
+    "category": "github-tools",
+    "source": "auto"
+  },
+  {
+    "id": "gh-corentinth-it-tools",
+    "type": "digital",
+    "image": "https://www.slowbuild.top/images/default-tool.png",
+    "icon": "🛠️",
+    "price": 0,
+    "buyLink": "https://github.com/CorentinTh/it-tools",
+    "github": "CorentinTh/it-tools",
+    "github_stars": 41531,
+    "name": {
+      "en": "CorentinTh/it-tools",
+      "zh-CN": "CorentinTh/it-tools (GitHub ⭐41531)",
+      "zh-TW": "CorentinTh/it-tools (GitHub ⭐41531)"
+    },
+    "desc": {
+      "en": "Collection of handy online tools for developers, with great UX.",
+      "zh-CN": "Collection of handy online tools for developers, with great UX. | GitHub 41531+ Stars 开源项目",
+      "zh-TW": "Collection of handy online tools for developers, with great UX. | GitHub 41531+ Stars 開源項目"
+    },
+    "category": "github-tools",
+    "source": "auto"
+  },
+  {
+    "id": "gh-orionsheep-wordlink",
+    "type": "digital",
+    "image": "https://www.slowbuild.top/images/default-tool.png",
+    "icon": "📦",
+    "price": 0,
+    "buyLink": "https://github.com/orionsheep/wordlink",
+    "github": "orionsheep/wordlink",
+    "github_stars": 500,
+    "name": {
+      "en": "orionsheep/wordlink",
+      "zh-CN": "orionsheep/wordlink (GitHub ⭐500)",
+      "zh-TW": "orionsheep/wordlink (GitHub ⭐500)"
+    },
+    "desc": {
+      "en": "AI-powered vocabulary learning — a fine-tuned 1.5B model (SFT+DPO) that runs offline in your browser. Live: wordlink.lifeplayertribe.com",
+      "zh-CN": "AI-powered vocabulary learning — a fine-tuned 1.5B model (SFT+DPO) that runs offline in your browser. Live: wordlink.lifeplayertribe.com | GitHub 500+ Stars 开源项目",
+      "zh-TW": "AI-powered vocabulary learning — a fine-tuned 1.5B model (SFT+DPO) that runs offline in your browser. Live: wordlink.lifeplayertribe.com | GitHub 500+ Stars 開源項目"
+    },
+    "category": "github-tools",
+    "source": "auto"
+  },
+  {
+    "id": "gh-deepseek-ai-deepjit",
+    "type": "digital",
+    "image": "https://www.slowbuild.top/images/default-tool.png",
+    "icon": "💡",
+    "price": 0,
+    "buyLink": "https://github.com/deepseek-ai/DeepJIT",
+    "github": "deepseek-ai/DeepJIT",
+    "github_stars": 500,
+    "name": {
+      "en": "deepseek-ai/DeepJIT",
+      "zh-CN": "deepseek-ai/DeepJIT (GitHub ⭐500)",
+      "zh-TW": "deepseek-ai/DeepJIT (GitHub ⭐500)"
+    },
+    "desc": {
+      "en": "A lightweight library for xPU kernel JIT compilation",
+      "zh-CN": "A lightweight library for xPU kernel JIT compilation | GitHub 500+ Stars 开源项目",
+      "zh-TW": "A lightweight library for xPU kernel JIT compilation | GitHub 500+ Stars 開源項目"
+    },
+    "category": "github-tools",
+    "source": "auto"
+  },
+  {
     "id": "gh-codecrafters-io-build-your-own",
     "type": "digital",
     "image": "https://www.slowbuild.top/images/default-tool.png",
@@ -5633,138 +5765,6 @@
       "en": "A cat(1) clone with wings.",
       "zh-CN": "A cat(1) clone with wings. | GitHub 61829+ Stars 开源项目",
       "zh-TW": "A cat(1) clone with wings. | GitHub 61829+ Stars 開源項目"
-    },
-    "category": "github-tools",
-    "source": "auto"
-  },
-  {
-    "id": "gh-databrickslabs-lakemeter-oss",
-    "type": "digital",
-    "image": "https://www.slowbuild.top/images/default-tool.png",
-    "icon": "🔮",
-    "price": 0,
-    "buyLink": "https://github.com/databrickslabs/lakemeter-oss",
-    "github": "databrickslabs/lakemeter-oss",
-    "github_stars": 500,
-    "name": {
-      "en": "databrickslabs/lakemeter-oss",
-      "zh-CN": "databrickslabs/lakemeter-oss (GitHub ⭐500)",
-      "zh-TW": "databrickslabs/lakemeter-oss (GitHub ⭐500)"
-    },
-    "desc": {
-      "en": "Open-source Databricks cost estimator for workload sizing, DBU pricing, cloud costs, and exportable estimates.",
-      "zh-CN": "Open-source Databricks cost estimator for workload sizing, DBU pricing, cloud costs, and exportable estimates. | GitHub 500+ Stars 开源项目",
-      "zh-TW": "Open-source Databricks cost estimator for workload sizing, DBU pricing, cloud costs, and exportable estimates. | GitHub 500+ Stars 開源項目"
-    },
-    "category": "github-tools",
-    "source": "auto"
-  },
-  {
-    "id": "gh-ompweb-dev-ompweb",
-    "type": "digital",
-    "image": "https://www.slowbuild.top/images/default-tool.png",
-    "icon": "🎯",
-    "price": 0,
-    "buyLink": "https://github.com/ompweb-dev/ompweb",
-    "github": "ompweb-dev/ompweb",
-    "github_stars": 500,
-    "name": {
-      "en": "ompweb-dev/ompweb",
-      "zh-CN": "ompweb-dev/ompweb (GitHub ⭐500)",
-      "zh-TW": "ompweb-dev/ompweb (GitHub ⭐500)"
-    },
-    "desc": {
-      "en": "Web UI for the OMP coding agent",
-      "zh-CN": "Web UI for the OMP coding agent | GitHub 500+ Stars 开源项目",
-      "zh-TW": "Web UI for the OMP coding agent | GitHub 500+ Stars 開源項目"
-    },
-    "category": "github-tools",
-    "source": "auto"
-  },
-  {
-    "id": "gh-fzlzjerry-wechat-antirecall",
-    "type": "digital",
-    "image": "https://www.slowbuild.top/images/default-tool.png",
-    "icon": "⚡",
-    "price": 0,
-    "buyLink": "https://github.com/fzlzjerry/wechat-antirecall",
-    "github": "fzlzjerry/wechat-antirecall",
-    "github_stars": 500,
-    "name": {
-      "en": "fzlzjerry/wechat-antirecall",
-      "zh-CN": "fzlzjerry/wechat-antirecall (GitHub ⭐500)",
-      "zh-TW": "fzlzjerry/wechat-antirecall (GitHub ⭐500)"
-    },
-    "desc": {
-      "en": "antirecall for macos wechat 4 or later",
-      "zh-CN": "antirecall for macos wechat 4 or later | GitHub 500+ Stars 开源项目",
-      "zh-TW": "antirecall for macos wechat 4 or later | GitHub 500+ Stars 開源項目"
-    },
-    "category": "github-tools",
-    "source": "auto"
-  },
-  {
-    "id": "gh-hkustdial-datamagic",
-    "type": "digital",
-    "image": "https://www.slowbuild.top/images/default-tool.png",
-    "icon": "🔮",
-    "price": 0,
-    "buyLink": "https://github.com/HKUSTDial/DataMagic",
-    "github": "HKUSTDial/DataMagic",
-    "github_stars": 500,
-    "name": {
-      "en": "HKUSTDial/DataMagic",
-      "zh-CN": "HKUSTDial/DataMagic (GitHub ⭐500)",
-      "zh-TW": "HKUSTDial/DataMagic (GitHub ⭐500)"
-    },
-    "desc": {
-      "en": "AI-powered data-to-video generation. Upload a table, get a narrated animated data story.",
-      "zh-CN": "AI-powered data-to-video generation. Upload a table, get a narrated animated data story. | GitHub 500+ Stars 开源项目",
-      "zh-TW": "AI-powered data-to-video generation. Upload a table, get a narrated animated data story. | GitHub 500+ Stars 開源項目"
-    },
-    "category": "github-tools",
-    "source": "auto"
-  },
-  {
-    "id": "gh-freecodecamp-freecodecamp",
-    "type": "digital",
-    "image": "https://www.slowbuild.top/images/default-tool.png",
-    "icon": "⚡",
-    "price": 0,
-    "buyLink": "https://github.com/freeCodeCamp/freeCodeCamp",
-    "github": "freeCodeCamp/freeCodeCamp",
-    "github_stars": 460335,
-    "name": {
-      "en": "freeCodeCamp/freeCodeCamp",
-      "zh-CN": "freeCodeCamp/freeCodeCamp (GitHub ⭐460335)",
-      "zh-TW": "freeCodeCamp/freeCodeCamp (GitHub ⭐460335)"
-    },
-    "desc": {
-      "en": "freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free.",
-      "zh-CN": "freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free. | GitHub 460335+ Stars 开源项目",
-      "zh-TW": "freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free. | GitHub 460335+ Stars 開源項目"
-    },
-    "category": "github-tools",
-    "source": "auto"
-  },
-  {
-    "id": "gh-qu8n-mddog",
-    "type": "digital",
-    "image": "https://www.slowbuild.top/images/default-tool.png",
-    "icon": "🎯",
-    "price": 0,
-    "buyLink": "https://github.com/qu8n/mddog",
-    "github": "qu8n/mddog",
-    "github_stars": 500,
-    "name": {
-      "en": "qu8n/mddog",
-      "zh-CN": "qu8n/mddog (GitHub ⭐500)",
-      "zh-TW": "qu8n/mddog (GitHub ⭐500)"
-    },
-    "desc": {
-      "en": "Read Markdown in your terminal like it's on GitHub or Obsidian, with big headings, diagrams, and math",
-      "zh-CN": "Read Markdown in your terminal like it's on GitHub or Obsidian, with big headings, diagrams, and math | GitHub 500+ Stars 开源项目",
-      "zh-TW": "Read Markdown in your terminal like it's on GitHub or Obsidian, with big headings, diagrams, and math | GitHub 500+ Stars 開源項目"
     },
     "category": "github-tools",
     "source": "auto"
