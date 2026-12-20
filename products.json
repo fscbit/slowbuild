@@ -5440,6 +5440,116 @@
     "category": "bundle"
   },
   {
+    "id": "gh-freecodecamp-freecodecamp",
+    "type": "digital",
+    "image": "https://www.slowbuild.top/images/default-tool.png",
+    "icon": "🖥️",
+    "price": 0,
+    "buyLink": "https://github.com/freeCodeCamp/freeCodeCamp",
+    "github": "freeCodeCamp/freeCodeCamp",
+    "github_stars": 460427,
+    "name": {
+      "en": "freeCodeCamp/freeCodeCamp",
+      "zh-CN": "freeCodeCamp/freeCodeCamp (GitHub ⭐460427)",
+      "zh-TW": "freeCodeCamp/freeCodeCamp (GitHub ⭐460427)"
+    },
+    "desc": {
+      "en": "freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free.",
+      "zh-CN": "freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free. | GitHub 460427+ Stars 开源项目",
+      "zh-TW": "freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free. | GitHub 460427+ Stars 開源項目"
+    },
+    "category": "github-tools",
+    "source": "auto"
+  },
+  {
+    "id": "gh-cosmicstack-labs-mercury-agent",
+    "type": "digital",
+    "image": "https://www.slowbuild.top/images/default-tool.png",
+    "icon": "🛠️",
+    "price": 0,
+    "buyLink": "https://github.com/cosmicstack-labs/mercury-agent-skills",
+    "github": "cosmicstack-labs/mercury-agent-skills",
+    "github_stars": 500,
+    "name": {
+      "en": "cosmicstack-labs/mercury-agent-skills",
+      "zh-CN": "cosmicstack-labs/mercury-agent-skills (GitHub ⭐500)",
+      "zh-TW": "cosmicstack-labs/mercury-agent-skills (GitHub ⭐500)"
+    },
+    "desc": {
+      "en": "A curated registry of reusable Mercury Agent, Open Claw or Hermes Agent skills designed for real developer workflows, persistent memory, and token-eff",
+      "zh-CN": "A curated registry of reusable Mercury Agent, Open Claw or Hermes Agent skills designed for real developer workflows, persistent memory, and token-eff | GitHub 500+ Stars 开源项目",
+      "zh-TW": "A curated registry of reusable Mercury Agent, Open Claw or Hermes Agent skills designed for real developer workflows, persistent memory, and token-eff | GitHub 500+ Stars 開源項目"
+    },
+    "category": "github-tools",
+    "source": "auto"
+  },
+  {
+    "id": "gh-fzlzjerry-wechat-antirecall",
+    "type": "digital",
+    "image": "https://www.slowbuild.top/images/default-tool.png",
+    "icon": "⚡",
+    "price": 0,
+    "buyLink": "https://github.com/fzlzjerry/wechat-antirecall",
+    "github": "fzlzjerry/wechat-antirecall",
+    "github_stars": 500,
+    "name": {
+      "en": "fzlzjerry/wechat-antirecall",
+      "zh-CN": "fzlzjerry/wechat-antirecall (GitHub ⭐500)",
+      "zh-TW": "fzlzjerry/wechat-antirecall (GitHub ⭐500)"
+    },
+    "desc": {
+      "en": "antirecall for macos wechat 4 or later",
+      "zh-CN": "antirecall for macos wechat 4 or later | GitHub 500+ Stars 开源项目",
+      "zh-TW": "antirecall for macos wechat 4 or later | GitHub 500+ Stars 開源項目"
+    },
+    "category": "github-tools",
+    "source": "auto"
+  },
+  {
+    "id": "gh-blessonism-grok-icon-study",
+    "type": "digital",
+    "image": "https://www.slowbuild.top/images/default-tool.png",
+    "icon": "⚙️",
+    "price": 0,
+    "buyLink": "https://github.com/blessonism/grok-icon-study",
+    "github": "blessonism/grok-icon-study",
+    "github_stars": 500,
+    "name": {
+      "en": "blessonism/grok-icon-study",
+      "zh-CN": "blessonism/grok-icon-study (GitHub ⭐500)",
+      "zh-TW": "blessonism/grok-icon-study (GitHub ⭐500)"
+    },
+    "desc": {
+      "en": "Unofficial spring-driven character engine study. Geometry and third-party assets are not included.",
+      "zh-CN": "Unofficial spring-driven character engine study. Geometry and third-party assets are not included. | GitHub 500+ Stars 开源项目",
+      "zh-TW": "Unofficial spring-driven character engine study. Geometry and third-party assets are not included. | GitHub 500+ Stars 開源項目"
+    },
+    "category": "github-tools",
+    "source": "auto"
+  },
+  {
+    "id": "gh-openrobokit-robokit",
+    "type": "digital",
+    "image": "https://www.slowbuild.top/images/default-tool.png",
+    "icon": "🔮",
+    "price": 0,
+    "buyLink": "https://github.com/openrobokit/robokit",
+    "github": "openrobokit/robokit",
+    "github_stars": 500,
+    "name": {
+      "en": "openrobokit/robokit",
+      "zh-CN": "openrobokit/robokit (GitHub ⭐500)",
+      "zh-TW": "openrobokit/robokit (GitHub ⭐500)"
+    },
+    "desc": {
+      "en": "A high-performance, general-purpose toolkit for versatile robotic tasks.",
+      "zh-CN": "A high-performance, general-purpose toolkit for versatile robotic tasks. | GitHub 500+ Stars 开源项目",
+      "zh-TW": "A high-performance, general-purpose toolkit for versatile robotic tasks. | GitHub 500+ Stars 開源項目"
+    },
+    "category": "github-tools",
+    "source": "auto"
+  },
+  {
     "id": "gh-sharkdp-fd",
     "type": "digital",
     "image": "https://www.slowbuild.top/images/default-tool.png",
@@ -5655,116 +5765,6 @@
       "en": "KJGX66F/bot-hosting-vless - Open source tool",
       "zh-CN": "KJGX66F/bot-hosting-vless - Open source tool | GitHub 500+ Stars 开源项目",
       "zh-TW": "KJGX66F/bot-hosting-vless - Open source tool | GitHub 500+ Stars 開源項目"
-    },
-    "category": "github-tools",
-    "source": "auto"
-  },
-  {
-    "id": "gh-erlansandi76-ai-futa-manhwa-ge",
-    "type": "digital",
-    "image": "https://www.slowbuild.top/images/default-tool.png",
-    "icon": "🛠️",
-    "price": 0,
-    "buyLink": "https://github.com/erlansandi76/AI-Futa-Manhwa-Generator",
-    "github": "erlansandi76/AI-Futa-Manhwa-Generator",
-    "github_stars": 500,
-    "name": {
-      "en": "erlansandi76/AI-Futa-Manhwa-Generator",
-      "zh-CN": "erlansandi76/AI-Futa-Manhwa-Generator (GitHub ⭐500)",
-      "zh-TW": "erlansandi76/AI-Futa-Manhwa-Generator (GitHub ⭐500)"
-    },
-    "desc": {
-      "en": "Uncensored AI futa & manhwa character generator: trans and futa-style adult characters in anime or webtoon style, with chat, pictures and short videos",
-      "zh-CN": "Uncensored AI futa & manhwa character generator: trans and futa-style adult characters in anime or webtoon style, with chat, pictures and short videos | GitHub 500+ Stars 开源项目",
-      "zh-TW": "Uncensored AI futa & manhwa character generator: trans and futa-style adult characters in anime or webtoon style, with chat, pictures and short videos | GitHub 500+ Stars 開源項目"
-    },
-    "category": "github-tools",
-    "source": "auto"
-  },
-  {
-    "id": "gh-savannahfeder-agentbox",
-    "type": "digital",
-    "image": "https://www.slowbuild.top/images/default-tool.png",
-    "icon": "🔮",
-    "price": 0,
-    "buyLink": "https://github.com/savannahfeder/agentbox",
-    "github": "savannahfeder/agentbox",
-    "github_stars": 500,
-    "name": {
-      "en": "savannahfeder/agentbox",
-      "zh-CN": "savannahfeder/agentbox (GitHub ⭐500)",
-      "zh-TW": "savannahfeder/agentbox (GitHub ⭐500)"
-    },
-    "desc": {
-      "en": "A desktop GUI for running dozens of Claude Code and Codex agents in parallel, each in its own git worktree. Answer them like email, or use the board v",
-      "zh-CN": "A desktop GUI for running dozens of Claude Code and Codex agents in parallel, each in its own git worktree. Answer them like email, or use the board v | GitHub 500+ Stars 开源项目",
-      "zh-TW": "A desktop GUI for running dozens of Claude Code and Codex agents in parallel, each in its own git worktree. Answer them like email, or use the board v | GitHub 500+ Stars 開源項目"
-    },
-    "category": "github-tools",
-    "source": "auto"
-  },
-  {
-    "id": "gh-qianshuixia-shrimpreel",
-    "type": "digital",
-    "image": "https://www.slowbuild.top/images/default-tool.png",
-    "icon": "💡",
-    "price": 0,
-    "buyLink": "https://github.com/qianshuixia/shrimpreel",
-    "github": "qianshuixia/shrimpreel",
-    "github_stars": 500,
-    "name": {
-      "en": "qianshuixia/shrimpreel",
-      "zh-CN": "qianshuixia/shrimpreel (GitHub ⭐500)",
-      "zh-TW": "qianshuixia/shrimpreel (GitHub ⭐500)"
-    },
-    "desc": {
-      "en": "Open-source template for \"one photo → AI video that follows a viral template\" SaaS sites, one site per trending keyword. Cloudflare Workers + D1/R2/KV",
-      "zh-CN": "Open-source template for \"one photo → AI video that follows a viral template\" SaaS sites, one site per trending keyword. Cloudflare Workers + D1/R2/KV | GitHub 500+ Stars 开源项目",
-      "zh-TW": "Open-source template for \"one photo → AI video that follows a viral template\" SaaS sites, one site per trending keyword. Cloudflare Workers + D1/R2/KV | GitHub 500+ Stars 開源項目"
-    },
-    "category": "github-tools",
-    "source": "auto"
-  },
-  {
-    "id": "gh-morluto-rea",
-    "type": "digital",
-    "image": "https://www.slowbuild.top/images/default-tool.png",
-    "icon": "⚙️",
-    "price": 0,
-    "buyLink": "https://github.com/morluto/rea",
-    "github": "morluto/rea",
-    "github_stars": 502881,
-    "name": {
-      "en": "morluto/rea",
-      "zh-CN": "morluto/rea (GitHub ⭐502881)",
-      "zh-TW": "morluto/rea (GitHub ⭐502881)"
-    },
-    "desc": {
-      "en": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg",
-      "zh-CN": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg | GitHub 502881+ Stars 开源项目",
-      "zh-TW": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg | GitHub 502881+ Stars 開源項目"
-    },
-    "category": "github-tools",
-    "source": "auto"
-  },
-  {
-    "id": "gh-sharkdp-bat",
-    "type": "digital",
-    "image": "https://www.slowbuild.top/images/default-tool.png",
-    "icon": "⚡",
-    "price": 0,
-    "buyLink": "https://github.com/sharkdp/bat",
-    "github": "sharkdp/bat",
-    "github_stars": 61829,
-    "name": {
-      "en": "sharkdp/bat",
-      "zh-CN": "sharkdp/bat (GitHub ⭐61829)",
-      "zh-TW": "sharkdp/bat (GitHub ⭐61829)"
-    },
-    "desc": {
-      "en": "A cat(1) clone with wings.",
-      "zh-CN": "A cat(1) clone with wings. | GitHub 61829+ Stars 开源项目",
-      "zh-TW": "A cat(1) clone with wings. | GitHub 61829+ Stars 開源項目"
     },
     "category": "github-tools",
     "source": "auto"

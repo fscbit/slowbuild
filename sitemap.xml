@@ -527,6 +527,16 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://www.slowbuild.top/blog/tool-mercury-agent-skills.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.slowbuild.top/blog/en/tool-mercury-agent-skills.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://www.slowbuild.top/blog/tool-netpulse.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
@@ -623,6 +633,16 @@
   </url>
   <url>
     <loc>https://www.slowbuild.top/blog/en/tool-refactoring-ui-skill.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.slowbuild.top/blog/tool-robokit.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.slowbuild.top/blog/en/tool-robokit.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
