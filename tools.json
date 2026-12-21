@@ -4,7 +4,7 @@
     "description": "Master programming by recreating your favorite technologies from scratch.",
     "url": "https://github.com/codecrafters-io/build-your-own-x",
     "homepage": "https://codecrafters.io",
-    "stars": 570184,
+    "stars": 570381,
     "language": "Markdown",
     "topics": [
       "awesome-list",
@@ -14,14 +14,14 @@
       "tutorial-exercises"
     ],
     "source": "hot",
-    "updated": "2026-12-20T22:50:20Z"
+    "updated": "2026-12-21T22:56:22Z"
   },
   {
     "name": "sindresorhus/awesome",
     "description": "😎 Awesome lists about all kinds of interesting topics [NOTE: Pull requests are temporarily disabled until I have a chanc",
     "url": "https://github.com/sindresorhus/awesome",
     "homepage": "",
-    "stars": 555846,
+    "stars": 556375,
     "language": "",
     "topics": [
       "awesome",
@@ -31,31 +31,14 @@
       "unicorns"
     ],
     "source": "hot",
-    "updated": "2026-12-20T22:54:52Z"
-  },
-  {
-    "name": "public-apis/public-apis",
-    "description": "A collective list of free APIs",
-    "url": "https://github.com/public-apis/public-apis",
-    "homepage": "https://APILayer.com/?utm_source=Github&utm_medium=Referral&utm_campaign=Public-apis-repo",
-    "stars": 505669,
-    "language": "Python",
-    "topics": [
-      "api",
-      "apis",
-      "dataset",
-      "development",
-      "free"
-    ],
-    "source": "hot",
-    "updated": "2026-12-20T22:56:13Z"
+    "updated": "2026-12-21T22:59:52Z"
   },
   {
     "name": "morluto/rea",
     "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:      ",
     "url": "https://github.com/morluto/rea",
     "homepage": "https://rea.tools",
-    "stars": 505632,
+    "stars": 506752,
     "language": "TypeScript",
     "topics": [
       "agent-skills",
@@ -65,14 +48,31 @@
       "cli"
     ],
     "source": "hot",
-    "updated": "2026-12-20T22:55:40Z"
+    "updated": "2026-12-21T22:59:17Z"
+  },
+  {
+    "name": "public-apis/public-apis",
+    "description": "A collective list of free APIs",
+    "url": "https://github.com/public-apis/public-apis",
+    "homepage": "https://APILayer.com/?utm_source=Github&utm_medium=Referral&utm_campaign=Public-apis-repo",
+    "stars": 505827,
+    "language": "Python",
+    "topics": [
+      "api",
+      "apis",
+      "dataset",
+      "development",
+      "free"
+    ],
+    "source": "hot",
+    "updated": "2026-12-21T22:59:38Z"
   },
   {
     "name": "freeCodeCamp/freeCodeCamp",
     "description": "freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free.",
     "url": "https://github.com/freeCodeCamp/freeCodeCamp",
     "homepage": "https://contribute.freecodecamp.org",
-    "stars": 460427,
+    "stars": 460446,
     "language": "TypeScript",
     "topics": [
       "careers",
@@ -82,14 +82,14 @@
       "d3"
     ],
     "source": "hot",
-    "updated": "2026-12-20T22:45:15Z"
+    "updated": "2026-12-21T22:46:23Z"
   },
   {
     "name": "sharkdp/bat",
     "description": "A cat(1) clone with wings.",
     "url": "https://github.com/sharkdp/bat",
     "homepage": "",
-    "stars": 61907,
+    "stars": 61924,
     "language": "Rust",
     "topics": [
       "cli",
@@ -99,14 +99,14 @@
       "rust"
     ],
     "source": "tool",
-    "updated": "2026-12-20T22:27:49Z"
+    "updated": "2026-12-21T21:50:34Z"
   },
   {
     "name": "sharkdp/fd",
     "description": "A simple, fast and user-friendly alternative to 'find'",
     "url": "https://github.com/sharkdp/fd",
     "homepage": "",
-    "stars": 45478,
+    "stars": 45489,
     "language": "Rust",
     "topics": [
       "cli",
@@ -116,14 +116,14 @@
       "regex"
     ],
     "source": "tool",
-    "updated": "2026-12-20T22:23:16Z"
+    "updated": "2026-12-21T20:18:57Z"
   },
   {
     "name": "AykutSarac/jsoncrack.com",
     "description": "✨ Innovative and open-source visualization application that transforms various data formats, such as JSON, YAML, XML and",
     "url": "https://github.com/AykutSarac/jsoncrack.com",
     "homepage": "https://jsoncrack.com/",
-    "stars": 44733,
+    "stars": 44728,
     "language": "TypeScript",
     "topics": [
       "csv",
@@ -133,14 +133,14 @@
       "nextjs"
     ],
     "source": "tool",
-    "updated": "2026-12-20T22:17:37Z"
+    "updated": "2026-12-21T17:49:08Z"
   },
   {
     "name": "GyulyVGC/sniffnet",
     "description": "Comfortably monitor your network traffic 🕵️‍♂️",
     "url": "https://github.com/GyulyVGC/sniffnet",
     "homepage": "https://sniffnet.app",
-    "stars": 44103,
+    "stars": 44139,
     "language": "Rust",
     "topics": [
       "app",
@@ -150,7 +150,7 @@
       "iced"
     ],
     "source": "tool",
-    "updated": "2026-12-20T21:27:57Z"
+    "updated": "2026-12-21T22:51:08Z"
   },
   {
     "name": "CorentinTh/it-tools",
@@ -167,7 +167,7 @@
       "javascript"
     ],
     "source": "tool",
-    "updated": "2026-12-20T19:07:33Z"
+    "updated": "2026-12-21T20:19:06Z"
   },
   {
     "name": "KJGX66F/bot-hosting-vless",
@@ -181,58 +181,59 @@
     "updated": "2026-12-18T05:44:51Z"
   },
   {
-    "name": "cosmicstack-labs/mercury-agent-skills",
-    "description": "A curated registry of reusable Mercury Agent, Open Claw or Hermes Agent skills designed for real developer workflows, pe",
-    "url": "https://github.com/cosmicstack-labs/mercury-agent-skills",
-    "homepage": "https://skills.mercuryagent.sh",
+    "name": "Chozzc/Lujie-Careerkit",
+    "description": "An AI-powered career workspace from resume editing to offer acceptance, covering resume editing, JD matching, applicatio",
+    "url": "https://github.com/Chozzc/Lujie-Careerkit",
+    "homepage": "https://lujie.chozzc.dev/",
     "stars": 500,
-    "language": "JavaScript",
-    "topics": [
-      "ai",
-      "ai-agents",
-      "aiskills",
-      "skills"
-    ],
-    "source": "new",
-    "updated": "2026-12-20T12:17:04Z"
-  },
-  {
-    "name": "fzlzjerry/wechat-antirecall",
-    "description": "antirecall for macos wechat 4 or later",
-    "url": "https://github.com/fzlzjerry/wechat-antirecall",
-    "homepage": "",
-    "stars": 500,
-    "language": "Swift",
+    "language": "TypeScript",
     "topics": [],
     "source": "new",
-    "updated": "2026-12-17T06:48:22Z"
+    "updated": "2026-12-21T02:18:43Z"
   },
   {
-    "name": "blessonism/grok-icon-study",
-    "description": "Unofficial spring-driven character engine study. Geometry and third-party assets are not included.",
-    "url": "https://github.com/blessonism/grok-icon-study",
+    "name": "llamaboi55/DragShift",
+    "description": "Convert and edit files with a liquid-glass radial menu: start dragging a file, press Shift, drop it on a slice. Windows,",
+    "url": "https://github.com/llamaboi55/DragShift",
     "homepage": "",
     "stars": 500,
-    "language": "JavaScript",
+    "language": "Python",
     "topics": [],
     "source": "new",
-    "updated": "2026-12-20T16:38:20Z"
+    "updated": "2026-12-21T04:23:01Z"
   },
   {
-    "name": "openrobokit/robokit",
-    "description": "A high-performance, general-purpose toolkit for versatile robotic tasks.",
-    "url": "https://github.com/openrobokit/robokit",
-    "homepage": "https://openrobokit.com/robokit/",
+    "name": "Claycui828/ASu-resume-skills",
+    "description": "阿酥式高密度技术履历生成与证据优先简历审计",
+    "url": "https://github.com/Claycui828/ASu-resume-skills",
+    "homepage": "",
     "stars": 500,
     "language": "Python",
     "topics": [
-      "inverse-kinematics",
-      "model-predictive-control",
-      "motion-planning",
-      "openrobokit",
-      "optimization"
+      "ai-agent",
+      "chinese",
+      "codex",
+      "resume",
+      "resume-audit"
     ],
     "source": "new",
-    "updated": "2026-12-19T23:23:47Z"
+    "updated": "2026-12-21T21:33:42Z"
+  },
+  {
+    "name": "alchaincyf/huashu-excel",
+    "description": "数据分析与 Excel 全流程 skill：体检脏表、清洗、对齐需求、分析、对账、交付。让 AI 算出来的数字经得起追问。跨 agent 通用，依赖仅 openpyxl。",
+    "url": "https://github.com/alchaincyf/huashu-excel",
+    "homepage": "https://www.huasheng.ai/skills/huashu-excel/",
+    "stars": 500,
+    "language": "Python",
+    "topics": [
+      "agent-skills",
+      "claude-code",
+      "claude-code-skills",
+      "claude-skills",
+      "codex"
+    ],
+    "source": "new",
+    "updated": "2026-12-21T19:46:47Z"
   }
 ]

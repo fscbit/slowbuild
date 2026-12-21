@@ -5440,6 +5440,138 @@
     "category": "bundle"
   },
   {
+    "id": "gh-morluto-rea",
+    "type": "digital",
+    "image": "https://www.slowbuild.top/images/default-tool.png",
+    "icon": "⚡",
+    "price": 0,
+    "buyLink": "https://github.com/morluto/rea",
+    "github": "morluto/rea",
+    "github_stars": 506752,
+    "name": {
+      "en": "morluto/rea",
+      "zh-CN": "morluto/rea (GitHub ⭐506752)",
+      "zh-TW": "morluto/rea (GitHub ⭐506752)"
+    },
+    "desc": {
+      "en": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg",
+      "zh-CN": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg | GitHub 506752+ Stars 开源项目",
+      "zh-TW": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg | GitHub 506752+ Stars 開源項目"
+    },
+    "category": "github-tools",
+    "source": "auto"
+  },
+  {
+    "id": "gh-sharkdp-bat",
+    "type": "digital",
+    "image": "https://www.slowbuild.top/images/default-tool.png",
+    "icon": "🎯",
+    "price": 0,
+    "buyLink": "https://github.com/sharkdp/bat",
+    "github": "sharkdp/bat",
+    "github_stars": 61924,
+    "name": {
+      "en": "sharkdp/bat",
+      "zh-CN": "sharkdp/bat (GitHub ⭐61924)",
+      "zh-TW": "sharkdp/bat (GitHub ⭐61924)"
+    },
+    "desc": {
+      "en": "A cat(1) clone with wings.",
+      "zh-CN": "A cat(1) clone with wings. | GitHub 61924+ Stars 开源项目",
+      "zh-TW": "A cat(1) clone with wings. | GitHub 61924+ Stars 開源項目"
+    },
+    "category": "github-tools",
+    "source": "auto"
+  },
+  {
+    "id": "gh-chozzc-lujie-careerkit",
+    "type": "digital",
+    "image": "https://www.slowbuild.top/images/default-tool.png",
+    "icon": "📦",
+    "price": 0,
+    "buyLink": "https://github.com/Chozzc/Lujie-Careerkit",
+    "github": "Chozzc/Lujie-Careerkit",
+    "github_stars": 500,
+    "name": {
+      "en": "Chozzc/Lujie-Careerkit",
+      "zh-CN": "Chozzc/Lujie-Careerkit (GitHub ⭐500)",
+      "zh-TW": "Chozzc/Lujie-Careerkit (GitHub ⭐500)"
+    },
+    "desc": {
+      "en": "An AI-powered career workspace from resume editing to offer acceptance, covering resume editing, JD matching, application tracking, mock interviews, a",
+      "zh-CN": "An AI-powered career workspace from resume editing to offer acceptance, covering resume editing, JD matching, application tracking, mock interviews, a | GitHub 500+ Stars 开源项目",
+      "zh-TW": "An AI-powered career workspace from resume editing to offer acceptance, covering resume editing, JD matching, application tracking, mock interviews, a | GitHub 500+ Stars 開源項目"
+    },
+    "category": "github-tools",
+    "source": "auto"
+  },
+  {
+    "id": "gh-llamaboi55-dragshift",
+    "type": "digital",
+    "image": "https://www.slowbuild.top/images/default-tool.png",
+    "icon": "🖥️",
+    "price": 0,
+    "buyLink": "https://github.com/llamaboi55/DragShift",
+    "github": "llamaboi55/DragShift",
+    "github_stars": 500,
+    "name": {
+      "en": "llamaboi55/DragShift",
+      "zh-CN": "llamaboi55/DragShift (GitHub ⭐500)",
+      "zh-TW": "llamaboi55/DragShift (GitHub ⭐500)"
+    },
+    "desc": {
+      "en": "Convert and edit files with a liquid-glass radial menu: start dragging a file, press Shift, drop it on a slice. Windows, Mac and Linux.",
+      "zh-CN": "Convert and edit files with a liquid-glass radial menu: start dragging a file, press Shift, drop it on a slice. Windows, Mac and Linux. | GitHub 500+ Stars 开源项目",
+      "zh-TW": "Convert and edit files with a liquid-glass radial menu: start dragging a file, press Shift, drop it on a slice. Windows, Mac and Linux. | GitHub 500+ Stars 開源項目"
+    },
+    "category": "github-tools",
+    "source": "auto"
+  },
+  {
+    "id": "gh-claycui828-asu-resume-skills",
+    "type": "digital",
+    "image": "https://www.slowbuild.top/images/default-tool.png",
+    "icon": "💡",
+    "price": 0,
+    "buyLink": "https://github.com/Claycui828/ASu-resume-skills",
+    "github": "Claycui828/ASu-resume-skills",
+    "github_stars": 500,
+    "name": {
+      "en": "Claycui828/ASu-resume-skills",
+      "zh-CN": "Claycui828/ASu-resume-skills (GitHub ⭐500)",
+      "zh-TW": "Claycui828/ASu-resume-skills (GitHub ⭐500)"
+    },
+    "desc": {
+      "en": "阿酥式高密度技术履历生成与证据优先简历审计",
+      "zh-CN": "阿酥式高密度技术履历生成与证据优先简历审计 | GitHub 500+ Stars 开源项目",
+      "zh-TW": "阿酥式高密度技术履历生成与证据优先简历审计 | GitHub 500+ Stars 開源項目"
+    },
+    "category": "github-tools",
+    "source": "auto"
+  },
+  {
+    "id": "gh-alchaincyf-huashu-excel",
+    "type": "digital",
+    "image": "https://www.slowbuild.top/images/default-tool.png",
+    "icon": "🔧",
+    "price": 0,
+    "buyLink": "https://github.com/alchaincyf/huashu-excel",
+    "github": "alchaincyf/huashu-excel",
+    "github_stars": 500,
+    "name": {
+      "en": "alchaincyf/huashu-excel",
+      "zh-CN": "alchaincyf/huashu-excel (GitHub ⭐500)",
+      "zh-TW": "alchaincyf/huashu-excel (GitHub ⭐500)"
+    },
+    "desc": {
+      "en": "数据分析与 Excel 全流程 skill：体检脏表、清洗、对齐需求、分析、对账、交付。让 AI 算出来的数字经得起追问。跨 agent 通用，依赖仅 openpyxl。",
+      "zh-CN": "数据分析与 Excel 全流程 skill：体检脏表、清洗、对齐需求、分析、对账、交付。让 AI 算出来的数字经得起追问。跨 agent 通用，依赖仅 openpyxl。 | GitHub 500+ Stars 开源项目",
+      "zh-TW": "数据分析与 Excel 全流程 skill：体检脏表、清洗、对齐需求、分析、对账、交付。让 AI 算出来的数字经得起追问。跨 agent 通用，依赖仅 openpyxl。 | GitHub 500+ Stars 開源項目"
+    },
+    "category": "github-tools",
+    "source": "auto"
+  },
+  {
     "id": "gh-freecodecamp-freecodecamp",
     "type": "digital",
     "image": "https://www.slowbuild.top/images/default-tool.png",
@@ -5633,138 +5765,6 @@
       "en": "Collection of handy online tools for developers, with great UX.",
       "zh-CN": "Collection of handy online tools for developers, with great UX. | GitHub 41531+ Stars 开源项目",
       "zh-TW": "Collection of handy online tools for developers, with great UX. | GitHub 41531+ Stars 開源項目"
-    },
-    "category": "github-tools",
-    "source": "auto"
-  },
-  {
-    "id": "gh-orionsheep-wordlink",
-    "type": "digital",
-    "image": "https://www.slowbuild.top/images/default-tool.png",
-    "icon": "📦",
-    "price": 0,
-    "buyLink": "https://github.com/orionsheep/wordlink",
-    "github": "orionsheep/wordlink",
-    "github_stars": 500,
-    "name": {
-      "en": "orionsheep/wordlink",
-      "zh-CN": "orionsheep/wordlink (GitHub ⭐500)",
-      "zh-TW": "orionsheep/wordlink (GitHub ⭐500)"
-    },
-    "desc": {
-      "en": "AI-powered vocabulary learning — a fine-tuned 1.5B model (SFT+DPO) that runs offline in your browser. Live: wordlink.lifeplayertribe.com",
-      "zh-CN": "AI-powered vocabulary learning — a fine-tuned 1.5B model (SFT+DPO) that runs offline in your browser. Live: wordlink.lifeplayertribe.com | GitHub 500+ Stars 开源项目",
-      "zh-TW": "AI-powered vocabulary learning — a fine-tuned 1.5B model (SFT+DPO) that runs offline in your browser. Live: wordlink.lifeplayertribe.com | GitHub 500+ Stars 開源項目"
-    },
-    "category": "github-tools",
-    "source": "auto"
-  },
-  {
-    "id": "gh-deepseek-ai-deepjit",
-    "type": "digital",
-    "image": "https://www.slowbuild.top/images/default-tool.png",
-    "icon": "💡",
-    "price": 0,
-    "buyLink": "https://github.com/deepseek-ai/DeepJIT",
-    "github": "deepseek-ai/DeepJIT",
-    "github_stars": 500,
-    "name": {
-      "en": "deepseek-ai/DeepJIT",
-      "zh-CN": "deepseek-ai/DeepJIT (GitHub ⭐500)",
-      "zh-TW": "deepseek-ai/DeepJIT (GitHub ⭐500)"
-    },
-    "desc": {
-      "en": "A lightweight library for xPU kernel JIT compilation",
-      "zh-CN": "A lightweight library for xPU kernel JIT compilation | GitHub 500+ Stars 开源项目",
-      "zh-TW": "A lightweight library for xPU kernel JIT compilation | GitHub 500+ Stars 開源項目"
-    },
-    "category": "github-tools",
-    "source": "auto"
-  },
-  {
-    "id": "gh-codecrafters-io-build-your-own",
-    "type": "digital",
-    "image": "https://www.slowbuild.top/images/default-tool.png",
-    "icon": "🔧",
-    "price": 0,
-    "buyLink": "https://github.com/codecrafters-io/build-your-own-x",
-    "github": "codecrafters-io/build-your-own-x",
-    "github_stars": 569940,
-    "name": {
-      "en": "codecrafters-io/build-your-own-x",
-      "zh-CN": "codecrafters-io/build-your-own-x (GitHub ⭐569940)",
-      "zh-TW": "codecrafters-io/build-your-own-x (GitHub ⭐569940)"
-    },
-    "desc": {
-      "en": "Master programming by recreating your favorite technologies from scratch.",
-      "zh-CN": "Master programming by recreating your favorite technologies from scratch. | GitHub 569940+ Stars 开源项目",
-      "zh-TW": "Master programming by recreating your favorite technologies from scratch. | GitHub 569940+ Stars 開源項目"
-    },
-    "category": "github-tools",
-    "source": "auto"
-  },
-  {
-    "id": "gh-sindresorhus-awesome",
-    "type": "digital",
-    "image": "https://www.slowbuild.top/images/default-tool.png",
-    "icon": "🔮",
-    "price": 0,
-    "buyLink": "https://github.com/sindresorhus/awesome",
-    "github": "sindresorhus/awesome",
-    "github_stars": 554778,
-    "name": {
-      "en": "sindresorhus/awesome",
-      "zh-CN": "sindresorhus/awesome (GitHub ⭐554778)",
-      "zh-TW": "sindresorhus/awesome (GitHub ⭐554778)"
-    },
-    "desc": {
-      "en": "😎 Awesome lists about all kinds of interesting topics [NOTE: Pull requests are temporarily disabled until I have a chance to catch up with the existin",
-      "zh-CN": "😎 Awesome lists about all kinds of interesting topics [NOTE: Pull requests are temporarily disabled until I have a chance to catch up with the existin | GitHub 554778+ Stars 开源项目",
-      "zh-TW": "😎 Awesome lists about all kinds of interesting topics [NOTE: Pull requests are temporarily disabled until I have a chance to catch up with the existin | GitHub 554778+ Stars 開源項目"
-    },
-    "category": "github-tools",
-    "source": "auto"
-  },
-  {
-    "id": "gh-public-apis-public-apis",
-    "type": "digital",
-    "image": "https://www.slowbuild.top/images/default-tool.png",
-    "icon": "🔮",
-    "price": 0,
-    "buyLink": "https://github.com/public-apis/public-apis",
-    "github": "public-apis/public-apis",
-    "github_stars": 505437,
-    "name": {
-      "en": "public-apis/public-apis",
-      "zh-CN": "public-apis/public-apis (GitHub ⭐505437)",
-      "zh-TW": "public-apis/public-apis (GitHub ⭐505437)"
-    },
-    "desc": {
-      "en": "A collective list of free APIs",
-      "zh-CN": "A collective list of free APIs | GitHub 505437+ Stars 开源项目",
-      "zh-TW": "A collective list of free APIs | GitHub 505437+ Stars 開源項目"
-    },
-    "category": "github-tools",
-    "source": "auto"
-  },
-  {
-    "id": "gh-kjgx66f-bot-hosting-vless",
-    "type": "digital",
-    "image": "https://www.slowbuild.top/images/default-tool.png",
-    "icon": "🎯",
-    "price": 0,
-    "buyLink": "https://github.com/KJGX66F/bot-hosting-vless",
-    "github": "KJGX66F/bot-hosting-vless",
-    "github_stars": 500,
-    "name": {
-      "en": "KJGX66F/bot-hosting-vless",
-      "zh-CN": "KJGX66F/bot-hosting-vless (GitHub ⭐500)",
-      "zh-TW": "KJGX66F/bot-hosting-vless (GitHub ⭐500)"
-    },
-    "desc": {
-      "en": "KJGX66F/bot-hosting-vless - Open source tool",
-      "zh-CN": "KJGX66F/bot-hosting-vless - Open source tool | GitHub 500+ Stars 开源项目",
-      "zh-TW": "KJGX66F/bot-hosting-vless - Open source tool | GitHub 500+ Stars 開源項目"
     },
     "category": "github-tools",
     "source": "auto"
