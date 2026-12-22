@@ -4,7 +4,7 @@
     "description": "Master programming by recreating your favorite technologies from scratch.",
     "url": "https://github.com/codecrafters-io/build-your-own-x",
     "homepage": "https://codecrafters.io",
-    "stars": 570381,
+    "stars": 570567,
     "language": "Markdown",
     "topics": [
       "awesome-list",
@@ -14,14 +14,14 @@
       "tutorial-exercises"
     ],
     "source": "hot",
-    "updated": "2026-12-21T22:56:22Z"
+    "updated": "2026-12-22T22:46:55Z"
   },
   {
     "name": "sindresorhus/awesome",
     "description": "😎 Awesome lists about all kinds of interesting topics [NOTE: Pull requests are temporarily disabled until I have a chanc",
     "url": "https://github.com/sindresorhus/awesome",
     "homepage": "",
-    "stars": 556375,
+    "stars": 556909,
     "language": "",
     "topics": [
       "awesome",
@@ -31,14 +31,14 @@
       "unicorns"
     ],
     "source": "hot",
-    "updated": "2026-12-21T22:59:52Z"
+    "updated": "2026-12-22T22:59:54Z"
   },
   {
     "name": "morluto/rea",
     "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:      ",
     "url": "https://github.com/morluto/rea",
     "homepage": "https://rea.tools",
-    "stars": 506752,
+    "stars": 507845,
     "language": "TypeScript",
     "topics": [
       "agent-skills",
@@ -48,14 +48,14 @@
       "cli"
     ],
     "source": "hot",
-    "updated": "2026-12-21T22:59:17Z"
+    "updated": "2026-12-22T22:57:40Z"
   },
   {
     "name": "public-apis/public-apis",
     "description": "A collective list of free APIs",
     "url": "https://github.com/public-apis/public-apis",
     "homepage": "https://APILayer.com/?utm_source=Github&utm_medium=Referral&utm_campaign=Public-apis-repo",
-    "stars": 505827,
+    "stars": 505952,
     "language": "Python",
     "topics": [
       "api",
@@ -65,14 +65,14 @@
       "free"
     ],
     "source": "hot",
-    "updated": "2026-12-21T22:59:38Z"
+    "updated": "2026-12-22T22:31:20Z"
   },
   {
     "name": "freeCodeCamp/freeCodeCamp",
     "description": "freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free.",
     "url": "https://github.com/freeCodeCamp/freeCodeCamp",
     "homepage": "https://contribute.freecodecamp.org",
-    "stars": 460446,
+    "stars": 460502,
     "language": "TypeScript",
     "topics": [
       "careers",
@@ -82,14 +82,14 @@
       "d3"
     ],
     "source": "hot",
-    "updated": "2026-12-21T22:46:23Z"
+    "updated": "2026-12-22T22:45:08Z"
   },
   {
     "name": "sharkdp/bat",
     "description": "A cat(1) clone with wings.",
     "url": "https://github.com/sharkdp/bat",
     "homepage": "",
-    "stars": 61924,
+    "stars": 61950,
     "language": "Rust",
     "topics": [
       "cli",
@@ -99,14 +99,14 @@
       "rust"
     ],
     "source": "tool",
-    "updated": "2026-12-21T21:50:34Z"
+    "updated": "2026-12-22T22:02:53Z"
   },
   {
     "name": "sharkdp/fd",
     "description": "A simple, fast and user-friendly alternative to 'find'",
     "url": "https://github.com/sharkdp/fd",
     "homepage": "",
-    "stars": 45489,
+    "stars": 45539,
     "language": "Rust",
     "topics": [
       "cli",
@@ -116,14 +116,14 @@
       "regex"
     ],
     "source": "tool",
-    "updated": "2026-12-21T20:18:57Z"
+    "updated": "2026-12-22T22:48:12Z"
   },
   {
     "name": "AykutSarac/jsoncrack.com",
     "description": "✨ Innovative and open-source visualization application that transforms various data formats, such as JSON, YAML, XML and",
     "url": "https://github.com/AykutSarac/jsoncrack.com",
     "homepage": "https://jsoncrack.com/",
-    "stars": 44728,
+    "stars": 44730,
     "language": "TypeScript",
     "topics": [
       "csv",
@@ -133,14 +133,14 @@
       "nextjs"
     ],
     "source": "tool",
-    "updated": "2026-12-21T17:49:08Z"
+    "updated": "2026-12-22T20:40:53Z"
   },
   {
     "name": "GyulyVGC/sniffnet",
     "description": "Comfortably monitor your network traffic 🕵️‍♂️",
     "url": "https://github.com/GyulyVGC/sniffnet",
     "homepage": "https://sniffnet.app",
-    "stars": 44139,
+    "stars": 44157,
     "language": "Rust",
     "topics": [
       "app",
@@ -150,14 +150,14 @@
       "iced"
     ],
     "source": "tool",
-    "updated": "2026-12-21T22:51:08Z"
+    "updated": "2026-12-22T20:26:32Z"
   },
   {
     "name": "CorentinTh/it-tools",
     "description": "Collection of handy online tools for developers, with great UX. ",
     "url": "https://github.com/CorentinTh/it-tools",
     "homepage": "https://it-tools.tech",
-    "stars": 41538,
+    "stars": 41552,
     "language": "Vue",
     "topics": [
       "converter",
@@ -167,18 +167,24 @@
       "javascript"
     ],
     "source": "tool",
-    "updated": "2026-12-21T20:19:06Z"
+    "updated": "2026-12-22T22:39:50Z"
   },
   {
-    "name": "KJGX66F/bot-hosting-vless",
-    "description": "",
-    "url": "https://github.com/KJGX66F/bot-hosting-vless",
-    "homepage": "",
+    "name": "Dodaios/Dodaios",
+    "description": "Stop being the copy-paste glue between your AI tools. Local open-source desktop assistant & Agentic IDE for 10 coding ag",
+    "url": "https://github.com/Dodaios/Dodaios",
+    "homepage": "https://dodaios.ai",
     "stars": 500,
-    "language": "JavaScript",
-    "topics": [],
+    "language": "Python",
+    "topics": [
+      "agent-orchestration",
+      "agentic-ide",
+      "ai-agent",
+      "ai-agents",
+      "ai-coding-assistant"
+    ],
     "source": "new",
-    "updated": "2026-12-18T05:44:51Z"
+    "updated": "2026-12-22T20:54:55Z"
   },
   {
     "name": "Chozzc/Lujie-Careerkit",
@@ -192,6 +198,40 @@
     "updated": "2026-12-21T02:18:43Z"
   },
   {
+    "name": "mediacutlet/pocket-tank",
+    "description": "A 14M-parameter LLM keeps a virtual fish tank alive on an $8 ESP32-S3 — distilled from a 26B teacher into 7.56 MB, no ne",
+    "url": "https://github.com/mediacutlet/pocket-tank",
+    "homepage": "https://pocketank.com",
+    "stars": 500,
+    "language": "C",
+    "topics": [
+      "distillation",
+      "embedded",
+      "esp32",
+      "llama2c",
+      "llm"
+    ],
+    "source": "new",
+    "updated": "2026-12-22T13:01:14Z"
+  },
+  {
+    "name": "binkljinokef/rea",
+    "description": "rea: reverse engineer anything — from app behavior to native binaries, with claude-code / dsh / mcp / cli integration, A",
+    "url": "https://github.com/binkljinokef/rea",
+    "homepage": "https://binkljinokef.github.io/rea/",
+    "stars": 500,
+    "language": "Python",
+    "topics": [
+      "agent-skills",
+      "claude-code",
+      "cli",
+      "dsh-plugin",
+      "mcp"
+    ],
+    "source": "new",
+    "updated": "2026-12-22T20:37:55Z"
+  },
+  {
     "name": "llamaboi55/DragShift",
     "description": "Convert and edit files with a liquid-glass radial menu: start dragging a file, press Shift, drop it on a slice. Windows,",
     "url": "https://github.com/llamaboi55/DragShift",
@@ -201,39 +241,5 @@
     "topics": [],
     "source": "new",
     "updated": "2026-12-21T04:23:01Z"
-  },
-  {
-    "name": "Claycui828/ASu-resume-skills",
-    "description": "阿酥式高密度技术履历生成与证据优先简历审计",
-    "url": "https://github.com/Claycui828/ASu-resume-skills",
-    "homepage": "",
-    "stars": 500,
-    "language": "Python",
-    "topics": [
-      "ai-agent",
-      "chinese",
-      "codex",
-      "resume",
-      "resume-audit"
-    ],
-    "source": "new",
-    "updated": "2026-12-21T21:33:42Z"
-  },
-  {
-    "name": "alchaincyf/huashu-excel",
-    "description": "数据分析与 Excel 全流程 skill：体检脏表、清洗、对齐需求、分析、对账、交付。让 AI 算出来的数字经得起追问。跨 agent 通用，依赖仅 openpyxl。",
-    "url": "https://github.com/alchaincyf/huashu-excel",
-    "homepage": "https://www.huasheng.ai/skills/huashu-excel/",
-    "stars": 500,
-    "language": "Python",
-    "topics": [
-      "agent-skills",
-      "claude-code",
-      "claude-code-skills",
-      "claude-skills",
-      "codex"
-    ],
-    "source": "new",
-    "updated": "2026-12-21T19:46:47Z"
   }
 ]

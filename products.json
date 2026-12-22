@@ -5440,6 +5440,138 @@
     "category": "bundle"
   },
   {
+    "id": "gh-codecrafters-io-build-your-own",
+    "type": "digital",
+    "image": "https://www.slowbuild.top/images/default-tool.png",
+    "icon": "📦",
+    "price": 0,
+    "buyLink": "https://github.com/codecrafters-io/build-your-own-x",
+    "github": "codecrafters-io/build-your-own-x",
+    "github_stars": 570567,
+    "name": {
+      "en": "codecrafters-io/build-your-own-x",
+      "zh-CN": "codecrafters-io/build-your-own-x (GitHub ⭐570567)",
+      "zh-TW": "codecrafters-io/build-your-own-x (GitHub ⭐570567)"
+    },
+    "desc": {
+      "en": "Master programming by recreating your favorite technologies from scratch.",
+      "zh-CN": "Master programming by recreating your favorite technologies from scratch. | GitHub 570567+ Stars 开源项目",
+      "zh-TW": "Master programming by recreating your favorite technologies from scratch. | GitHub 570567+ Stars 開源項目"
+    },
+    "category": "github-tools",
+    "source": "auto"
+  },
+  {
+    "id": "gh-sindresorhus-awesome",
+    "type": "digital",
+    "image": "https://www.slowbuild.top/images/default-tool.png",
+    "icon": "🚀",
+    "price": 0,
+    "buyLink": "https://github.com/sindresorhus/awesome",
+    "github": "sindresorhus/awesome",
+    "github_stars": 556909,
+    "name": {
+      "en": "sindresorhus/awesome",
+      "zh-CN": "sindresorhus/awesome (GitHub ⭐556909)",
+      "zh-TW": "sindresorhus/awesome (GitHub ⭐556909)"
+    },
+    "desc": {
+      "en": "😎 Awesome lists about all kinds of interesting topics [NOTE: Pull requests are temporarily disabled until I have a chance to catch up with the existin",
+      "zh-CN": "😎 Awesome lists about all kinds of interesting topics [NOTE: Pull requests are temporarily disabled until I have a chance to catch up with the existin | GitHub 556909+ Stars 开源项目",
+      "zh-TW": "😎 Awesome lists about all kinds of interesting topics [NOTE: Pull requests are temporarily disabled until I have a chance to catch up with the existin | GitHub 556909+ Stars 開源項目"
+    },
+    "category": "github-tools",
+    "source": "auto"
+  },
+  {
+    "id": "gh-public-apis-public-apis",
+    "type": "digital",
+    "image": "https://www.slowbuild.top/images/default-tool.png",
+    "icon": "🖥️",
+    "price": 0,
+    "buyLink": "https://github.com/public-apis/public-apis",
+    "github": "public-apis/public-apis",
+    "github_stars": 505952,
+    "name": {
+      "en": "public-apis/public-apis",
+      "zh-CN": "public-apis/public-apis (GitHub ⭐505952)",
+      "zh-TW": "public-apis/public-apis (GitHub ⭐505952)"
+    },
+    "desc": {
+      "en": "A collective list of free APIs",
+      "zh-CN": "A collective list of free APIs | GitHub 505952+ Stars 开源项目",
+      "zh-TW": "A collective list of free APIs | GitHub 505952+ Stars 開源項目"
+    },
+    "category": "github-tools",
+    "source": "auto"
+  },
+  {
+    "id": "gh-dodaios-dodaios",
+    "type": "digital",
+    "image": "https://www.slowbuild.top/images/default-tool.png",
+    "icon": "🔮",
+    "price": 0,
+    "buyLink": "https://github.com/Dodaios/Dodaios",
+    "github": "Dodaios/Dodaios",
+    "github_stars": 500,
+    "name": {
+      "en": "Dodaios/Dodaios",
+      "zh-CN": "Dodaios/Dodaios (GitHub ⭐500)",
+      "zh-TW": "Dodaios/Dodaios (GitHub ⭐500)"
+    },
+    "desc": {
+      "en": "Stop being the copy-paste glue between your AI tools. Local open-source desktop assistant & Agentic IDE for 10 coding agents, voice, verified diffs & ",
+      "zh-CN": "Stop being the copy-paste glue between your AI tools. Local open-source desktop assistant & Agentic IDE for 10 coding agents, voice, verified diffs &  | GitHub 500+ Stars 开源项目",
+      "zh-TW": "Stop being the copy-paste glue between your AI tools. Local open-source desktop assistant & Agentic IDE for 10 coding agents, voice, verified diffs &  | GitHub 500+ Stars 開源項目"
+    },
+    "category": "github-tools",
+    "source": "auto"
+  },
+  {
+    "id": "gh-mediacutlet-pocket-tank",
+    "type": "digital",
+    "image": "https://www.slowbuild.top/images/default-tool.png",
+    "icon": "🚀",
+    "price": 0,
+    "buyLink": "https://github.com/mediacutlet/pocket-tank",
+    "github": "mediacutlet/pocket-tank",
+    "github_stars": 500,
+    "name": {
+      "en": "mediacutlet/pocket-tank",
+      "zh-CN": "mediacutlet/pocket-tank (GitHub ⭐500)",
+      "zh-TW": "mediacutlet/pocket-tank (GitHub ⭐500)"
+    },
+    "desc": {
+      "en": "A 14M-parameter LLM keeps a virtual fish tank alive on an $8 ESP32-S3 — distilled from a 26B teacher into 7.56 MB, no network.",
+      "zh-CN": "A 14M-parameter LLM keeps a virtual fish tank alive on an $8 ESP32-S3 — distilled from a 26B teacher into 7.56 MB, no network. | GitHub 500+ Stars 开源项目",
+      "zh-TW": "A 14M-parameter LLM keeps a virtual fish tank alive on an $8 ESP32-S3 — distilled from a 26B teacher into 7.56 MB, no network. | GitHub 500+ Stars 開源項目"
+    },
+    "category": "github-tools",
+    "source": "auto"
+  },
+  {
+    "id": "gh-binkljinokef-rea",
+    "type": "digital",
+    "image": "https://www.slowbuild.top/images/default-tool.png",
+    "icon": "📦",
+    "price": 0,
+    "buyLink": "https://github.com/binkljinokef/rea",
+    "github": "binkljinokef/rea",
+    "github_stars": 500,
+    "name": {
+      "en": "binkljinokef/rea",
+      "zh-CN": "binkljinokef/rea (GitHub ⭐500)",
+      "zh-TW": "binkljinokef/rea (GitHub ⭐500)"
+    },
+    "desc": {
+      "en": "rea: reverse engineer anything — from app behavior to native binaries, with claude-code / dsh / mcp / cli integration, Android / Linux / Windows / mac",
+      "zh-CN": "rea: reverse engineer anything — from app behavior to native binaries, with claude-code / dsh / mcp / cli integration, Android / Linux / Windows / mac | GitHub 500+ Stars 开源项目",
+      "zh-TW": "rea: reverse engineer anything — from app behavior to native binaries, with claude-code / dsh / mcp / cli integration, Android / Linux / Windows / mac | GitHub 500+ Stars 開源項目"
+    },
+    "category": "github-tools",
+    "source": "auto"
+  },
+  {
     "id": "gh-morluto-rea",
     "type": "digital",
     "image": "https://www.slowbuild.top/images/default-tool.png",
@@ -5633,138 +5765,6 @@
       "en": "antirecall for macos wechat 4 or later",
       "zh-CN": "antirecall for macos wechat 4 or later | GitHub 500+ Stars 开源项目",
       "zh-TW": "antirecall for macos wechat 4 or later | GitHub 500+ Stars 開源項目"
-    },
-    "category": "github-tools",
-    "source": "auto"
-  },
-  {
-    "id": "gh-blessonism-grok-icon-study",
-    "type": "digital",
-    "image": "https://www.slowbuild.top/images/default-tool.png",
-    "icon": "⚙️",
-    "price": 0,
-    "buyLink": "https://github.com/blessonism/grok-icon-study",
-    "github": "blessonism/grok-icon-study",
-    "github_stars": 500,
-    "name": {
-      "en": "blessonism/grok-icon-study",
-      "zh-CN": "blessonism/grok-icon-study (GitHub ⭐500)",
-      "zh-TW": "blessonism/grok-icon-study (GitHub ⭐500)"
-    },
-    "desc": {
-      "en": "Unofficial spring-driven character engine study. Geometry and third-party assets are not included.",
-      "zh-CN": "Unofficial spring-driven character engine study. Geometry and third-party assets are not included. | GitHub 500+ Stars 开源项目",
-      "zh-TW": "Unofficial spring-driven character engine study. Geometry and third-party assets are not included. | GitHub 500+ Stars 開源項目"
-    },
-    "category": "github-tools",
-    "source": "auto"
-  },
-  {
-    "id": "gh-openrobokit-robokit",
-    "type": "digital",
-    "image": "https://www.slowbuild.top/images/default-tool.png",
-    "icon": "🔮",
-    "price": 0,
-    "buyLink": "https://github.com/openrobokit/robokit",
-    "github": "openrobokit/robokit",
-    "github_stars": 500,
-    "name": {
-      "en": "openrobokit/robokit",
-      "zh-CN": "openrobokit/robokit (GitHub ⭐500)",
-      "zh-TW": "openrobokit/robokit (GitHub ⭐500)"
-    },
-    "desc": {
-      "en": "A high-performance, general-purpose toolkit for versatile robotic tasks.",
-      "zh-CN": "A high-performance, general-purpose toolkit for versatile robotic tasks. | GitHub 500+ Stars 开源项目",
-      "zh-TW": "A high-performance, general-purpose toolkit for versatile robotic tasks. | GitHub 500+ Stars 開源項目"
-    },
-    "category": "github-tools",
-    "source": "auto"
-  },
-  {
-    "id": "gh-sharkdp-fd",
-    "type": "digital",
-    "image": "https://www.slowbuild.top/images/default-tool.png",
-    "icon": "🚀",
-    "price": 0,
-    "buyLink": "https://github.com/sharkdp/fd",
-    "github": "sharkdp/fd",
-    "github_stars": 45456,
-    "name": {
-      "en": "sharkdp/fd",
-      "zh-CN": "sharkdp/fd (GitHub ⭐45456)",
-      "zh-TW": "sharkdp/fd (GitHub ⭐45456)"
-    },
-    "desc": {
-      "en": "A simple, fast and user-friendly alternative to 'find'",
-      "zh-CN": "A simple, fast and user-friendly alternative to 'find' | GitHub 45456+ Stars 开源项目",
-      "zh-TW": "A simple, fast and user-friendly alternative to 'find' | GitHub 45456+ Stars 開源項目"
-    },
-    "category": "github-tools",
-    "source": "auto"
-  },
-  {
-    "id": "gh-aykutsarac-jsoncrackcom",
-    "type": "digital",
-    "image": "https://www.slowbuild.top/images/default-tool.png",
-    "icon": "🛠️",
-    "price": 0,
-    "buyLink": "https://github.com/AykutSarac/jsoncrack.com",
-    "github": "AykutSarac/jsoncrack.com",
-    "github_stars": 44732,
-    "name": {
-      "en": "AykutSarac/jsoncrack.com",
-      "zh-CN": "AykutSarac/jsoncrack.com (GitHub ⭐44732)",
-      "zh-TW": "AykutSarac/jsoncrack.com (GitHub ⭐44732)"
-    },
-    "desc": {
-      "en": "✨ Innovative and open-source visualization application that transforms various data formats, such as JSON, YAML, XML and CSV into interactive graphs.",
-      "zh-CN": "✨ Innovative and open-source visualization application that transforms various data formats, such as JSON, YAML, XML and CSV into interactive graphs. | GitHub 44732+ Stars 开源项目",
-      "zh-TW": "✨ Innovative and open-source visualization application that transforms various data formats, such as JSON, YAML, XML and CSV into interactive graphs. | GitHub 44732+ Stars 開源項目"
-    },
-    "category": "github-tools",
-    "source": "auto"
-  },
-  {
-    "id": "gh-gyulyvgc-sniffnet",
-    "type": "digital",
-    "image": "https://www.slowbuild.top/images/default-tool.png",
-    "icon": "🔧",
-    "price": 0,
-    "buyLink": "https://github.com/GyulyVGC/sniffnet",
-    "github": "GyulyVGC/sniffnet",
-    "github_stars": 44049,
-    "name": {
-      "en": "GyulyVGC/sniffnet",
-      "zh-CN": "GyulyVGC/sniffnet (GitHub ⭐44049)",
-      "zh-TW": "GyulyVGC/sniffnet (GitHub ⭐44049)"
-    },
-    "desc": {
-      "en": "Comfortably monitor your network traffic 🕵️‍♂️",
-      "zh-CN": "Comfortably monitor your network traffic 🕵️‍♂️ | GitHub 44049+ Stars 开源项目",
-      "zh-TW": "Comfortably monitor your network traffic 🕵️‍♂️ | GitHub 44049+ Stars 開源項目"
-    },
-    "category": "github-tools",
-    "source": "auto"
-  },
-  {
-    "id": "gh-corentinth-it-tools",
-    "type": "digital",
-    "image": "https://www.slowbuild.top/images/default-tool.png",
-    "icon": "🛠️",
-    "price": 0,
-    "buyLink": "https://github.com/CorentinTh/it-tools",
-    "github": "CorentinTh/it-tools",
-    "github_stars": 41531,
-    "name": {
-      "en": "CorentinTh/it-tools",
-      "zh-CN": "CorentinTh/it-tools (GitHub ⭐41531)",
-      "zh-TW": "CorentinTh/it-tools (GitHub ⭐41531)"
-    },
-    "desc": {
-      "en": "Collection of handy online tools for developers, with great UX.",
-      "zh-CN": "Collection of handy online tools for developers, with great UX. | GitHub 41531+ Stars 开源项目",
-      "zh-TW": "Collection of handy online tools for developers, with great UX. | GitHub 41531+ Stars 開源項目"
     },
     "category": "github-tools",
     "source": "auto"
