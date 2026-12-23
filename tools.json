@@ -4,7 +4,7 @@
     "description": "Master programming by recreating your favorite technologies from scratch.",
     "url": "https://github.com/codecrafters-io/build-your-own-x",
     "homepage": "https://codecrafters.io",
-    "stars": 570567,
+    "stars": 570778,
     "language": "Markdown",
     "topics": [
       "awesome-list",
@@ -14,14 +14,14 @@
       "tutorial-exercises"
     ],
     "source": "hot",
-    "updated": "2026-12-22T22:46:55Z"
+    "updated": "2026-12-23T22:53:34Z"
   },
   {
     "name": "sindresorhus/awesome",
     "description": "😎 Awesome lists about all kinds of interesting topics [NOTE: Pull requests are temporarily disabled until I have a chanc",
     "url": "https://github.com/sindresorhus/awesome",
     "homepage": "",
-    "stars": 556909,
+    "stars": 557464,
     "language": "",
     "topics": [
       "awesome",
@@ -31,14 +31,14 @@
       "unicorns"
     ],
     "source": "hot",
-    "updated": "2026-12-22T22:59:54Z"
+    "updated": "2026-12-23T22:59:43Z"
   },
   {
     "name": "morluto/rea",
     "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:      ",
     "url": "https://github.com/morluto/rea",
     "homepage": "https://rea.tools",
-    "stars": 507845,
+    "stars": 508910,
     "language": "TypeScript",
     "topics": [
       "agent-skills",
@@ -48,14 +48,14 @@
       "cli"
     ],
     "source": "hot",
-    "updated": "2026-12-22T22:57:40Z"
+    "updated": "2026-12-23T22:53:41Z"
   },
   {
     "name": "public-apis/public-apis",
     "description": "A collective list of free APIs",
     "url": "https://github.com/public-apis/public-apis",
     "homepage": "https://APILayer.com/?utm_source=Github&utm_medium=Referral&utm_campaign=Public-apis-repo",
-    "stars": 505952,
+    "stars": 506076,
     "language": "Python",
     "topics": [
       "api",
@@ -65,14 +65,14 @@
       "free"
     ],
     "source": "hot",
-    "updated": "2026-12-22T22:31:20Z"
+    "updated": "2026-12-23T22:27:59Z"
   },
   {
     "name": "freeCodeCamp/freeCodeCamp",
     "description": "freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free.",
     "url": "https://github.com/freeCodeCamp/freeCodeCamp",
     "homepage": "https://contribute.freecodecamp.org",
-    "stars": 460502,
+    "stars": 460534,
     "language": "TypeScript",
     "topics": [
       "careers",
@@ -82,14 +82,14 @@
       "d3"
     ],
     "source": "hot",
-    "updated": "2026-12-22T22:45:08Z"
+    "updated": "2026-12-23T22:30:26Z"
   },
   {
     "name": "sharkdp/bat",
     "description": "A cat(1) clone with wings.",
     "url": "https://github.com/sharkdp/bat",
     "homepage": "",
-    "stars": 61950,
+    "stars": 61855,
     "language": "Rust",
     "topics": [
       "cli",
@@ -99,14 +99,14 @@
       "rust"
     ],
     "source": "tool",
-    "updated": "2026-12-22T22:02:53Z"
+    "updated": "2026-12-23T21:56:30Z"
   },
   {
     "name": "sharkdp/fd",
     "description": "A simple, fast and user-friendly alternative to 'find'",
     "url": "https://github.com/sharkdp/fd",
     "homepage": "",
-    "stars": 45539,
+    "stars": 45560,
     "language": "Rust",
     "topics": [
       "cli",
@@ -116,14 +116,14 @@
       "regex"
     ],
     "source": "tool",
-    "updated": "2026-12-22T22:48:12Z"
+    "updated": "2026-12-23T21:33:31Z"
   },
   {
     "name": "AykutSarac/jsoncrack.com",
     "description": "✨ Innovative and open-source visualization application that transforms various data formats, such as JSON, YAML, XML and",
     "url": "https://github.com/AykutSarac/jsoncrack.com",
     "homepage": "https://jsoncrack.com/",
-    "stars": 44730,
+    "stars": 44733,
     "language": "TypeScript",
     "topics": [
       "csv",
@@ -133,14 +133,14 @@
       "nextjs"
     ],
     "source": "tool",
-    "updated": "2026-12-22T20:40:53Z"
+    "updated": "2026-12-23T22:23:29Z"
   },
   {
     "name": "GyulyVGC/sniffnet",
     "description": "Comfortably monitor your network traffic 🕵️‍♂️",
     "url": "https://github.com/GyulyVGC/sniffnet",
     "homepage": "https://sniffnet.app",
-    "stars": 44157,
+    "stars": 44177,
     "language": "Rust",
     "topics": [
       "app",
@@ -150,14 +150,14 @@
       "iced"
     ],
     "source": "tool",
-    "updated": "2026-12-22T20:26:32Z"
+    "updated": "2026-12-23T22:58:32Z"
   },
   {
     "name": "CorentinTh/it-tools",
     "description": "Collection of handy online tools for developers, with great UX. ",
     "url": "https://github.com/CorentinTh/it-tools",
     "homepage": "https://it-tools.tech",
-    "stars": 41552,
+    "stars": 41565,
     "language": "Vue",
     "topics": [
       "converter",
@@ -167,69 +167,75 @@
       "javascript"
     ],
     "source": "tool",
-    "updated": "2026-12-22T22:39:50Z"
+    "updated": "2026-12-23T14:13:03Z"
   },
   {
-    "name": "Dodaios/Dodaios",
-    "description": "Stop being the copy-paste glue between your AI tools. Local open-source desktop assistant & Agentic IDE for 10 coding ag",
-    "url": "https://github.com/Dodaios/Dodaios",
-    "homepage": "https://dodaios.ai",
-    "stars": 500,
-    "language": "Python",
-    "topics": [
-      "agent-orchestration",
-      "agentic-ide",
-      "ai-agent",
-      "ai-agents",
-      "ai-coding-assistant"
-    ],
-    "source": "new",
-    "updated": "2026-12-22T20:54:55Z"
-  },
-  {
-    "name": "Chozzc/Lujie-Careerkit",
-    "description": "An AI-powered career workspace from resume editing to offer acceptance, covering resume editing, JD matching, applicatio",
-    "url": "https://github.com/Chozzc/Lujie-Careerkit",
-    "homepage": "https://lujie.chozzc.dev/",
+    "name": "fayazara/robot-heads",
+    "description": "Animated 3D robot heads for React: TV-headed bots with LED faces that show what your agent is doing.",
+    "url": "https://github.com/fayazara/robot-heads",
+    "homepage": "https://robot-heads.fayaz.workers.dev",
     "stars": 500,
     "language": "TypeScript",
-    "topics": [],
-    "source": "new",
-    "updated": "2026-12-21T02:18:43Z"
-  },
-  {
-    "name": "mediacutlet/pocket-tank",
-    "description": "A 14M-parameter LLM keeps a virtual fish tank alive on an $8 ESP32-S3 — distilled from a 26B teacher into 7.56 MB, no ne",
-    "url": "https://github.com/mediacutlet/pocket-tank",
-    "homepage": "https://pocketank.com",
-    "stars": 500,
-    "language": "C",
     "topics": [
-      "distillation",
-      "embedded",
-      "esp32",
-      "llama2c",
-      "llm"
+      "ai-agents",
+      "animation",
+      "avatar",
+      "canvas",
+      "react"
     ],
     "source": "new",
-    "updated": "2026-12-22T13:01:14Z"
+    "updated": "2026-12-23T04:20:02Z"
   },
   {
-    "name": "binkljinokef/rea",
-    "description": "rea: reverse engineer anything — from app behavior to native binaries, with claude-code / dsh / mcp / cli integration, A",
-    "url": "https://github.com/binkljinokef/rea",
-    "homepage": "https://binkljinokef.github.io/rea/",
+    "name": "jankeesvw/omarchy-meeting-recorder",
+    "description": "Record meetings on Omarchy: mic and computer audio as two tracks, transcribed on your own machine, with speakers, chapte",
+    "url": "https://github.com/jankeesvw/omarchy-meeting-recorder",
+    "homepage": "",
+    "stars": 500,
+    "language": "Rust",
+    "topics": [
+      "gtk4",
+      "hyprland",
+      "libadwaita",
+      "meeting-recorder",
+      "omarchy"
+    ],
+    "source": "new",
+    "updated": "2026-12-23T22:40:57Z"
+  },
+  {
+    "name": "Jaasssoooonnnnn/FirstLight_CR",
+    "description": "Offline Clash Royale AI research: native simulation, imitation learning, PPO, and interactive evaluation.",
+    "url": "https://github.com/Jaasssoooonnnnn/FirstLight_CR",
+    "homepage": "",
     "stars": 500,
     "language": "Python",
     "topics": [
-      "agent-skills",
-      "claude-code",
-      "cli",
-      "dsh-plugin",
-      "mcp"
+      "ai",
+      "deep-learning",
+      "imitation-learning",
+      "reinforcement-learning",
+      "self-play"
     ],
     "source": "new",
-    "updated": "2026-12-22T20:37:55Z"
+    "updated": "2026-12-23T15:36:14Z"
+  },
+  {
+    "name": "boxd-sh/virtax",
+    "description": "Fast microVMs with orchestration, storage and networking under one API.",
+    "url": "https://github.com/boxd-sh/virtax",
+    "homepage": "https://virtax.dev",
+    "stars": 500,
+    "language": "Rust",
+    "topics": [
+      "bare-metal",
+      "cloud-infrastructure",
+      "copy-on-write",
+      "hypervisor",
+      "infrastructure"
+    ],
+    "source": "new",
+    "updated": "2026-12-23T21:01:23Z"
   },
   {
     "name": "llamaboi55/DragShift",

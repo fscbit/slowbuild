@@ -5440,6 +5440,182 @@
     "category": "bundle"
   },
   {
+    "id": "gh-sharkdp-fd",
+    "type": "digital",
+    "image": "https://www.slowbuild.top/images/default-tool.png",
+    "icon": "🔮",
+    "price": 0,
+    "buyLink": "https://github.com/sharkdp/fd",
+    "github": "sharkdp/fd",
+    "github_stars": 45560,
+    "name": {
+      "en": "sharkdp/fd",
+      "zh-CN": "sharkdp/fd (GitHub ⭐45560)",
+      "zh-TW": "sharkdp/fd (GitHub ⭐45560)"
+    },
+    "desc": {
+      "en": "A simple, fast and user-friendly alternative to 'find'",
+      "zh-CN": "A simple, fast and user-friendly alternative to 'find' | GitHub 45560+ Stars 开源项目",
+      "zh-TW": "A simple, fast and user-friendly alternative to 'find' | GitHub 45560+ Stars 開源項目"
+    },
+    "category": "github-tools",
+    "source": "auto"
+  },
+  {
+    "id": "gh-aykutsarac-jsoncrackcom",
+    "type": "digital",
+    "image": "https://www.slowbuild.top/images/default-tool.png",
+    "icon": "⚙️",
+    "price": 0,
+    "buyLink": "https://github.com/AykutSarac/jsoncrack.com",
+    "github": "AykutSarac/jsoncrack.com",
+    "github_stars": 44733,
+    "name": {
+      "en": "AykutSarac/jsoncrack.com",
+      "zh-CN": "AykutSarac/jsoncrack.com (GitHub ⭐44733)",
+      "zh-TW": "AykutSarac/jsoncrack.com (GitHub ⭐44733)"
+    },
+    "desc": {
+      "en": "✨ Innovative and open-source visualization application that transforms various data formats, such as JSON, YAML, XML and CSV into interactive graphs.",
+      "zh-CN": "✨ Innovative and open-source visualization application that transforms various data formats, such as JSON, YAML, XML and CSV into interactive graphs. | GitHub 44733+ Stars 开源项目",
+      "zh-TW": "✨ Innovative and open-source visualization application that transforms various data formats, such as JSON, YAML, XML and CSV into interactive graphs. | GitHub 44733+ Stars 開源項目"
+    },
+    "category": "github-tools",
+    "source": "auto"
+  },
+  {
+    "id": "gh-gyulyvgc-sniffnet",
+    "type": "digital",
+    "image": "https://www.slowbuild.top/images/default-tool.png",
+    "icon": "🚀",
+    "price": 0,
+    "buyLink": "https://github.com/GyulyVGC/sniffnet",
+    "github": "GyulyVGC/sniffnet",
+    "github_stars": 44177,
+    "name": {
+      "en": "GyulyVGC/sniffnet",
+      "zh-CN": "GyulyVGC/sniffnet (GitHub ⭐44177)",
+      "zh-TW": "GyulyVGC/sniffnet (GitHub ⭐44177)"
+    },
+    "desc": {
+      "en": "Comfortably monitor your network traffic 🕵️‍♂️",
+      "zh-CN": "Comfortably monitor your network traffic 🕵️‍♂️ | GitHub 44177+ Stars 开源项目",
+      "zh-TW": "Comfortably monitor your network traffic 🕵️‍♂️ | GitHub 44177+ Stars 開源項目"
+    },
+    "category": "github-tools",
+    "source": "auto"
+  },
+  {
+    "id": "gh-corentinth-it-tools",
+    "type": "digital",
+    "image": "https://www.slowbuild.top/images/default-tool.png",
+    "icon": "🚀",
+    "price": 0,
+    "buyLink": "https://github.com/CorentinTh/it-tools",
+    "github": "CorentinTh/it-tools",
+    "github_stars": 41565,
+    "name": {
+      "en": "CorentinTh/it-tools",
+      "zh-CN": "CorentinTh/it-tools (GitHub ⭐41565)",
+      "zh-TW": "CorentinTh/it-tools (GitHub ⭐41565)"
+    },
+    "desc": {
+      "en": "Collection of handy online tools for developers, with great UX.",
+      "zh-CN": "Collection of handy online tools for developers, with great UX. | GitHub 41565+ Stars 开源项目",
+      "zh-TW": "Collection of handy online tools for developers, with great UX. | GitHub 41565+ Stars 開源項目"
+    },
+    "category": "github-tools",
+    "source": "auto"
+  },
+  {
+    "id": "gh-fayazara-robot-heads",
+    "type": "digital",
+    "image": "https://www.slowbuild.top/images/default-tool.png",
+    "icon": "🔧",
+    "price": 0,
+    "buyLink": "https://github.com/fayazara/robot-heads",
+    "github": "fayazara/robot-heads",
+    "github_stars": 500,
+    "name": {
+      "en": "fayazara/robot-heads",
+      "zh-CN": "fayazara/robot-heads (GitHub ⭐500)",
+      "zh-TW": "fayazara/robot-heads (GitHub ⭐500)"
+    },
+    "desc": {
+      "en": "Animated 3D robot heads for React: TV-headed bots with LED faces that show what your agent is doing.",
+      "zh-CN": "Animated 3D robot heads for React: TV-headed bots with LED faces that show what your agent is doing. | GitHub 500+ Stars 开源项目",
+      "zh-TW": "Animated 3D robot heads for React: TV-headed bots with LED faces that show what your agent is doing. | GitHub 500+ Stars 開源項目"
+    },
+    "category": "github-tools",
+    "source": "auto"
+  },
+  {
+    "id": "gh-jankeesvw-omarchy-meeting-reco",
+    "type": "digital",
+    "image": "https://www.slowbuild.top/images/default-tool.png",
+    "icon": "📦",
+    "price": 0,
+    "buyLink": "https://github.com/jankeesvw/omarchy-meeting-recorder",
+    "github": "jankeesvw/omarchy-meeting-recorder",
+    "github_stars": 500,
+    "name": {
+      "en": "jankeesvw/omarchy-meeting-recorder",
+      "zh-CN": "jankeesvw/omarchy-meeting-recorder (GitHub ⭐500)",
+      "zh-TW": "jankeesvw/omarchy-meeting-recorder (GitHub ⭐500)"
+    },
+    "desc": {
+      "en": "Record meetings on Omarchy: mic and computer audio as two tracks, transcribed on your own machine, with speakers, chapters and a player.",
+      "zh-CN": "Record meetings on Omarchy: mic and computer audio as two tracks, transcribed on your own machine, with speakers, chapters and a player. | GitHub 500+ Stars 开源项目",
+      "zh-TW": "Record meetings on Omarchy: mic and computer audio as two tracks, transcribed on your own machine, with speakers, chapters and a player. | GitHub 500+ Stars 開源項目"
+    },
+    "category": "github-tools",
+    "source": "auto"
+  },
+  {
+    "id": "gh-jaasssoooonnnnn-firstlightcr",
+    "type": "digital",
+    "image": "https://www.slowbuild.top/images/default-tool.png",
+    "icon": "⚡",
+    "price": 0,
+    "buyLink": "https://github.com/Jaasssoooonnnnn/FirstLight_CR",
+    "github": "Jaasssoooonnnnn/FirstLight_CR",
+    "github_stars": 500,
+    "name": {
+      "en": "Jaasssoooonnnnn/FirstLight_CR",
+      "zh-CN": "Jaasssoooonnnnn/FirstLight_CR (GitHub ⭐500)",
+      "zh-TW": "Jaasssoooonnnnn/FirstLight_CR (GitHub ⭐500)"
+    },
+    "desc": {
+      "en": "Offline Clash Royale AI research: native simulation, imitation learning, PPO, and interactive evaluation.",
+      "zh-CN": "Offline Clash Royale AI research: native simulation, imitation learning, PPO, and interactive evaluation. | GitHub 500+ Stars 开源项目",
+      "zh-TW": "Offline Clash Royale AI research: native simulation, imitation learning, PPO, and interactive evaluation. | GitHub 500+ Stars 開源項目"
+    },
+    "category": "github-tools",
+    "source": "auto"
+  },
+  {
+    "id": "gh-boxd-sh-virtax",
+    "type": "digital",
+    "image": "https://www.slowbuild.top/images/default-tool.png",
+    "icon": "🔧",
+    "price": 0,
+    "buyLink": "https://github.com/boxd-sh/virtax",
+    "github": "boxd-sh/virtax",
+    "github_stars": 500,
+    "name": {
+      "en": "boxd-sh/virtax",
+      "zh-CN": "boxd-sh/virtax (GitHub ⭐500)",
+      "zh-TW": "boxd-sh/virtax (GitHub ⭐500)"
+    },
+    "desc": {
+      "en": "Fast microVMs with orchestration, storage and networking under one API.",
+      "zh-CN": "Fast microVMs with orchestration, storage and networking under one API. | GitHub 500+ Stars 开源项目",
+      "zh-TW": "Fast microVMs with orchestration, storage and networking under one API. | GitHub 500+ Stars 開源項目"
+    },
+    "category": "github-tools",
+    "source": "auto"
+  },
+  {
     "id": "gh-codecrafters-io-build-your-own",
     "type": "digital",
     "image": "https://www.slowbuild.top/images/default-tool.png",
@@ -5589,182 +5765,6 @@
       "en": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg",
       "zh-CN": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg | GitHub 506752+ Stars 开源项目",
       "zh-TW": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg | GitHub 506752+ Stars 開源項目"
-    },
-    "category": "github-tools",
-    "source": "auto"
-  },
-  {
-    "id": "gh-sharkdp-bat",
-    "type": "digital",
-    "image": "https://www.slowbuild.top/images/default-tool.png",
-    "icon": "🎯",
-    "price": 0,
-    "buyLink": "https://github.com/sharkdp/bat",
-    "github": "sharkdp/bat",
-    "github_stars": 61924,
-    "name": {
-      "en": "sharkdp/bat",
-      "zh-CN": "sharkdp/bat (GitHub ⭐61924)",
-      "zh-TW": "sharkdp/bat (GitHub ⭐61924)"
-    },
-    "desc": {
-      "en": "A cat(1) clone with wings.",
-      "zh-CN": "A cat(1) clone with wings. | GitHub 61924+ Stars 开源项目",
-      "zh-TW": "A cat(1) clone with wings. | GitHub 61924+ Stars 開源項目"
-    },
-    "category": "github-tools",
-    "source": "auto"
-  },
-  {
-    "id": "gh-chozzc-lujie-careerkit",
-    "type": "digital",
-    "image": "https://www.slowbuild.top/images/default-tool.png",
-    "icon": "📦",
-    "price": 0,
-    "buyLink": "https://github.com/Chozzc/Lujie-Careerkit",
-    "github": "Chozzc/Lujie-Careerkit",
-    "github_stars": 500,
-    "name": {
-      "en": "Chozzc/Lujie-Careerkit",
-      "zh-CN": "Chozzc/Lujie-Careerkit (GitHub ⭐500)",
-      "zh-TW": "Chozzc/Lujie-Careerkit (GitHub ⭐500)"
-    },
-    "desc": {
-      "en": "An AI-powered career workspace from resume editing to offer acceptance, covering resume editing, JD matching, application tracking, mock interviews, a",
-      "zh-CN": "An AI-powered career workspace from resume editing to offer acceptance, covering resume editing, JD matching, application tracking, mock interviews, a | GitHub 500+ Stars 开源项目",
-      "zh-TW": "An AI-powered career workspace from resume editing to offer acceptance, covering resume editing, JD matching, application tracking, mock interviews, a | GitHub 500+ Stars 開源項目"
-    },
-    "category": "github-tools",
-    "source": "auto"
-  },
-  {
-    "id": "gh-llamaboi55-dragshift",
-    "type": "digital",
-    "image": "https://www.slowbuild.top/images/default-tool.png",
-    "icon": "🖥️",
-    "price": 0,
-    "buyLink": "https://github.com/llamaboi55/DragShift",
-    "github": "llamaboi55/DragShift",
-    "github_stars": 500,
-    "name": {
-      "en": "llamaboi55/DragShift",
-      "zh-CN": "llamaboi55/DragShift (GitHub ⭐500)",
-      "zh-TW": "llamaboi55/DragShift (GitHub ⭐500)"
-    },
-    "desc": {
-      "en": "Convert and edit files with a liquid-glass radial menu: start dragging a file, press Shift, drop it on a slice. Windows, Mac and Linux.",
-      "zh-CN": "Convert and edit files with a liquid-glass radial menu: start dragging a file, press Shift, drop it on a slice. Windows, Mac and Linux. | GitHub 500+ Stars 开源项目",
-      "zh-TW": "Convert and edit files with a liquid-glass radial menu: start dragging a file, press Shift, drop it on a slice. Windows, Mac and Linux. | GitHub 500+ Stars 開源項目"
-    },
-    "category": "github-tools",
-    "source": "auto"
-  },
-  {
-    "id": "gh-claycui828-asu-resume-skills",
-    "type": "digital",
-    "image": "https://www.slowbuild.top/images/default-tool.png",
-    "icon": "💡",
-    "price": 0,
-    "buyLink": "https://github.com/Claycui828/ASu-resume-skills",
-    "github": "Claycui828/ASu-resume-skills",
-    "github_stars": 500,
-    "name": {
-      "en": "Claycui828/ASu-resume-skills",
-      "zh-CN": "Claycui828/ASu-resume-skills (GitHub ⭐500)",
-      "zh-TW": "Claycui828/ASu-resume-skills (GitHub ⭐500)"
-    },
-    "desc": {
-      "en": "阿酥式高密度技术履历生成与证据优先简历审计",
-      "zh-CN": "阿酥式高密度技术履历生成与证据优先简历审计 | GitHub 500+ Stars 开源项目",
-      "zh-TW": "阿酥式高密度技术履历生成与证据优先简历审计 | GitHub 500+ Stars 開源項目"
-    },
-    "category": "github-tools",
-    "source": "auto"
-  },
-  {
-    "id": "gh-alchaincyf-huashu-excel",
-    "type": "digital",
-    "image": "https://www.slowbuild.top/images/default-tool.png",
-    "icon": "🔧",
-    "price": 0,
-    "buyLink": "https://github.com/alchaincyf/huashu-excel",
-    "github": "alchaincyf/huashu-excel",
-    "github_stars": 500,
-    "name": {
-      "en": "alchaincyf/huashu-excel",
-      "zh-CN": "alchaincyf/huashu-excel (GitHub ⭐500)",
-      "zh-TW": "alchaincyf/huashu-excel (GitHub ⭐500)"
-    },
-    "desc": {
-      "en": "数据分析与 Excel 全流程 skill：体检脏表、清洗、对齐需求、分析、对账、交付。让 AI 算出来的数字经得起追问。跨 agent 通用，依赖仅 openpyxl。",
-      "zh-CN": "数据分析与 Excel 全流程 skill：体检脏表、清洗、对齐需求、分析、对账、交付。让 AI 算出来的数字经得起追问。跨 agent 通用，依赖仅 openpyxl。 | GitHub 500+ Stars 开源项目",
-      "zh-TW": "数据分析与 Excel 全流程 skill：体检脏表、清洗、对齐需求、分析、对账、交付。让 AI 算出来的数字经得起追问。跨 agent 通用，依赖仅 openpyxl。 | GitHub 500+ Stars 開源項目"
-    },
-    "category": "github-tools",
-    "source": "auto"
-  },
-  {
-    "id": "gh-freecodecamp-freecodecamp",
-    "type": "digital",
-    "image": "https://www.slowbuild.top/images/default-tool.png",
-    "icon": "🖥️",
-    "price": 0,
-    "buyLink": "https://github.com/freeCodeCamp/freeCodeCamp",
-    "github": "freeCodeCamp/freeCodeCamp",
-    "github_stars": 460427,
-    "name": {
-      "en": "freeCodeCamp/freeCodeCamp",
-      "zh-CN": "freeCodeCamp/freeCodeCamp (GitHub ⭐460427)",
-      "zh-TW": "freeCodeCamp/freeCodeCamp (GitHub ⭐460427)"
-    },
-    "desc": {
-      "en": "freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free.",
-      "zh-CN": "freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free. | GitHub 460427+ Stars 开源项目",
-      "zh-TW": "freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free. | GitHub 460427+ Stars 開源項目"
-    },
-    "category": "github-tools",
-    "source": "auto"
-  },
-  {
-    "id": "gh-cosmicstack-labs-mercury-agent",
-    "type": "digital",
-    "image": "https://www.slowbuild.top/images/default-tool.png",
-    "icon": "🛠️",
-    "price": 0,
-    "buyLink": "https://github.com/cosmicstack-labs/mercury-agent-skills",
-    "github": "cosmicstack-labs/mercury-agent-skills",
-    "github_stars": 500,
-    "name": {
-      "en": "cosmicstack-labs/mercury-agent-skills",
-      "zh-CN": "cosmicstack-labs/mercury-agent-skills (GitHub ⭐500)",
-      "zh-TW": "cosmicstack-labs/mercury-agent-skills (GitHub ⭐500)"
-    },
-    "desc": {
-      "en": "A curated registry of reusable Mercury Agent, Open Claw or Hermes Agent skills designed for real developer workflows, persistent memory, and token-eff",
-      "zh-CN": "A curated registry of reusable Mercury Agent, Open Claw or Hermes Agent skills designed for real developer workflows, persistent memory, and token-eff | GitHub 500+ Stars 开源项目",
-      "zh-TW": "A curated registry of reusable Mercury Agent, Open Claw or Hermes Agent skills designed for real developer workflows, persistent memory, and token-eff | GitHub 500+ Stars 開源項目"
-    },
-    "category": "github-tools",
-    "source": "auto"
-  },
-  {
-    "id": "gh-fzlzjerry-wechat-antirecall",
-    "type": "digital",
-    "image": "https://www.slowbuild.top/images/default-tool.png",
-    "icon": "⚡",
-    "price": 0,
-    "buyLink": "https://github.com/fzlzjerry/wechat-antirecall",
-    "github": "fzlzjerry/wechat-antirecall",
-    "github_stars": 500,
-    "name": {
-      "en": "fzlzjerry/wechat-antirecall",
-      "zh-CN": "fzlzjerry/wechat-antirecall (GitHub ⭐500)",
-      "zh-TW": "fzlzjerry/wechat-antirecall (GitHub ⭐500)"
-    },
-    "desc": {
-      "en": "antirecall for macos wechat 4 or later",
-      "zh-CN": "antirecall for macos wechat 4 or later | GitHub 500+ Stars 开源项目",
-      "zh-TW": "antirecall for macos wechat 4 or later | GitHub 500+ Stars 開源項目"
     },
     "category": "github-tools",
     "source": "auto"
