@@ -5440,6 +5440,116 @@
     "category": "bundle"
   },
   {
+    "id": "gh-morluto-rea",
+    "type": "digital",
+    "image": "https://www.slowbuild.top/images/default-tool.png",
+    "icon": "🔧",
+    "price": 0,
+    "buyLink": "https://github.com/morluto/rea",
+    "github": "morluto/rea",
+    "github_stars": 511708,
+    "name": {
+      "en": "morluto/rea",
+      "zh-CN": "morluto/rea (GitHub ⭐511708)",
+      "zh-TW": "morluto/rea (GitHub ⭐511708)"
+    },
+    "desc": {
+      "en": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg",
+      "zh-CN": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg | GitHub 511708+ Stars 开源项目",
+      "zh-TW": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg | GitHub 511708+ Stars 開源項目"
+    },
+    "category": "github-tools",
+    "source": "auto"
+  },
+  {
+    "id": "gh-sharkdp-bat",
+    "type": "digital",
+    "image": "https://www.slowbuild.top/images/default-tool.png",
+    "icon": "💡",
+    "price": 0,
+    "buyLink": "https://github.com/sharkdp/bat",
+    "github": "sharkdp/bat",
+    "github_stars": 61911,
+    "name": {
+      "en": "sharkdp/bat",
+      "zh-CN": "sharkdp/bat (GitHub ⭐61911)",
+      "zh-TW": "sharkdp/bat (GitHub ⭐61911)"
+    },
+    "desc": {
+      "en": "A cat(1) clone with wings.",
+      "zh-CN": "A cat(1) clone with wings. | GitHub 61911+ Stars 开源项目",
+      "zh-TW": "A cat(1) clone with wings. | GitHub 61911+ Stars 開源項目"
+    },
+    "category": "github-tools",
+    "source": "auto"
+  },
+  {
+    "id": "gh-tryproduck-produck-skills",
+    "type": "digital",
+    "image": "https://www.slowbuild.top/images/default-tool.png",
+    "icon": "🖥️",
+    "price": 0,
+    "buyLink": "https://github.com/tryproduck/produck-skills",
+    "github": "tryproduck/produck-skills",
+    "github_stars": 500,
+    "name": {
+      "en": "tryproduck/produck-skills",
+      "zh-CN": "tryproduck/produck-skills (GitHub ⭐500)",
+      "zh-TW": "tryproduck/produck-skills (GitHub ⭐500)"
+    },
+    "desc": {
+      "en": "Agent skills to help you build products your users love.",
+      "zh-CN": "Agent skills to help you build products your users love. | GitHub 500+ Stars 开源项目",
+      "zh-TW": "Agent skills to help you build products your users love. | GitHub 500+ Stars 開源項目"
+    },
+    "category": "github-tools",
+    "source": "auto"
+  },
+  {
+    "id": "gh-turingsoftware-marionette",
+    "type": "digital",
+    "image": "https://www.slowbuild.top/images/default-tool.png",
+    "icon": "⚡",
+    "price": 0,
+    "buyLink": "https://github.com/TuringSoftware/Marionette",
+    "github": "TuringSoftware/Marionette",
+    "github_stars": 500,
+    "name": {
+      "en": "TuringSoftware/Marionette",
+      "zh-CN": "TuringSoftware/Marionette (GitHub ⭐500)",
+      "zh-TW": "TuringSoftware/Marionette (GitHub ⭐500)"
+    },
+    "desc": {
+      "en": "VNC and screen sharing for iOS",
+      "zh-CN": "VNC and screen sharing for iOS | GitHub 500+ Stars 开源项目",
+      "zh-TW": "VNC and screen sharing for iOS | GitHub 500+ Stars 開源項目"
+    },
+    "category": "github-tools",
+    "source": "auto"
+  },
+  {
+    "id": "gh-zcyoung2000-douban-backup",
+    "type": "digital",
+    "image": "https://www.slowbuild.top/images/default-tool.png",
+    "icon": "🖥️",
+    "price": 0,
+    "buyLink": "https://github.com/zcyoung2000/douban-backup",
+    "github": "zcyoung2000/douban-backup",
+    "github_stars": 500,
+    "name": {
+      "en": "zcyoung2000/douban-backup",
+      "zh-CN": "zcyoung2000/douban-backup (GitHub ⭐500)",
+      "zh-TW": "zcyoung2000/douban-backup (GitHub ⭐500)"
+    },
+    "desc": {
+      "en": "命令行备份豆瓣账号的书影音游剧标记（想看/在看/看过），导出为与「豆伴」结构一致的 Excel。",
+      "zh-CN": "命令行备份豆瓣账号的书影音游剧标记（想看/在看/看过），导出为与「豆伴」结构一致的 Excel。 | GitHub 500+ Stars 开源项目",
+      "zh-TW": "命令行备份豆瓣账号的书影音游剧标记（想看/在看/看过），导出为与「豆伴」结构一致的 Excel。 | GitHub 500+ Stars 開源項目"
+    },
+    "category": "github-tools",
+    "source": "auto"
+  },
+  {
     "id": "gh-freecodecamp-freecodecamp",
     "type": "digital",
     "image": "https://www.slowbuild.top/images/default-tool.png",
@@ -5655,116 +5765,6 @@
       "en": "Offline Clash Royale AI research: native simulation, imitation learning, PPO, and interactive evaluation.",
       "zh-CN": "Offline Clash Royale AI research: native simulation, imitation learning, PPO, and interactive evaluation. | GitHub 500+ Stars 开源项目",
       "zh-TW": "Offline Clash Royale AI research: native simulation, imitation learning, PPO, and interactive evaluation. | GitHub 500+ Stars 開源項目"
-    },
-    "category": "github-tools",
-    "source": "auto"
-  },
-  {
-    "id": "gh-boxd-sh-virtax",
-    "type": "digital",
-    "image": "https://www.slowbuild.top/images/default-tool.png",
-    "icon": "🔧",
-    "price": 0,
-    "buyLink": "https://github.com/boxd-sh/virtax",
-    "github": "boxd-sh/virtax",
-    "github_stars": 500,
-    "name": {
-      "en": "boxd-sh/virtax",
-      "zh-CN": "boxd-sh/virtax (GitHub ⭐500)",
-      "zh-TW": "boxd-sh/virtax (GitHub ⭐500)"
-    },
-    "desc": {
-      "en": "Fast microVMs with orchestration, storage and networking under one API.",
-      "zh-CN": "Fast microVMs with orchestration, storage and networking under one API. | GitHub 500+ Stars 开源项目",
-      "zh-TW": "Fast microVMs with orchestration, storage and networking under one API. | GitHub 500+ Stars 開源項目"
-    },
-    "category": "github-tools",
-    "source": "auto"
-  },
-  {
-    "id": "gh-codecrafters-io-build-your-own",
-    "type": "digital",
-    "image": "https://www.slowbuild.top/images/default-tool.png",
-    "icon": "📦",
-    "price": 0,
-    "buyLink": "https://github.com/codecrafters-io/build-your-own-x",
-    "github": "codecrafters-io/build-your-own-x",
-    "github_stars": 570567,
-    "name": {
-      "en": "codecrafters-io/build-your-own-x",
-      "zh-CN": "codecrafters-io/build-your-own-x (GitHub ⭐570567)",
-      "zh-TW": "codecrafters-io/build-your-own-x (GitHub ⭐570567)"
-    },
-    "desc": {
-      "en": "Master programming by recreating your favorite technologies from scratch.",
-      "zh-CN": "Master programming by recreating your favorite technologies from scratch. | GitHub 570567+ Stars 开源项目",
-      "zh-TW": "Master programming by recreating your favorite technologies from scratch. | GitHub 570567+ Stars 開源項目"
-    },
-    "category": "github-tools",
-    "source": "auto"
-  },
-  {
-    "id": "gh-sindresorhus-awesome",
-    "type": "digital",
-    "image": "https://www.slowbuild.top/images/default-tool.png",
-    "icon": "🚀",
-    "price": 0,
-    "buyLink": "https://github.com/sindresorhus/awesome",
-    "github": "sindresorhus/awesome",
-    "github_stars": 556909,
-    "name": {
-      "en": "sindresorhus/awesome",
-      "zh-CN": "sindresorhus/awesome (GitHub ⭐556909)",
-      "zh-TW": "sindresorhus/awesome (GitHub ⭐556909)"
-    },
-    "desc": {
-      "en": "😎 Awesome lists about all kinds of interesting topics [NOTE: Pull requests are temporarily disabled until I have a chance to catch up with the existin",
-      "zh-CN": "😎 Awesome lists about all kinds of interesting topics [NOTE: Pull requests are temporarily disabled until I have a chance to catch up with the existin | GitHub 556909+ Stars 开源项目",
-      "zh-TW": "😎 Awesome lists about all kinds of interesting topics [NOTE: Pull requests are temporarily disabled until I have a chance to catch up with the existin | GitHub 556909+ Stars 開源項目"
-    },
-    "category": "github-tools",
-    "source": "auto"
-  },
-  {
-    "id": "gh-public-apis-public-apis",
-    "type": "digital",
-    "image": "https://www.slowbuild.top/images/default-tool.png",
-    "icon": "🖥️",
-    "price": 0,
-    "buyLink": "https://github.com/public-apis/public-apis",
-    "github": "public-apis/public-apis",
-    "github_stars": 505952,
-    "name": {
-      "en": "public-apis/public-apis",
-      "zh-CN": "public-apis/public-apis (GitHub ⭐505952)",
-      "zh-TW": "public-apis/public-apis (GitHub ⭐505952)"
-    },
-    "desc": {
-      "en": "A collective list of free APIs",
-      "zh-CN": "A collective list of free APIs | GitHub 505952+ Stars 开源项目",
-      "zh-TW": "A collective list of free APIs | GitHub 505952+ Stars 開源項目"
-    },
-    "category": "github-tools",
-    "source": "auto"
-  },
-  {
-    "id": "gh-dodaios-dodaios",
-    "type": "digital",
-    "image": "https://www.slowbuild.top/images/default-tool.png",
-    "icon": "🔮",
-    "price": 0,
-    "buyLink": "https://github.com/Dodaios/Dodaios",
-    "github": "Dodaios/Dodaios",
-    "github_stars": 500,
-    "name": {
-      "en": "Dodaios/Dodaios",
-      "zh-CN": "Dodaios/Dodaios (GitHub ⭐500)",
-      "zh-TW": "Dodaios/Dodaios (GitHub ⭐500)"
-    },
-    "desc": {
-      "en": "Stop being the copy-paste glue between your AI tools. Local open-source desktop assistant & Agentic IDE for 10 coding agents, voice, verified diffs & ",
-      "zh-CN": "Stop being the copy-paste glue between your AI tools. Local open-source desktop assistant & Agentic IDE for 10 coding agents, voice, verified diffs &  | GitHub 500+ Stars 开源项目",
-      "zh-TW": "Stop being the copy-paste glue between your AI tools. Local open-source desktop assistant & Agentic IDE for 10 coding agents, voice, verified diffs &  | GitHub 500+ Stars 開源項目"
     },
     "category": "github-tools",
     "source": "auto"
