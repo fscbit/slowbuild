@@ -5440,6 +5440,138 @@
     "category": "bundle"
   },
   {
+    "id": "gh-codecrafters-io-build-your-own",
+    "type": "digital",
+    "image": "https://www.slowbuild.top/images/default-tool.png",
+    "icon": "🔮",
+    "price": 0,
+    "buyLink": "https://github.com/codecrafters-io/build-your-own-x",
+    "github": "codecrafters-io/build-your-own-x",
+    "github_stars": 571811,
+    "name": {
+      "en": "codecrafters-io/build-your-own-x",
+      "zh-CN": "codecrafters-io/build-your-own-x (GitHub ⭐571811)",
+      "zh-TW": "codecrafters-io/build-your-own-x (GitHub ⭐571811)"
+    },
+    "desc": {
+      "en": "Master programming by recreating your favorite technologies from scratch.",
+      "zh-CN": "Master programming by recreating your favorite technologies from scratch. | GitHub 571811+ Stars 开源项目",
+      "zh-TW": "Master programming by recreating your favorite technologies from scratch. | GitHub 571811+ Stars 開源項目"
+    },
+    "category": "github-tools",
+    "source": "auto"
+  },
+  {
+    "id": "gh-sindresorhus-awesome",
+    "type": "digital",
+    "image": "https://www.slowbuild.top/images/default-tool.png",
+    "icon": "⚡",
+    "price": 0,
+    "buyLink": "https://github.com/sindresorhus/awesome",
+    "github": "sindresorhus/awesome",
+    "github_stars": 560158,
+    "name": {
+      "en": "sindresorhus/awesome",
+      "zh-CN": "sindresorhus/awesome (GitHub ⭐560158)",
+      "zh-TW": "sindresorhus/awesome (GitHub ⭐560158)"
+    },
+    "desc": {
+      "en": "😎 Awesome lists about all kinds of interesting topics [NOTE: Pull requests are temporarily disabled until I have a chance to catch up with the existin",
+      "zh-CN": "😎 Awesome lists about all kinds of interesting topics [NOTE: Pull requests are temporarily disabled until I have a chance to catch up with the existin | GitHub 560158+ Stars 开源项目",
+      "zh-TW": "😎 Awesome lists about all kinds of interesting topics [NOTE: Pull requests are temporarily disabled until I have a chance to catch up with the existin | GitHub 560158+ Stars 開源項目"
+    },
+    "category": "github-tools",
+    "source": "auto"
+  },
+  {
+    "id": "gh-public-apis-public-apis",
+    "type": "digital",
+    "image": "https://www.slowbuild.top/images/default-tool.png",
+    "icon": "🖥️",
+    "price": 0,
+    "buyLink": "https://github.com/public-apis/public-apis",
+    "github": "public-apis/public-apis",
+    "github_stars": 506870,
+    "name": {
+      "en": "public-apis/public-apis",
+      "zh-CN": "public-apis/public-apis (GitHub ⭐506870)",
+      "zh-TW": "public-apis/public-apis (GitHub ⭐506870)"
+    },
+    "desc": {
+      "en": "A collective list of free APIs",
+      "zh-CN": "A collective list of free APIs | GitHub 506870+ Stars 开源项目",
+      "zh-TW": "A collective list of free APIs | GitHub 506870+ Stars 開源項目"
+    },
+    "category": "github-tools",
+    "source": "auto"
+  },
+  {
+    "id": "gh-josevalim-lynx",
+    "type": "digital",
+    "image": "https://www.slowbuild.top/images/default-tool.png",
+    "icon": "🔧",
+    "price": 0,
+    "buyLink": "https://github.com/josevalim/lynx",
+    "github": "josevalim/lynx",
+    "github_stars": 500,
+    "name": {
+      "en": "josevalim/lynx",
+      "zh-CN": "josevalim/lynx (GitHub ⭐500)",
+      "zh-TW": "josevalim/lynx (GitHub ⭐500)"
+    },
+    "desc": {
+      "en": "Formally verify Erlang/Elixir programs through embedded LEAN proofs",
+      "zh-CN": "Formally verify Erlang/Elixir programs through embedded LEAN proofs | GitHub 500+ Stars 开源项目",
+      "zh-TW": "Formally verify Erlang/Elixir programs through embedded LEAN proofs | GitHub 500+ Stars 開源項目"
+    },
+    "category": "github-tools",
+    "source": "auto"
+  },
+  {
+    "id": "gh-rokkudayo-forzaxboxoneextraopt",
+    "type": "digital",
+    "image": "https://www.slowbuild.top/images/default-tool.png",
+    "icon": "💡",
+    "price": 0,
+    "buyLink": "https://github.com/RokkuDayo/ForzaXboxOne_ExtraOptions",
+    "github": "RokkuDayo/ForzaXboxOne_ExtraOptions",
+    "github_stars": 500,
+    "name": {
+      "en": "RokkuDayo/ForzaXboxOne_ExtraOptions",
+      "zh-CN": "RokkuDayo/ForzaXboxOne_ExtraOptions (GitHub ⭐500)",
+      "zh-TW": "RokkuDayo/ForzaXboxOne_ExtraOptions (GitHub ⭐500)"
+    },
+    "desc": {
+      "en": "A quality-of-life mod for the Forza titles released on the Xbox One.",
+      "zh-CN": "A quality-of-life mod for the Forza titles released on the Xbox One. | GitHub 500+ Stars 开源项目",
+      "zh-TW": "A quality-of-life mod for the Forza titles released on the Xbox One. | GitHub 500+ Stars 開源項目"
+    },
+    "category": "github-tools",
+    "source": "auto"
+  },
+  {
+    "id": "gh-timoncool-speech-studio",
+    "type": "digital",
+    "image": "https://www.slowbuild.top/images/default-tool.png",
+    "icon": "💡",
+    "price": 0,
+    "buyLink": "https://github.com/timoncool/speech-studio",
+    "github": "timoncool/speech-studio",
+    "github_stars": 500,
+    "name": {
+      "en": "timoncool/speech-studio",
+      "zh-CN": "timoncool/speech-studio (GitHub ⭐500)",
+      "zh-TW": "timoncool/speech-studio (GitHub ⭐500)"
+    },
+    "desc": {
+      "en": "Free offline AI voice studio for Windows — text-to-speech with cloned and built-in voices, and speech recognition with speakers. Russian done right. 1",
+      "zh-CN": "Free offline AI voice studio for Windows — text-to-speech with cloned and built-in voices, and speech recognition with speakers. Russian done right. 1 | GitHub 500+ Stars 开源项目",
+      "zh-TW": "Free offline AI voice studio for Windows — text-to-speech with cloned and built-in voices, and speech recognition with speakers. Russian done right. 1 | GitHub 500+ Stars 開源項目"
+    },
+    "category": "github-tools",
+    "source": "auto"
+  },
+  {
     "id": "gh-morluto-rea",
     "type": "digital",
     "image": "https://www.slowbuild.top/images/default-tool.png",
@@ -5633,138 +5765,6 @@
       "en": "A simple, fast and user-friendly alternative to 'find'",
       "zh-CN": "A simple, fast and user-friendly alternative to 'find' | GitHub 45560+ Stars 开源项目",
       "zh-TW": "A simple, fast and user-friendly alternative to 'find' | GitHub 45560+ Stars 開源項目"
-    },
-    "category": "github-tools",
-    "source": "auto"
-  },
-  {
-    "id": "gh-aykutsarac-jsoncrackcom",
-    "type": "digital",
-    "image": "https://www.slowbuild.top/images/default-tool.png",
-    "icon": "⚙️",
-    "price": 0,
-    "buyLink": "https://github.com/AykutSarac/jsoncrack.com",
-    "github": "AykutSarac/jsoncrack.com",
-    "github_stars": 44733,
-    "name": {
-      "en": "AykutSarac/jsoncrack.com",
-      "zh-CN": "AykutSarac/jsoncrack.com (GitHub ⭐44733)",
-      "zh-TW": "AykutSarac/jsoncrack.com (GitHub ⭐44733)"
-    },
-    "desc": {
-      "en": "✨ Innovative and open-source visualization application that transforms various data formats, such as JSON, YAML, XML and CSV into interactive graphs.",
-      "zh-CN": "✨ Innovative and open-source visualization application that transforms various data formats, such as JSON, YAML, XML and CSV into interactive graphs. | GitHub 44733+ Stars 开源项目",
-      "zh-TW": "✨ Innovative and open-source visualization application that transforms various data formats, such as JSON, YAML, XML and CSV into interactive graphs. | GitHub 44733+ Stars 開源項目"
-    },
-    "category": "github-tools",
-    "source": "auto"
-  },
-  {
-    "id": "gh-gyulyvgc-sniffnet",
-    "type": "digital",
-    "image": "https://www.slowbuild.top/images/default-tool.png",
-    "icon": "🚀",
-    "price": 0,
-    "buyLink": "https://github.com/GyulyVGC/sniffnet",
-    "github": "GyulyVGC/sniffnet",
-    "github_stars": 44177,
-    "name": {
-      "en": "GyulyVGC/sniffnet",
-      "zh-CN": "GyulyVGC/sniffnet (GitHub ⭐44177)",
-      "zh-TW": "GyulyVGC/sniffnet (GitHub ⭐44177)"
-    },
-    "desc": {
-      "en": "Comfortably monitor your network traffic 🕵️‍♂️",
-      "zh-CN": "Comfortably monitor your network traffic 🕵️‍♂️ | GitHub 44177+ Stars 开源项目",
-      "zh-TW": "Comfortably monitor your network traffic 🕵️‍♂️ | GitHub 44177+ Stars 開源項目"
-    },
-    "category": "github-tools",
-    "source": "auto"
-  },
-  {
-    "id": "gh-corentinth-it-tools",
-    "type": "digital",
-    "image": "https://www.slowbuild.top/images/default-tool.png",
-    "icon": "🚀",
-    "price": 0,
-    "buyLink": "https://github.com/CorentinTh/it-tools",
-    "github": "CorentinTh/it-tools",
-    "github_stars": 41565,
-    "name": {
-      "en": "CorentinTh/it-tools",
-      "zh-CN": "CorentinTh/it-tools (GitHub ⭐41565)",
-      "zh-TW": "CorentinTh/it-tools (GitHub ⭐41565)"
-    },
-    "desc": {
-      "en": "Collection of handy online tools for developers, with great UX.",
-      "zh-CN": "Collection of handy online tools for developers, with great UX. | GitHub 41565+ Stars 开源项目",
-      "zh-TW": "Collection of handy online tools for developers, with great UX. | GitHub 41565+ Stars 開源項目"
-    },
-    "category": "github-tools",
-    "source": "auto"
-  },
-  {
-    "id": "gh-fayazara-robot-heads",
-    "type": "digital",
-    "image": "https://www.slowbuild.top/images/default-tool.png",
-    "icon": "🔧",
-    "price": 0,
-    "buyLink": "https://github.com/fayazara/robot-heads",
-    "github": "fayazara/robot-heads",
-    "github_stars": 500,
-    "name": {
-      "en": "fayazara/robot-heads",
-      "zh-CN": "fayazara/robot-heads (GitHub ⭐500)",
-      "zh-TW": "fayazara/robot-heads (GitHub ⭐500)"
-    },
-    "desc": {
-      "en": "Animated 3D robot heads for React: TV-headed bots with LED faces that show what your agent is doing.",
-      "zh-CN": "Animated 3D robot heads for React: TV-headed bots with LED faces that show what your agent is doing. | GitHub 500+ Stars 开源项目",
-      "zh-TW": "Animated 3D robot heads for React: TV-headed bots with LED faces that show what your agent is doing. | GitHub 500+ Stars 開源項目"
-    },
-    "category": "github-tools",
-    "source": "auto"
-  },
-  {
-    "id": "gh-jankeesvw-omarchy-meeting-reco",
-    "type": "digital",
-    "image": "https://www.slowbuild.top/images/default-tool.png",
-    "icon": "📦",
-    "price": 0,
-    "buyLink": "https://github.com/jankeesvw/omarchy-meeting-recorder",
-    "github": "jankeesvw/omarchy-meeting-recorder",
-    "github_stars": 500,
-    "name": {
-      "en": "jankeesvw/omarchy-meeting-recorder",
-      "zh-CN": "jankeesvw/omarchy-meeting-recorder (GitHub ⭐500)",
-      "zh-TW": "jankeesvw/omarchy-meeting-recorder (GitHub ⭐500)"
-    },
-    "desc": {
-      "en": "Record meetings on Omarchy: mic and computer audio as two tracks, transcribed on your own machine, with speakers, chapters and a player.",
-      "zh-CN": "Record meetings on Omarchy: mic and computer audio as two tracks, transcribed on your own machine, with speakers, chapters and a player. | GitHub 500+ Stars 开源项目",
-      "zh-TW": "Record meetings on Omarchy: mic and computer audio as two tracks, transcribed on your own machine, with speakers, chapters and a player. | GitHub 500+ Stars 開源項目"
-    },
-    "category": "github-tools",
-    "source": "auto"
-  },
-  {
-    "id": "gh-jaasssoooonnnnn-firstlightcr",
-    "type": "digital",
-    "image": "https://www.slowbuild.top/images/default-tool.png",
-    "icon": "⚡",
-    "price": 0,
-    "buyLink": "https://github.com/Jaasssoooonnnnn/FirstLight_CR",
-    "github": "Jaasssoooonnnnn/FirstLight_CR",
-    "github_stars": 500,
-    "name": {
-      "en": "Jaasssoooonnnnn/FirstLight_CR",
-      "zh-CN": "Jaasssoooonnnnn/FirstLight_CR (GitHub ⭐500)",
-      "zh-TW": "Jaasssoooonnnnn/FirstLight_CR (GitHub ⭐500)"
-    },
-    "desc": {
-      "en": "Offline Clash Royale AI research: native simulation, imitation learning, PPO, and interactive evaluation.",
-      "zh-CN": "Offline Clash Royale AI research: native simulation, imitation learning, PPO, and interactive evaluation. | GitHub 500+ Stars 开源项目",
-      "zh-TW": "Offline Clash Royale AI research: native simulation, imitation learning, PPO, and interactive evaluation. | GitHub 500+ Stars 開源項目"
     },
     "category": "github-tools",
     "source": "auto"
