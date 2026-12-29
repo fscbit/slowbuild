@@ -4,7 +4,7 @@
     "description": "Master programming by recreating your favorite technologies from scratch.",
     "url": "https://github.com/codecrafters-io/build-your-own-x",
     "homepage": "https://codecrafters.io",
-    "stars": 571811,
+    "stars": 572071,
     "language": "Markdown",
     "topics": [
       "awesome-list",
@@ -14,14 +14,14 @@
       "tutorial-exercises"
     ],
     "source": "hot",
-    "updated": "2026-12-28T22:56:44Z"
+    "updated": "2026-12-29T22:44:46Z"
   },
   {
     "name": "sindresorhus/awesome",
     "description": "😎 Awesome lists about all kinds of interesting topics [NOTE: Pull requests are temporarily disabled until I have a chanc",
     "url": "https://github.com/sindresorhus/awesome",
     "homepage": "",
-    "stars": 560158,
+    "stars": 560806,
     "language": "",
     "topics": [
       "awesome",
@@ -31,14 +31,14 @@
       "unicorns"
     ],
     "source": "hot",
-    "updated": "2026-12-28T22:59:28Z"
+    "updated": "2026-12-29T22:58:09Z"
   },
   {
     "name": "morluto/rea",
     "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:      ",
     "url": "https://github.com/morluto/rea",
     "homepage": "https://rea.tools",
-    "stars": 514035,
+    "stars": 515562,
     "language": "TypeScript",
     "topics": [
       "agent-skills",
@@ -48,14 +48,14 @@
       "claude-code"
     ],
     "source": "hot",
-    "updated": "2026-12-28T23:00:00Z"
+    "updated": "2026-12-29T22:58:47Z"
   },
   {
     "name": "public-apis/public-apis",
     "description": "A collective list of free APIs",
     "url": "https://github.com/public-apis/public-apis",
     "homepage": "https://APILayer.com/?utm_source=Github&utm_medium=Referral&utm_campaign=Public-apis-repo",
-    "stars": 506870,
+    "stars": 507146,
     "language": "Python",
     "topics": [
       "api",
@@ -65,14 +65,14 @@
       "free"
     ],
     "source": "hot",
-    "updated": "2026-12-28T22:53:02Z"
+    "updated": "2026-12-29T22:17:33Z"
   },
   {
     "name": "freeCodeCamp/freeCodeCamp",
     "description": "freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free.",
     "url": "https://github.com/freeCodeCamp/freeCodeCamp",
     "homepage": "https://contribute.freecodecamp.org",
-    "stars": 460679,
+    "stars": 460708,
     "language": "TypeScript",
     "topics": [
       "careers",
@@ -82,164 +82,6 @@
       "d3"
     ],
     "source": "hot",
-    "updated": "2026-12-28T22:25:43Z"
-  },
-  {
-    "name": "sharkdp/bat",
-    "description": "A cat(1) clone with wings.",
-    "url": "https://github.com/sharkdp/bat",
-    "homepage": "",
-    "stars": 61957,
-    "language": "Rust",
-    "topics": [
-      "cli",
-      "command-line",
-      "git",
-      "hacktoberfest",
-      "rust"
-    ],
-    "source": "tool",
-    "updated": "2026-12-28T21:20:54Z"
-  },
-  {
-    "name": "sharkdp/fd",
-    "description": "A simple, fast and user-friendly alternative to 'find'",
-    "url": "https://github.com/sharkdp/fd",
-    "homepage": "",
-    "stars": 45654,
-    "language": "Rust",
-    "topics": [
-      "cli",
-      "command-line",
-      "filesystem",
-      "hacktoberfest",
-      "regex"
-    ],
-    "source": "tool",
-    "updated": "2026-12-28T22:43:30Z"
-  },
-  {
-    "name": "AykutSarac/jsoncrack.com",
-    "description": "✨ Innovative and open-source visualization application that transforms various data formats, such as JSON, YAML, XML and",
-    "url": "https://github.com/AykutSarac/jsoncrack.com",
-    "homepage": "https://jsoncrack.com/",
-    "stars": 44737,
-    "language": "TypeScript",
-    "topics": [
-      "csv",
-      "diagrams",
-      "graph",
-      "json",
-      "nextjs"
-    ],
-    "source": "tool",
-    "updated": "2026-12-28T21:38:27Z"
-  },
-  {
-    "name": "GyulyVGC/sniffnet",
-    "description": "Comfortably monitor your network traffic 🕵️‍♂️",
-    "url": "https://github.com/GyulyVGC/sniffnet",
-    "homepage": "https://sniffnet.app",
-    "stars": 44315,
-    "language": "Rust",
-    "topics": [
-      "app",
-      "application",
-      "cybersecurity",
-      "gui",
-      "iced"
-    ],
-    "source": "tool",
-    "updated": "2026-12-28T21:56:37Z"
-  },
-  {
-    "name": "CorentinTh/it-tools",
-    "description": "Collection of handy online tools for developers, with great UX. ",
-    "url": "https://github.com/CorentinTh/it-tools",
-    "homepage": "https://it-tools.tech",
-    "stars": 41619,
-    "language": "Vue",
-    "topics": [
-      "converter",
-      "developer-productivity",
-      "developer-tools",
-      "frontend",
-      "javascript"
-    ],
-    "source": "tool",
-    "updated": "2026-12-28T21:11:56Z"
-  },
-  {
-    "name": "jankeesvw/omarchy-meeting-recorder",
-    "description": "Record meetings on Omarchy: mic and computer audio as two tracks, transcribed on your own machine, with speakers, chapte",
-    "url": "https://github.com/jankeesvw/omarchy-meeting-recorder",
-    "homepage": "",
-    "stars": 500,
-    "language": "Rust",
-    "topics": [
-      "gtk4",
-      "hyprland",
-      "libadwaita",
-      "meeting-recorder",
-      "omarchy"
-    ],
-    "source": "new",
-    "updated": "2026-12-23T22:40:57Z"
-  },
-  {
-    "name": "josevalim/lynx",
-    "description": "Formally verify Erlang/Elixir programs through embedded LEAN proofs",
-    "url": "https://github.com/josevalim/lynx",
-    "homepage": "",
-    "stars": 500,
-    "language": "Lean",
-    "topics": [],
-    "source": "new",
-    "updated": "2026-12-28T01:22:30Z"
-  },
-  {
-    "name": "zcyoung2000/douban-backup",
-    "description": "命令行备份豆瓣账号的书影音游剧标记（想看/在看/看过），导出为与「豆伴」结构一致的 Excel。",
-    "url": "https://github.com/zcyoung2000/douban-backup",
-    "homepage": "",
-    "stars": 500,
-    "language": "Python",
-    "topics": [
-      "backup",
-      "cli",
-      "douban",
-      "douban-backup",
-      "excel"
-    ],
-    "source": "new",
-    "updated": "2026-12-25T06:47:12Z"
-  },
-  {
-    "name": "RokkuDayo/ForzaXboxOne_ExtraOptions",
-    "description": "A quality-of-life mod for the Forza titles released on the Xbox One.",
-    "url": "https://github.com/RokkuDayo/ForzaXboxOne_ExtraOptions",
-    "homepage": "",
-    "stars": 500,
-    "language": "C",
-    "topics": [],
-    "source": "new",
-    "updated": "2026-12-28T18:29:07Z"
-  },
-  {
-    "name": "timoncool/speech-studio",
-    "description": "Free offline AI voice studio for Windows — text-to-speech with cloned and built-in voices, and speech recognition with s",
-    "url": "https://github.com/timoncool/speech-studio",
-    "homepage": "",
-    "stars": 500,
-    "language": "Rust",
-    "topics": [
-      "asr",
-      "local-ai",
-      "offline",
-      "portable",
-      "qwen3-tts"
-    ],
-    "source": "new",
-    "updated": "2026-12-28T19:31:19Z"
+    "updated": "2026-12-29T22:18:45Z"
   }
 ]
