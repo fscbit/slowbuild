@@ -4,7 +4,7 @@
     "description": "Master programming by recreating your favorite technologies from scratch.",
     "url": "https://github.com/codecrafters-io/build-your-own-x",
     "homepage": "https://codecrafters.io",
-    "stars": 572071,
+    "stars": 572343,
     "language": "Markdown",
     "topics": [
       "awesome-list",
@@ -14,14 +14,14 @@
       "tutorial-exercises"
     ],
     "source": "hot",
-    "updated": "2026-12-29T22:44:46Z"
+    "updated": "2026-12-30T22:59:54Z"
   },
   {
     "name": "sindresorhus/awesome",
     "description": "😎 Awesome lists about all kinds of interesting topics [NOTE: Pull requests are temporarily disabled until I have a chanc",
     "url": "https://github.com/sindresorhus/awesome",
     "homepage": "",
-    "stars": 560806,
+    "stars": 561427,
     "language": "",
     "topics": [
       "awesome",
@@ -31,14 +31,14 @@
       "unicorns"
     ],
     "source": "hot",
-    "updated": "2026-12-29T22:58:09Z"
+    "updated": "2026-12-30T22:55:19Z"
   },
   {
     "name": "morluto/rea",
     "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:      ",
     "url": "https://github.com/morluto/rea",
     "homepage": "https://rea.tools",
-    "stars": 515562,
+    "stars": 517138,
     "language": "TypeScript",
     "topics": [
       "agent-skills",
@@ -48,14 +48,14 @@
       "claude-code"
     ],
     "source": "hot",
-    "updated": "2026-12-29T22:58:47Z"
+    "updated": "2026-12-30T22:59:55Z"
   },
   {
     "name": "public-apis/public-apis",
     "description": "A collective list of free APIs",
     "url": "https://github.com/public-apis/public-apis",
     "homepage": "https://APILayer.com/?utm_source=Github&utm_medium=Referral&utm_campaign=Public-apis-repo",
-    "stars": 507146,
+    "stars": 507391,
     "language": "Python",
     "topics": [
       "api",
@@ -65,14 +65,14 @@
       "free"
     ],
     "source": "hot",
-    "updated": "2026-12-29T22:17:33Z"
+    "updated": "2026-12-30T22:54:58Z"
   },
   {
     "name": "freeCodeCamp/freeCodeCamp",
     "description": "freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free.",
     "url": "https://github.com/freeCodeCamp/freeCodeCamp",
     "homepage": "https://contribute.freecodecamp.org",
-    "stars": 460708,
+    "stars": 460734,
     "language": "TypeScript",
     "topics": [
       "careers",
@@ -82,6 +82,152 @@
       "d3"
     ],
     "source": "hot",
-    "updated": "2026-12-29T22:18:45Z"
+    "updated": "2026-12-30T22:46:55Z"
+  },
+  {
+    "name": "sharkdp/bat",
+    "description": "A cat(1) clone with wings.",
+    "url": "https://github.com/sharkdp/bat",
+    "homepage": "",
+    "stars": 61993,
+    "language": "Rust",
+    "topics": [
+      "cli",
+      "command-line",
+      "git",
+      "hacktoberfest",
+      "rust"
+    ],
+    "source": "tool",
+    "updated": "2026-12-30T22:56:07Z"
+  },
+  {
+    "name": "sharkdp/fd",
+    "description": "A simple, fast and user-friendly alternative to 'find'",
+    "url": "https://github.com/sharkdp/fd",
+    "homepage": "",
+    "stars": 45690,
+    "language": "Rust",
+    "topics": [
+      "cli",
+      "command-line",
+      "filesystem",
+      "hacktoberfest",
+      "regex"
+    ],
+    "source": "tool",
+    "updated": "2026-12-30T20:42:34Z"
+  },
+  {
+    "name": "AykutSarac/jsoncrack.com",
+    "description": "✨ Innovative and open-source visualization application that transforms various data formats, such as JSON, YAML, XML and",
+    "url": "https://github.com/AykutSarac/jsoncrack.com",
+    "homepage": "https://jsoncrack.com/",
+    "stars": 44743,
+    "language": "TypeScript",
+    "topics": [
+      "csv",
+      "diagrams",
+      "graph",
+      "json",
+      "nextjs"
+    ],
+    "source": "tool",
+    "updated": "2026-12-30T20:09:18Z"
+  },
+  {
+    "name": "GyulyVGC/sniffnet",
+    "description": "Comfortably monitor your network traffic 🕵️‍♂️",
+    "url": "https://github.com/GyulyVGC/sniffnet",
+    "homepage": "https://sniffnet.app",
+    "stars": 44458,
+    "language": "Rust",
+    "topics": [
+      "app",
+      "application",
+      "cybersecurity",
+      "gui",
+      "iced"
+    ],
+    "source": "tool",
+    "updated": "2026-12-30T22:39:42Z"
+  },
+  {
+    "name": "CorentinTh/it-tools",
+    "description": "Collection of handy online tools for developers, with great UX. ",
+    "url": "https://github.com/CorentinTh/it-tools",
+    "homepage": "https://it-tools.tech",
+    "stars": 41637,
+    "language": "Vue",
+    "topics": [
+      "converter",
+      "developer-productivity",
+      "developer-tools",
+      "frontend",
+      "javascript"
+    ],
+    "source": "tool",
+    "updated": "2026-12-30T18:40:18Z"
+  },
+  {
+    "name": "brunnojob/cifuse",
+    "description": "Turn noisy CI logs into grouped failures, exact evidence and investigation steps. Offline CLI, reusable GitHub Action an",
+    "url": "https://github.com/brunnojob/cifuse",
+    "homepage": "https://brunnojob.github.io/cifuse/",
+    "stars": 500,
+    "language": "JavaScript",
+    "topics": [
+      "automation",
+      "ci",
+      "cli",
+      "continuous-integration",
+      "debugging"
+    ],
+    "source": "new",
+    "updated": "2026-12-30T18:20:27Z"
+  },
+  {
+    "name": "YesterMester/TheSimpsonsGameRecomp",
+    "description": "A work in progress recomp of the The Simpsons Game 2007 from the Xbox 360 using the RexXGlue recomping tool to get the g",
+    "url": "https://github.com/YesterMester/TheSimpsonsGameRecomp",
+    "homepage": "https://discord.gg/Heag4zPJbx",
+    "stars": 500,
+    "language": "C++",
+    "topics": [],
+    "source": "new",
+    "updated": "2026-12-30T22:24:06Z"
+  },
+  {
+    "name": "RokkuDayo/ForzaXboxOne_ExtraOptions",
+    "description": "A quality-of-life mod for the Forza titles released on the Xbox One.",
+    "url": "https://github.com/RokkuDayo/ForzaXboxOne_ExtraOptions",
+    "homepage": "",
+    "stars": 500,
+    "language": "C",
+    "topics": [],
+    "source": "new",
+    "updated": "2026-12-28T18:29:07Z"
+  },
+  {
+    "name": "brady2037/hghub-plugin",
+    "description": "HGhub 黄果插件",
+    "url": "https://github.com/brady2037/hghub-plugin",
+    "homepage": "",
+    "stars": 500,
+    "language": "JavaScript",
+    "topics": [],
+    "source": "new",
+    "updated": "2026-12-30T18:36:08Z"
+  },
+  {
+    "name": "Xilinx/ross-ai-assistant",
+    "description": "",
+    "url": "https://github.com/Xilinx/ross-ai-assistant",
+    "homepage": "",
+    "stars": 500,
+    "language": "Python",
+    "topics": [],
+    "source": "new",
+    "updated": "2026-12-30T15:48:33Z"
   }
 ]
