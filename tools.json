@@ -1,1 +1,159 @@
-[]
+[
+  {
+    "name": "codecrafters-io/build-your-own-x",
+    "description": "Master programming by recreating your favorite technologies from scratch.",
+    "url": "https://github.com/codecrafters-io/build-your-own-x",
+    "homepage": "https://codecrafters.io",
+    "stars": 572866,
+    "language": "Markdown",
+    "topics": [
+      "awesome-list",
+      "free",
+      "programming",
+      "tutorial-code",
+      "tutorial-exercises"
+    ],
+    "source": "hot",
+    "updated": "2027-01-01T22:49:18Z"
+  },
+  {
+    "name": "sindresorhus/awesome",
+    "description": "😎 Awesome lists about all kinds of interesting topics [NOTE: Pull requests are temporarily disabled until I have a chanc",
+    "url": "https://github.com/sindresorhus/awesome",
+    "homepage": "",
+    "stars": 562554,
+    "language": "",
+    "topics": [
+      "awesome",
+      "awesome-list",
+      "lists",
+      "resources",
+      "unicorns"
+    ],
+    "source": "hot",
+    "updated": "2027-01-01T22:49:29Z"
+  },
+  {
+    "name": "morluto/rea",
+    "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:      ",
+    "url": "https://github.com/morluto/rea",
+    "homepage": "https://rea.tools",
+    "stars": 519409,
+    "language": "TypeScript",
+    "topics": [
+      "agent-skills",
+      "ai",
+      "android",
+      "blood",
+      "claude-code"
+    ],
+    "source": "hot",
+    "updated": "2027-01-01T22:59:42Z"
+  },
+  {
+    "name": "public-apis/public-apis",
+    "description": "A collective list of free APIs",
+    "url": "https://github.com/public-apis/public-apis",
+    "homepage": "https://APILayer.com/?utm_source=Github&utm_medium=Referral&utm_campaign=Public-apis-repo",
+    "stars": 507821,
+    "language": "Python",
+    "topics": [
+      "api",
+      "apis",
+      "dataset",
+      "development",
+      "free"
+    ],
+    "source": "hot",
+    "updated": "2027-01-01T22:47:04Z"
+  },
+  {
+    "name": "freeCodeCamp/freeCodeCamp",
+    "description": "freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free.",
+    "url": "https://github.com/freeCodeCamp/freeCodeCamp",
+    "homepage": "https://contribute.freecodecamp.org",
+    "stars": 460796,
+    "language": "TypeScript",
+    "topics": [
+      "careers",
+      "certification",
+      "community",
+      "curriculum",
+      "d3"
+    ],
+    "source": "hot",
+    "updated": "2027-01-01T21:42:35Z"
+  },
+  {
+    "name": "dayuwang401/SCR-VL",
+    "description": "Reuse the KV cache after mid-context edits in video LLMs (M-RoPE): 1.7–1.8x faster rebuilds, 96–97% answer agreement. ar",
+    "url": "https://github.com/dayuwang401/SCR-VL",
+    "homepage": "",
+    "stars": 500,
+    "language": "Python",
+    "topics": [
+      "context-management",
+      "efficient-inference",
+      "kv-cache",
+      "long-video",
+      "m-rope"
+    ],
+    "source": "new",
+    "updated": "2027-01-01T02:17:45Z"
+  },
+  {
+    "name": "murkantor/Project-Midas",
+    "description": "PC port of GE for Windows and Linux, built from the N64 decompilation. Widescreen, mouse look, modern controller support",
+    "url": "https://github.com/murkantor/Project-Midas",
+    "homepage": "https://discord.gg/Hb8tUsaHrW",
+    "stars": 500,
+    "language": "C",
+    "topics": [
+      "decompilation",
+      "game-port",
+      "goldeneye",
+      "goldeneye-007",
+      "n64"
+    ],
+    "source": "new",
+    "updated": "2027-01-01T10:54:57Z"
+  },
+  {
+    "name": "addyosmani/factory",
+    "description": "A reference software factory for Claude Code and Codex",
+    "url": "https://github.com/addyosmani/factory",
+    "homepage": "",
+    "stars": 500,
+    "language": "Shell",
+    "topics": [
+      "agentic-engineering",
+      "claude-code",
+      "codex",
+      "software-factory"
+    ],
+    "source": "new",
+    "updated": "2027-01-01T11:48:55Z"
+  },
+  {
+    "name": "HamzaYslmn/Forza-Horizon-DualSense-Python",
+    "description": "Forza Horizon DualSense Adaptive Triggers",
+    "url": "https://github.com/HamzaYslmn/Forza-Horizon-DualSense-Python",
+    "homepage": "",
+    "stars": 500,
+    "language": "Python",
+    "topics": [],
+    "source": "new",
+    "updated": "2026-12-27T07:13:23Z"
+  },
+  {
+    "name": "browser-use/browser-use-pi",
+    "description": "A tiny TypeScript web agent, hill climbed on real browser evals.",
+    "url": "https://github.com/browser-use/browser-use-pi",
+    "homepage": "https://browser-use.com",
+    "stars": 500,
+    "language": "JavaScript",
+    "topics": [],
+    "source": "new",
+    "updated": "2026-12-29T07:13:23Z"
+  }
+]

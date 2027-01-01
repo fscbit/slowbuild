@@ -5440,6 +5440,138 @@
     "category": "bundle"
   },
   {
+    "id": "gh-freecodecamp-freecodecamp",
+    "type": "digital",
+    "image": "https://www.slowbuild.top/images/default-tool.png",
+    "icon": "⚙️",
+    "price": 0,
+    "buyLink": "https://github.com/freeCodeCamp/freeCodeCamp",
+    "github": "freeCodeCamp/freeCodeCamp",
+    "github_stars": 460796,
+    "name": {
+      "en": "freeCodeCamp/freeCodeCamp",
+      "zh-CN": "freeCodeCamp/freeCodeCamp (GitHub ⭐460796)",
+      "zh-TW": "freeCodeCamp/freeCodeCamp (GitHub ⭐460796)"
+    },
+    "desc": {
+      "en": "freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free.",
+      "zh-CN": "freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free. | GitHub 460796+ Stars 开源项目",
+      "zh-TW": "freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free. | GitHub 460796+ Stars 開源項目"
+    },
+    "category": "github-tools",
+    "source": "auto"
+  },
+  {
+    "id": "gh-dayuwang401-scr-vl",
+    "type": "digital",
+    "image": "https://www.slowbuild.top/images/default-tool.png",
+    "icon": "💡",
+    "price": 0,
+    "buyLink": "https://github.com/dayuwang401/SCR-VL",
+    "github": "dayuwang401/SCR-VL",
+    "github_stars": 500,
+    "name": {
+      "en": "dayuwang401/SCR-VL",
+      "zh-CN": "dayuwang401/SCR-VL (GitHub ⭐500)",
+      "zh-TW": "dayuwang401/SCR-VL (GitHub ⭐500)"
+    },
+    "desc": {
+      "en": "Reuse the KV cache after mid-context edits in video LLMs (M-RoPE): 1.7–1.8x faster rebuilds, 96–97% answer agreement. arXiv 2611.18718",
+      "zh-CN": "Reuse the KV cache after mid-context edits in video LLMs (M-RoPE): 1.7–1.8x faster rebuilds, 96–97% answer agreement. arXiv 2611.18718 | GitHub 500+ Stars 开源项目",
+      "zh-TW": "Reuse the KV cache after mid-context edits in video LLMs (M-RoPE): 1.7–1.8x faster rebuilds, 96–97% answer agreement. arXiv 2611.18718 | GitHub 500+ Stars 開源項目"
+    },
+    "category": "github-tools",
+    "source": "auto"
+  },
+  {
+    "id": "gh-murkantor-project-midas",
+    "type": "digital",
+    "image": "https://www.slowbuild.top/images/default-tool.png",
+    "icon": "🚀",
+    "price": 0,
+    "buyLink": "https://github.com/murkantor/Project-Midas",
+    "github": "murkantor/Project-Midas",
+    "github_stars": 500,
+    "name": {
+      "en": "murkantor/Project-Midas",
+      "zh-CN": "murkantor/Project-Midas (GitHub ⭐500)",
+      "zh-TW": "murkantor/Project-Midas (GitHub ⭐500)"
+    },
+    "desc": {
+      "en": "PC port of GE for Windows and Linux, built from the N64 decompilation. Widescreen, mouse look, modern controller support and in-game settings. Co-op, ",
+      "zh-CN": "PC port of GE for Windows and Linux, built from the N64 decompilation. Widescreen, mouse look, modern controller support and in-game settings. Co-op,  | GitHub 500+ Stars 开源项目",
+      "zh-TW": "PC port of GE for Windows and Linux, built from the N64 decompilation. Widescreen, mouse look, modern controller support and in-game settings. Co-op,  | GitHub 500+ Stars 開源項目"
+    },
+    "category": "github-tools",
+    "source": "auto"
+  },
+  {
+    "id": "gh-addyosmani-factory",
+    "type": "digital",
+    "image": "https://www.slowbuild.top/images/default-tool.png",
+    "icon": "🎯",
+    "price": 0,
+    "buyLink": "https://github.com/addyosmani/factory",
+    "github": "addyosmani/factory",
+    "github_stars": 500,
+    "name": {
+      "en": "addyosmani/factory",
+      "zh-CN": "addyosmani/factory (GitHub ⭐500)",
+      "zh-TW": "addyosmani/factory (GitHub ⭐500)"
+    },
+    "desc": {
+      "en": "A reference software factory for Claude Code and Codex",
+      "zh-CN": "A reference software factory for Claude Code and Codex | GitHub 500+ Stars 开源项目",
+      "zh-TW": "A reference software factory for Claude Code and Codex | GitHub 500+ Stars 開源項目"
+    },
+    "category": "github-tools",
+    "source": "auto"
+  },
+  {
+    "id": "gh-hamzayslmn-forza-horizon-duals",
+    "type": "digital",
+    "image": "https://www.slowbuild.top/images/default-tool.png",
+    "icon": "🖥️",
+    "price": 0,
+    "buyLink": "https://github.com/HamzaYslmn/Forza-Horizon-DualSense-Python",
+    "github": "HamzaYslmn/Forza-Horizon-DualSense-Python",
+    "github_stars": 500,
+    "name": {
+      "en": "HamzaYslmn/Forza-Horizon-DualSense-Python",
+      "zh-CN": "HamzaYslmn/Forza-Horizon-DualSense-Python (GitHub ⭐500)",
+      "zh-TW": "HamzaYslmn/Forza-Horizon-DualSense-Python (GitHub ⭐500)"
+    },
+    "desc": {
+      "en": "Forza Horizon DualSense Adaptive Triggers",
+      "zh-CN": "Forza Horizon DualSense Adaptive Triggers | GitHub 500+ Stars 开源项目",
+      "zh-TW": "Forza Horizon DualSense Adaptive Triggers | GitHub 500+ Stars 開源項目"
+    },
+    "category": "github-tools",
+    "source": "auto"
+  },
+  {
+    "id": "gh-browser-use-browser-use-pi",
+    "type": "digital",
+    "image": "https://www.slowbuild.top/images/default-tool.png",
+    "icon": "🖥️",
+    "price": 0,
+    "buyLink": "https://github.com/browser-use/browser-use-pi",
+    "github": "browser-use/browser-use-pi",
+    "github_stars": 500,
+    "name": {
+      "en": "browser-use/browser-use-pi",
+      "zh-CN": "browser-use/browser-use-pi (GitHub ⭐500)",
+      "zh-TW": "browser-use/browser-use-pi (GitHub ⭐500)"
+    },
+    "desc": {
+      "en": "A tiny TypeScript web agent, hill climbed on real browser evals.",
+      "zh-CN": "A tiny TypeScript web agent, hill climbed on real browser evals. | GitHub 500+ Stars 开源项目",
+      "zh-TW": "A tiny TypeScript web agent, hill climbed on real browser evals. | GitHub 500+ Stars 開源項目"
+    },
+    "category": "github-tools",
+    "source": "auto"
+  },
+  {
     "id": "gh-aykutsarac-jsoncrackcom",
     "type": "digital",
     "image": "https://www.slowbuild.top/images/default-tool.png",
@@ -5633,138 +5765,6 @@
       "en": "😎 Awesome lists about all kinds of interesting topics [NOTE: Pull requests are temporarily disabled until I have a chance to catch up with the existin",
       "zh-CN": "😎 Awesome lists about all kinds of interesting topics [NOTE: Pull requests are temporarily disabled until I have a chance to catch up with the existin | GitHub 560158+ Stars 开源项目",
       "zh-TW": "😎 Awesome lists about all kinds of interesting topics [NOTE: Pull requests are temporarily disabled until I have a chance to catch up with the existin | GitHub 560158+ Stars 開源項目"
-    },
-    "category": "github-tools",
-    "source": "auto"
-  },
-  {
-    "id": "gh-public-apis-public-apis",
-    "type": "digital",
-    "image": "https://www.slowbuild.top/images/default-tool.png",
-    "icon": "🖥️",
-    "price": 0,
-    "buyLink": "https://github.com/public-apis/public-apis",
-    "github": "public-apis/public-apis",
-    "github_stars": 506870,
-    "name": {
-      "en": "public-apis/public-apis",
-      "zh-CN": "public-apis/public-apis (GitHub ⭐506870)",
-      "zh-TW": "public-apis/public-apis (GitHub ⭐506870)"
-    },
-    "desc": {
-      "en": "A collective list of free APIs",
-      "zh-CN": "A collective list of free APIs | GitHub 506870+ Stars 开源项目",
-      "zh-TW": "A collective list of free APIs | GitHub 506870+ Stars 開源項目"
-    },
-    "category": "github-tools",
-    "source": "auto"
-  },
-  {
-    "id": "gh-josevalim-lynx",
-    "type": "digital",
-    "image": "https://www.slowbuild.top/images/default-tool.png",
-    "icon": "🔧",
-    "price": 0,
-    "buyLink": "https://github.com/josevalim/lynx",
-    "github": "josevalim/lynx",
-    "github_stars": 500,
-    "name": {
-      "en": "josevalim/lynx",
-      "zh-CN": "josevalim/lynx (GitHub ⭐500)",
-      "zh-TW": "josevalim/lynx (GitHub ⭐500)"
-    },
-    "desc": {
-      "en": "Formally verify Erlang/Elixir programs through embedded LEAN proofs",
-      "zh-CN": "Formally verify Erlang/Elixir programs through embedded LEAN proofs | GitHub 500+ Stars 开源项目",
-      "zh-TW": "Formally verify Erlang/Elixir programs through embedded LEAN proofs | GitHub 500+ Stars 開源項目"
-    },
-    "category": "github-tools",
-    "source": "auto"
-  },
-  {
-    "id": "gh-rokkudayo-forzaxboxoneextraopt",
-    "type": "digital",
-    "image": "https://www.slowbuild.top/images/default-tool.png",
-    "icon": "💡",
-    "price": 0,
-    "buyLink": "https://github.com/RokkuDayo/ForzaXboxOne_ExtraOptions",
-    "github": "RokkuDayo/ForzaXboxOne_ExtraOptions",
-    "github_stars": 500,
-    "name": {
-      "en": "RokkuDayo/ForzaXboxOne_ExtraOptions",
-      "zh-CN": "RokkuDayo/ForzaXboxOne_ExtraOptions (GitHub ⭐500)",
-      "zh-TW": "RokkuDayo/ForzaXboxOne_ExtraOptions (GitHub ⭐500)"
-    },
-    "desc": {
-      "en": "A quality-of-life mod for the Forza titles released on the Xbox One.",
-      "zh-CN": "A quality-of-life mod for the Forza titles released on the Xbox One. | GitHub 500+ Stars 开源项目",
-      "zh-TW": "A quality-of-life mod for the Forza titles released on the Xbox One. | GitHub 500+ Stars 開源項目"
-    },
-    "category": "github-tools",
-    "source": "auto"
-  },
-  {
-    "id": "gh-timoncool-speech-studio",
-    "type": "digital",
-    "image": "https://www.slowbuild.top/images/default-tool.png",
-    "icon": "💡",
-    "price": 0,
-    "buyLink": "https://github.com/timoncool/speech-studio",
-    "github": "timoncool/speech-studio",
-    "github_stars": 500,
-    "name": {
-      "en": "timoncool/speech-studio",
-      "zh-CN": "timoncool/speech-studio (GitHub ⭐500)",
-      "zh-TW": "timoncool/speech-studio (GitHub ⭐500)"
-    },
-    "desc": {
-      "en": "Free offline AI voice studio for Windows — text-to-speech with cloned and built-in voices, and speech recognition with speakers. Russian done right. 1",
-      "zh-CN": "Free offline AI voice studio for Windows — text-to-speech with cloned and built-in voices, and speech recognition with speakers. Russian done right. 1 | GitHub 500+ Stars 开源项目",
-      "zh-TW": "Free offline AI voice studio for Windows — text-to-speech with cloned and built-in voices, and speech recognition with speakers. Russian done right. 1 | GitHub 500+ Stars 開源項目"
-    },
-    "category": "github-tools",
-    "source": "auto"
-  },
-  {
-    "id": "gh-morluto-rea",
-    "type": "digital",
-    "image": "https://www.slowbuild.top/images/default-tool.png",
-    "icon": "🔧",
-    "price": 0,
-    "buyLink": "https://github.com/morluto/rea",
-    "github": "morluto/rea",
-    "github_stars": 511708,
-    "name": {
-      "en": "morluto/rea",
-      "zh-CN": "morluto/rea (GitHub ⭐511708)",
-      "zh-TW": "morluto/rea (GitHub ⭐511708)"
-    },
-    "desc": {
-      "en": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg",
-      "zh-CN": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg | GitHub 511708+ Stars 开源项目",
-      "zh-TW": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg | GitHub 511708+ Stars 開源項目"
-    },
-    "category": "github-tools",
-    "source": "auto"
-  },
-  {
-    "id": "gh-sharkdp-bat",
-    "type": "digital",
-    "image": "https://www.slowbuild.top/images/default-tool.png",
-    "icon": "💡",
-    "price": 0,
-    "buyLink": "https://github.com/sharkdp/bat",
-    "github": "sharkdp/bat",
-    "github_stars": 61911,
-    "name": {
-      "en": "sharkdp/bat",
-      "zh-CN": "sharkdp/bat (GitHub ⭐61911)",
-      "zh-TW": "sharkdp/bat (GitHub ⭐61911)"
-    },
-    "desc": {
-      "en": "A cat(1) clone with wings.",
-      "zh-CN": "A cat(1) clone with wings. | GitHub 61911+ Stars 开源项目",
-      "zh-TW": "A cat(1) clone with wings. | GitHub 61911+ Stars 開源項目"
     },
     "category": "github-tools",
     "source": "auto"
